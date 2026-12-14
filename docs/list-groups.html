@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+    />
+    <title>List groups — SUMI Admin</title>
+    <script src="../assets/js/icons.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="../assets/css/vendor/dataTables.min.css" />
+    <link rel="stylesheet" href="../assets/css/vendor/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components/buttons.css" />
+    <link rel="stylesheet" href="../assets/css/components/cards.css" />
+    <link rel="stylesheet" href="../assets/css/components/forms.css" />
+    <link rel="stylesheet" href="../assets/css/components/feedback.css" />
+    <link rel="stylesheet" href="../assets/css/components/modals.css" />
+    <link rel="stylesheet" href="../assets/css/components/tables.css" />
+    <link rel="stylesheet" href="../assets/css/components/documentation.css" />
+    <link rel="stylesheet" href="../assets/css/components/navigation.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+    <link rel="stylesheet" href="../assets/css/components/catalog.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside
+      class="sidebar offcanvas-lg offcanvas-start"
+      tabindex="-1"
+      id="sidebar"
+      aria-labelledby="sidebarTitle"
+    >
+      <div class="offcanvas-header">
+        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        ><button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          data-bs-target="#sidebar"
+          aria-label="Close navigation"
+        >
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="d-none d-lg-block">
+          <a class="brand" href="../index.html" aria-label="SUMI home"
+            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          >
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav aria-label="Main navigation" class="nav flex-column">
+          <a class="nav-link" href="../index.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-grid-1x2" aria-hidden="true"></i></span
+            >Dashboard</a
+          ><a class="nav-link" href="../tables.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-journal-text" aria-hidden="true"></i></span
+            >Manga collection</a
+          ><a class="nav-link" href="../forms.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
+            >Forms</a
+          ><a class="nav-link active" aria-current="page" href="../docs/index.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-collection" aria-hidden="true"></i></span
+            >Documentation</a
+          ><a class="nav-link" href="../login.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-arrow-up-right" aria-hidden="true"></i></span
+            >Authentication pages</a
+          >
+        </nav>
+        <div class="nav-label">DESIGN SYSTEM</div>
+        <nav class="nav flex-column" aria-label="Components">
+          <a class="nav-link" href="../docs/navigation.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-list" aria-hidden="true"></i></span
+            >Navigation</a
+          ><a class="nav-link" href="../docs/modals.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-window" aria-hidden="true"></i></span
+            >Modals & dialogs</a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <span class="eyebrow">VOL. 01 / TEMPLATE</span>
+          <h3 class="mt-2">MAKE YOUR STORY.</h3>
+          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <a class="small fw-bold" href="../docs/index.html"
+            >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+          ></a>
+        </div>
+        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn icon-btn mobile-menu"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebar"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            <i class="bi bi-list" aria-hidden="true"></i></button
+          ><span class="crumb"
+            >Workspace <span class="mx-2">/</span>
+            <strong class="text-body">List groups</strong></span
+          >
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn icon-btn" data-theme-toggle>
+            <i class="bi bi-moon-stars" data-theme-icon aria-hidden="true"></i
+            ><span data-theme-label>Dark mode</span></button
+          ><button
+            type="button"
+            class="btn icon-btn"
+            aria-label="View notifications"
+            data-toast="You are all caught up. These are demo notifications."
+          >
+            <i class="bi bi-bell" aria-hidden="true"></i></button
+          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="user-label small"
+            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+          >
+        </div>
+      </header>
+      <main id="main">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <h1 class="mt-2 mb-0">List groups</h1>
+            <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
+          </div>
+        </div>
+        <div class="catalog-toolbar">
+          <a class="btn btn-outline-secondary btn-sm" href="index.html"
+            ><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i> All 29 references</a
+          >
+          <details class="component-directory">
+            <summary>Browse components</summary>
+            <nav class="doc-list" aria-label="Component documentation">
+              <a href="buttons.html">Buttons</a><a href="alerts-toasts.html">Alerts & toasts</a
+              ><a href="cards.html">Cards</a><a href="forms.html">Forms</a
+              ><a href="tables.html">Tables</a><a href="modals.html">Modals</a
+              ><a href="navigation.html">Navigation</a><a href="accordion.html">Accordion</a
+              ><a href="tabs-pills.html">Tabs & pills</a><a href="dropdowns.html">Dropdowns</a
+              ><a href="tooltips.html">Tooltips</a><a href="popovers.html">Popovers</a
+              ><a href="badges.html">Badges</a><a href="breadcrumbs.html">Breadcrumbs</a
+              ><a href="button-groups.html">Button groups</a><a href="carousel.html">Carousel</a
+              ><a href="collapse.html">Collapse</a
+              ><a href="list-groups.html" aria-current="page">List groups</a
+              ><a href="navbars.html">Navbars</a><a href="offcanvas.html">Offcanvas</a
+              ><a href="pagination.html">Pagination</a><a href="placeholders.html">Placeholders</a
+              ><a href="progress.html">Progress</a><a href="scrollspy.html">Scrollspy</a
+              ><a href="spinners.html">Spinners</a><a href="close-button.html">Close button</a
+              ><a href="grid.html">Grid & layout</a
+              ><a href="typography.html">Typography & utilities</a><a href="icons.html">Icons</a>
+            </nav>
+          </details>
+        </div>
+        <section class="panel panel-body component-example" aria-labelledby="heading-list-groups">
+          <h2 id="heading-list-groups">List groups</h2>
+          <p class="docs-intro muted">Selectable list-group tabs and a native checkbox list.</p>
+          <div class="demo-area">
+            <div class="row g-3">
+              <div class="col-md-5">
+                <div class="list-group" role="tablist" aria-label="Editorial queues">
+                  <button
+                    type="button"
+                    class="list-group-item list-group-item-action active"
+                    id="queueDrafts"
+                    data-bs-toggle="list"
+                    data-bs-target="#queueDraftPanel"
+                    role="tab"
+                    aria-controls="queueDraftPanel"
+                    aria-selected="true"
+                  >
+                    Draft queue</button
+                  ><button
+                    type="button"
+                    class="list-group-item list-group-item-action"
+                    id="queueReview"
+                    data-bs-toggle="list"
+                    data-bs-target="#queueReviewPanel"
+                    role="tab"
+                    aria-controls="queueReviewPanel"
+                    aria-selected="false"
+                  >
+                    Review queue
+                  </button>
+                </div>
+              </div>
+              <div class="col-md-7">
+                <div class="tab-content">
+                  <div
+                    class="tab-pane fade show active"
+                    id="queueDraftPanel"
+                    role="tabpanel"
+                    aria-labelledby="queueDrafts"
+                    tabindex="0"
+                  >
+                    Two illustrative stories are in the draft queue.
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="queueReviewPanel"
+                    role="tabpanel"
+                    aria-labelledby="queueReview"
+                    tabindex="0"
+                  >
+                    Three illustrative chapters await review.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <ul class="list-group mt-4">
+              <li class="list-group-item">
+                <input class="form-check-input me-2" type="checkbox" id="checkLettering" /><label
+                  for="checkLettering"
+                  >Check lettering</label
+                >
+              </li>
+              <li class="list-group-item">
+                <input class="form-check-input me-2" type="checkbox" id="checkMargins" /><label
+                  for="checkMargins"
+                  >Check panel margins</label
+                >
+              </li>
+            </ul>
+          </div>
+          <p class="dependency-note">
+            <strong>Setup & accessibility:</strong> Bootstrap Tab handles data-bs-toggle=list. Arrow
+            keys navigate selected queue tabs. Checkboxes use native labels and Space to toggle;
+            selections are not saved.
+          </p>
+          <div class="code-block">
+            <div class="code-toolbar">
+              <span>HTML / LIST GROUPS</span
+              ><button type="button" class="btn btn-sm icon-btn" data-copy="snippet-list-groups">
+                <i class="bi bi-clipboard" aria-hidden="true"></i
+                ><span data-button-label>Copy snippet</span>
+              </button>
+            </div>
+            <pre><code id="snippet-list-groups">&lt;div class=&quot;row g-3&quot;&gt;
+  &lt;div class=&quot;col-md-5&quot;&gt;
+    &lt;div class=&quot;list-group&quot; role=&quot;tablist&quot; aria-label=&quot;Editorial queues&quot;&gt;
+      &lt;button
+        type=&quot;button&quot;
+        class=&quot;list-group-item list-group-item-action active&quot;
+        id=&quot;queueDrafts&quot;
+        data-bs-toggle=&quot;list&quot;
+        data-bs-target=&quot;#queueDraftPanel&quot;
+        role=&quot;tab&quot;
+        aria-controls=&quot;queueDraftPanel&quot;
+        aria-selected=&quot;true&quot;
+      &gt;
+        Draft queue&lt;/button
+      &gt;&lt;button
+        type=&quot;button&quot;
+        class=&quot;list-group-item list-group-item-action&quot;
+        id=&quot;queueReview&quot;
+        data-bs-toggle=&quot;list&quot;
+        data-bs-target=&quot;#queueReviewPanel&quot;
+        role=&quot;tab&quot;
+        aria-controls=&quot;queueReviewPanel&quot;
+        aria-selected=&quot;false&quot;
+      &gt;
+        Review queue
+      &lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;col-md-7&quot;&gt;
+    &lt;div class=&quot;tab-content&quot;&gt;
+      &lt;div
+        class=&quot;tab-pane fade show active&quot;
+        id=&quot;queueDraftPanel&quot;
+        role=&quot;tabpanel&quot;
+        aria-labelledby=&quot;queueDrafts&quot;
+        tabindex=&quot;0&quot;
+      &gt;
+        Two illustrative stories are in the draft queue.
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;tab-pane fade&quot;
+        id=&quot;queueReviewPanel&quot;
+        role=&quot;tabpanel&quot;
+        aria-labelledby=&quot;queueReview&quot;
+        tabindex=&quot;0&quot;
+      &gt;
+        Three illustrative chapters await review.
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;ul class=&quot;list-group mt-4&quot;&gt;
+  &lt;li class=&quot;list-group-item&quot;&gt;
+    &lt;input class=&quot;form-check-input me-2&quot; type=&quot;checkbox&quot; id=&quot;checkLettering&quot; /&gt;&lt;label
+      for=&quot;checkLettering&quot;
+      &gt;Check lettering&lt;/label
+    &gt;
+  &lt;/li&gt;
+  &lt;li class=&quot;list-group-item&quot;&gt;
+    &lt;input class=&quot;form-check-input me-2&quot; type=&quot;checkbox&quot; id=&quot;checkMargins&quot; /&gt;&lt;label
+      for=&quot;checkMargins&quot;
+      &gt;Check panel margins&lt;/label
+    &gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+</code></pre>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
+      </footer>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">SUMI / Notification</strong
+          ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="toast-body"></div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="demoModal"
+      tabindex="-1"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close modal"
+            >
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="modal-body">
+            This is a demo modal. All template data is illustrative, with no backend connection.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+              Cancel</button
+            ><button
+              type="button"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+              data-toast="The note was confirmed in this demo."
+            >
+              Confirm demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/vendor/jquery.min.js"></script>
+    <script src="../assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/vendor/dataTables.min.js"></script>
+
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/forms.js"></script>
+    <script src="../assets/js/tables.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+    <script src="../assets/js/catalog.js"></script>
+  </body>
+</html>

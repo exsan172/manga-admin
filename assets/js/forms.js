@@ -12,12 +12,23 @@ function setFormFeedback(form, message) {
   return feedback;
 }
 
+function setPasswordVisibility(button, isVisible) {
+  const passwordInput = document.getElementById(button.dataset.passwordToggle);
+  passwordInput.type = isVisible ? 'text' : 'password';
+  window.SumiUI.setButtonLabel(
+    button,
+    isVisible ? 'Hide' : 'Show',
+    isVisible ? 'eye-slash' : 'eye',
+  );
+  button.setAttribute('aria-pressed', String(isVisible));
+  const fieldName = passwordInput.name === 'confirm' ? 'password confirmation' : 'password';
+  button.setAttribute('aria-label', `${isVisible ? 'Hide' : 'Show'} ${fieldName}`);
+}
+
 function resetPasswordVisibility(form) {
-  form.querySelectorAll('[data-password-toggle]').forEach((button) => {
-    document.getElementById(button.dataset.passwordToggle).type = 'password';
-    button.textContent = 'Show';
-    button.setAttribute('aria-pressed', 'false');
-  });
+  form
+    .querySelectorAll('[data-password-toggle]')
+    .forEach((button) => setPasswordVisibility(button, false));
 }
 
 function setupDemoForm(form) {
@@ -54,12 +65,10 @@ function setupDemoForm(form) {
 
 function setupPasswordToggles() {
   document.querySelectorAll('[data-password-toggle]').forEach((button) => {
+    setPasswordVisibility(button, false);
     button.addEventListener('click', () => {
       const passwordInput = document.getElementById(button.dataset.passwordToggle);
-      const showPassword = passwordInput.type === 'password';
-      passwordInput.type = showPassword ? 'text' : 'password';
-      button.textContent = showPassword ? 'Hide' : 'Show';
-      button.setAttribute('aria-pressed', String(showPassword));
+      setPasswordVisibility(button, passwordInput.type === 'password');
     });
   });
 }

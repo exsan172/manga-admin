@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+    />
+    <title>Accordion — SUMI Admin</title>
+    <script src="../assets/js/icons.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="../assets/css/vendor/dataTables.min.css" />
+    <link rel="stylesheet" href="../assets/css/vendor/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components/buttons.css" />
+    <link rel="stylesheet" href="../assets/css/components/cards.css" />
+    <link rel="stylesheet" href="../assets/css/components/forms.css" />
+    <link rel="stylesheet" href="../assets/css/components/feedback.css" />
+    <link rel="stylesheet" href="../assets/css/components/modals.css" />
+    <link rel="stylesheet" href="../assets/css/components/tables.css" />
+    <link rel="stylesheet" href="../assets/css/components/documentation.css" />
+    <link rel="stylesheet" href="../assets/css/components/navigation.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+    <link rel="stylesheet" href="../assets/css/components/catalog.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside
+      class="sidebar offcanvas-lg offcanvas-start"
+      tabindex="-1"
+      id="sidebar"
+      aria-labelledby="sidebarTitle"
+    >
+      <div class="offcanvas-header">
+        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        ><button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          data-bs-target="#sidebar"
+          aria-label="Close navigation"
+        >
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="d-none d-lg-block">
+          <a class="brand" href="../index.html" aria-label="SUMI home"
+            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          >
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav aria-label="Main navigation" class="nav flex-column">
+          <a class="nav-link" href="../index.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-grid-1x2" aria-hidden="true"></i></span
+            >Dashboard</a
+          ><a class="nav-link" href="../tables.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-journal-text" aria-hidden="true"></i></span
+            >Manga collection</a
+          ><a class="nav-link" href="../forms.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
+            >Forms</a
+          ><a class="nav-link active" aria-current="page" href="../docs/index.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-collection" aria-hidden="true"></i></span
+            >Documentation</a
+          ><a class="nav-link" href="../login.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-arrow-up-right" aria-hidden="true"></i></span
+            >Authentication pages</a
+          >
+        </nav>
+        <div class="nav-label">DESIGN SYSTEM</div>
+        <nav class="nav flex-column" aria-label="Components">
+          <a class="nav-link" href="../docs/navigation.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-list" aria-hidden="true"></i></span
+            >Navigation</a
+          ><a class="nav-link" href="../docs/modals.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-window" aria-hidden="true"></i></span
+            >Modals & dialogs</a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <span class="eyebrow">VOL. 01 / TEMPLATE</span>
+          <h3 class="mt-2">MAKE YOUR STORY.</h3>
+          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <a class="small fw-bold" href="../docs/index.html"
+            >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+          ></a>
+        </div>
+        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn icon-btn mobile-menu"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebar"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            <i class="bi bi-list" aria-hidden="true"></i></button
+          ><span class="crumb"
+            >Workspace <span class="mx-2">/</span>
+            <strong class="text-body">Accordion</strong></span
+          >
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn icon-btn" data-theme-toggle>
+            <i class="bi bi-moon-stars" data-theme-icon aria-hidden="true"></i
+            ><span data-theme-label>Dark mode</span></button
+          ><button
+            type="button"
+            class="btn icon-btn"
+            aria-label="View notifications"
+            data-toast="You are all caught up. These are demo notifications."
+          >
+            <i class="bi bi-bell" aria-hidden="true"></i></button
+          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="user-label small"
+            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+          >
+        </div>
+      </header>
+      <main id="main">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <h1 class="mt-2 mb-0">Accordion</h1>
+            <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
+          </div>
+        </div>
+        <div class="catalog-toolbar">
+          <a class="btn btn-outline-secondary btn-sm" href="index.html"
+            ><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i> All 29 references</a
+          >
+          <details class="component-directory">
+            <summary>Browse components</summary>
+            <nav class="doc-list" aria-label="Component documentation">
+              <a href="buttons.html">Buttons</a><a href="alerts-toasts.html">Alerts & toasts</a
+              ><a href="cards.html">Cards</a><a href="forms.html">Forms</a
+              ><a href="tables.html">Tables</a><a href="modals.html">Modals</a
+              ><a href="navigation.html">Navigation</a
+              ><a href="accordion.html" aria-current="page">Accordion</a
+              ><a href="tabs-pills.html">Tabs & pills</a><a href="dropdowns.html">Dropdowns</a
+              ><a href="tooltips.html">Tooltips</a><a href="popovers.html">Popovers</a
+              ><a href="badges.html">Badges</a><a href="breadcrumbs.html">Breadcrumbs</a
+              ><a href="button-groups.html">Button groups</a><a href="carousel.html">Carousel</a
+              ><a href="collapse.html">Collapse</a><a href="list-groups.html">List groups</a
+              ><a href="navbars.html">Navbars</a><a href="offcanvas.html">Offcanvas</a
+              ><a href="pagination.html">Pagination</a><a href="placeholders.html">Placeholders</a
+              ><a href="progress.html">Progress</a><a href="scrollspy.html">Scrollspy</a
+              ><a href="spinners.html">Spinners</a><a href="close-button.html">Close button</a
+              ><a href="grid.html">Grid & layout</a
+              ><a href="typography.html">Typography & utilities</a><a href="icons.html">Icons</a>
+            </nav>
+          </details>
+        </div>
+        <section class="panel panel-body component-example" aria-labelledby="heading-accordion">
+          <h2 id="heading-accordion">Accordion</h2>
+          <p class="docs-intro muted">Expand one chapter at a time. The first panel starts open.</p>
+          <div class="demo-area">
+            <div class="accordion" id="chapterAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#chapterOne"
+                    aria-expanded="true"
+                    aria-controls="chapterOne"
+                  >
+                    Chapter 01 — The first line
+                  </button>
+                </h3>
+                <div
+                  id="chapterOne"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#chapterAccordion"
+                >
+                  <div class="accordion-body">
+                    Every story starts with a single line. This chapter is open.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#chapterTwo"
+                    aria-expanded="false"
+                    aria-controls="chapterTwo"
+                  >
+                    Chapter 02 — Beyond the frame
+                  </button>
+                </h3>
+                <div
+                  id="chapterTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#chapterAccordion"
+                >
+                  <div class="accordion-body">
+                    Chapter two is now open. Only one chapter stays expanded.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="dependency-note">
+            <strong>Setup & accessibility:</strong> Bootstrap Collapse uses data-bs-parent for
+            exclusive panels. Each native button supports Enter/Space and exposes aria-expanded and
+            aria-controls. Tab moves between chapter buttons; Bootstrap does not add custom
+            arrow-key accordion navigation.
+          </p>
+          <div class="code-block">
+            <div class="code-toolbar">
+              <span>HTML / ACCORDION</span
+              ><button type="button" class="btn btn-sm icon-btn" data-copy="snippet-accordion">
+                <i class="bi bi-clipboard" aria-hidden="true"></i
+                ><span data-button-label>Copy snippet</span>
+              </button>
+            </div>
+            <pre><code id="snippet-accordion">&lt;div class=&quot;accordion&quot; id=&quot;chapterAccordion&quot;&gt;
+  &lt;div class=&quot;accordion-item&quot;&gt;
+    &lt;h3 class=&quot;accordion-header&quot;&gt;
+      &lt;button
+        class=&quot;accordion-button&quot;
+        type=&quot;button&quot;
+        data-bs-toggle=&quot;collapse&quot;
+        data-bs-target=&quot;#chapterOne&quot;
+        aria-expanded=&quot;true&quot;
+        aria-controls=&quot;chapterOne&quot;
+      &gt;
+        Chapter 01 — The first line
+      &lt;/button&gt;
+    &lt;/h3&gt;
+    &lt;div
+      id=&quot;chapterOne&quot;
+      class=&quot;accordion-collapse collapse show&quot;
+      data-bs-parent=&quot;#chapterAccordion&quot;
+    &gt;
+      &lt;div class=&quot;accordion-body&quot;&gt;
+        Every story starts with a single line. This chapter is open.
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;accordion-item&quot;&gt;
+    &lt;h3 class=&quot;accordion-header&quot;&gt;
+      &lt;button
+        class=&quot;accordion-button collapsed&quot;
+        type=&quot;button&quot;
+        data-bs-toggle=&quot;collapse&quot;
+        data-bs-target=&quot;#chapterTwo&quot;
+        aria-expanded=&quot;false&quot;
+        aria-controls=&quot;chapterTwo&quot;
+      &gt;
+        Chapter 02 — Beyond the frame
+      &lt;/button&gt;
+    &lt;/h3&gt;
+    &lt;div
+      id=&quot;chapterTwo&quot;
+      class=&quot;accordion-collapse collapse&quot;
+      data-bs-parent=&quot;#chapterAccordion&quot;
+    &gt;
+      &lt;div class=&quot;accordion-body&quot;&gt;
+        Chapter two is now open. Only one chapter stays expanded.
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
+      </footer>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">SUMI / Notification</strong
+          ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="toast-body"></div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="demoModal"
+      tabindex="-1"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close modal"
+            >
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="modal-body">
+            This is a demo modal. All template data is illustrative, with no backend connection.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+              Cancel</button
+            ><button
+              type="button"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+              data-toast="The note was confirmed in this demo."
+            >
+              Confirm demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/vendor/jquery.min.js"></script>
+    <script src="../assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/vendor/dataTables.min.js"></script>
+
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/forms.js"></script>
+    <script src="../assets/js/tables.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+    <script src="../assets/js/catalog.js"></script>
+  </body>
+</html>

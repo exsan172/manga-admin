@@ -15,7 +15,12 @@
     const isDark = document.documentElement.dataset.bsTheme === 'dark';
     document.querySelectorAll('[data-theme-toggle]').forEach((button) => {
       button.setAttribute('aria-pressed', String(isDark));
-      button.textContent = isDark ? '☀ Light mode' : '◐ Dark mode';
+      window.SumiUI.setButtonLabel(
+        button,
+        isDark ? 'Light mode' : 'Dark mode',
+        isDark ? 'sun' : 'moon-stars',
+      );
+      button.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
     });
   }
 

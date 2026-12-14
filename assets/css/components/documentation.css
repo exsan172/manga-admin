@@ -49,3 +49,6 @@ pre {
   position: fixed;
   opacity: 0;
 }
+code {
+  color: var(--ink);
+}

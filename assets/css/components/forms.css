@@ -31,3 +31,48 @@
 .invalid-feedback {
   font-weight: 700;
 }
+/* Validation remains monochrome; the message and border weight carry meaning. */
+.invalid-feedback,
+.was-validated .form-check-input:invalid ~ .form-check-label {
+  color: var(--ink);
+}
+.was-validated .form-control:valid,
+.was-validated .form-control:invalid,
+.was-validated .form-select:valid,
+.was-validated .form-select:invalid {
+  border-color: var(--line);
+  background-image: none;
+}
+.was-validated .form-control:invalid,
+.was-validated .form-select:invalid {
+  border-width: 2px;
+}
+.was-validated .form-check-input:valid,
+.was-validated .form-check-input:invalid {
+  border-color: var(--line);
+}
+.was-validated .form-control:valid:focus,
+.was-validated .form-control:invalid:focus,
+.was-validated .form-select:valid:focus,
+.was-validated .form-select:invalid:focus,
+.was-validated .form-check-input:valid:focus,
+.was-validated .form-check-input:invalid:focus {
+  box-shadow: 0 0 0 3px var(--soft);
+}
+.was-validated .form-check-input:valid:checked,
+.was-validated .form-check-input:invalid:checked {
+  background-color: var(--ink);
+}
+.form-switch .form-check-input {
+  background-image: radial-gradient(circle, var(--ink) 0 45%, transparent 46%);
+  background-size: 1em 1em;
+}
+.form-switch .form-check-input:checked {
+  background-image: radial-gradient(circle, var(--paper) 0 45%, transparent 46%);
+}
+.form-range:focus::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px var(--soft);
+}
+.form-range:focus::-moz-range-thumb {
+  box-shadow: 0 0 0 3px var(--soft);
+}

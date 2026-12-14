@@ -40,13 +40,13 @@ function setupSnippetCopyButtons() {
 
       try {
         await copyText(snippet.textContent);
-        button.textContent = 'Copied ✓';
+        window.SumiUI.setButtonLabel(button, 'Copied', 'check2');
         showToast('Snippet copied to the clipboard.');
         window.setTimeout(() => {
-          button.textContent = 'Copy snippet';
+          window.SumiUI.setButtonLabel(button, 'Copy snippet', 'clipboard');
         }, 2000);
       } catch {
-        button.textContent = 'Select the text to copy';
+        window.SumiUI.setButtonLabel(button, 'Select the text to copy', 'exclamation-circle');
         showToast('Clipboard unavailable. Select the snippet and copy it manually.');
       } finally {
         button.focus();
