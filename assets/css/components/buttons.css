@@ -1,0 +1,6 @@
+.btn{border-radius:0;border:1.5px solid var(--line);font-size:12px;font-weight:700;padding:10px 16px;box-shadow:3px 3px 0 var(--line)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--line)}
+.btn:active{transform:translate(2px,2px);box-shadow:none}
+.btn-primary{--bs-btn-bg:var(--ink);--bs-btn-color:var(--paper);--bs-btn-hover-bg:var(--muted);--bs-btn-hover-color:var(--paper);--bs-btn-active-bg:var(--ink);--bs-btn-active-color:var(--paper);--bs-btn-border-color:var(--line);--bs-btn-hover-border-color:var(--line)}
+.btn-outline-secondary,.btn-light{background:var(--surface);color:var(--ink);--bs-btn-hover-bg:var(--soft);--bs-btn-hover-color:var(--ink)}
+.btn-sm{padding:6px 11px}

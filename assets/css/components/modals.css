@@ -1,0 +1,2 @@
+.modal-content,.toast,.dropdown-menu{border:2px solid var(--line);border-radius:0;background:var(--surface);color:var(--ink)}
+.btn-close{opacity:1}
