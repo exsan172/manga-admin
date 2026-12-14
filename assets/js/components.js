@@ -40,13 +40,13 @@ function setupSnippetCopyButtons() {
 
       try {
         await copyText(snippet.textContent);
-        window.SumiUI.setButtonLabel(button, 'Copied', 'check2');
+        window.MangaAdminUI.setButtonLabel(button, 'Copied', 'check2');
         showToast('Snippet copied to the clipboard.');
         window.setTimeout(() => {
-          window.SumiUI.setButtonLabel(button, 'Copy snippet', 'clipboard');
+          window.MangaAdminUI.setButtonLabel(button, 'Copy snippet', 'clipboard');
         }, 2000);
       } catch {
-        window.SumiUI.setButtonLabel(button, 'Select the text to copy', 'exclamation-circle');
+        window.MangaAdminUI.setButtonLabel(button, 'Select the text to copy', 'exclamation-circle');
         showToast('Clipboard unavailable. Select the snippet and copy it manually.');
       } finally {
         button.focus();

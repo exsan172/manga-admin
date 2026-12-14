@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>Carousel — SUMI Admin</title>
+    <title>Carousel — Manga Admin</title>
     <script src="../assets/js/icons.js"></script>
     <script src="../assets/js/theme.js"></script>
     <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="../index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="../tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link" href="../forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="../docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -128,16 +129,16 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
             <h1 class="mt-2 mb-0">Carousel</h1>
             <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
           </div>
@@ -171,43 +172,44 @@
         <section class="panel panel-body component-example" aria-labelledby="heading-carousel">
           <h2 id="heading-carousel">Carousel</h2>
           <p class="docs-intro muted">
-            A manually controlled, three-panel carousel. Autoplay is intentionally disabled.
+            A manually controlled carousel of business highlights. Autoplay is intentionally
+            disabled.
           </p>
           <div class="demo-area">
             <div
-              id="storyCarousel"
+              id="projectCarousel"
               class="carousel slide"
               data-bs-interval="false"
               tabindex="0"
-              aria-label="Story panels"
+              aria-label="Project highlights"
             >
               <div class="carousel-inner">
                 <div class="carousel-item active">
                   <div class="carousel-panel">
                     <span class="eyebrow">PANEL 01 / 03</span>
-                    <h3>The first line</h3>
-                    <p>A new world begins on a blank page.</p>
+                    <h3>Planning overview</h3>
+                    <p>Set priorities, align the team, and define success.</p>
                   </div>
                 </div>
                 <div class="carousel-item">
                   <div class="carousel-panel">
                     <span class="eyebrow">PANEL 02 / 03</span>
-                    <h3>Beyond the frame</h3>
-                    <p>Give every character a story worth telling.</p>
+                    <h3>Project delivery</h3>
+                    <p>Track milestones, budgets, and customer expectations.</p>
                   </div>
                 </div>
                 <div class="carousel-item">
                   <div class="carousel-panel">
                     <span class="eyebrow">PANEL 03 / 03</span>
-                    <h3>The next chapter</h3>
-                    <p>Keep drawing. Keep discovering.</p>
+                    <h3>Team review</h3>
+                    <p>Review outcomes and decide what comes next.</p>
                   </div>
                 </div>
               </div>
               <button
                 class="carousel-control-prev"
                 type="button"
-                data-bs-target="#storyCarousel"
+                data-bs-target="#projectCarousel"
                 data-bs-slide="prev"
               >
                 <i class="bi bi-chevron-left" aria-hidden="true"></i
@@ -215,7 +217,7 @@
               ><button
                 class="carousel-control-next"
                 type="button"
-                data-bs-target="#storyCarousel"
+                data-bs-target="#projectCarousel"
                 data-bs-slide="next"
               >
                 <i class="bi bi-chevron-right" aria-hidden="true"></i
@@ -241,39 +243,39 @@
               </button>
             </div>
             <pre><code id="snippet-carousel">&lt;div
-  id=&quot;storyCarousel&quot;
+  id=&quot;projectCarousel&quot;
   class=&quot;carousel slide&quot;
   data-bs-interval=&quot;false&quot;
   tabindex=&quot;0&quot;
-  aria-label=&quot;Story panels&quot;
+  aria-label=&quot;Project highlights&quot;
 &gt;
   &lt;div class=&quot;carousel-inner&quot;&gt;
     &lt;div class=&quot;carousel-item active&quot;&gt;
       &lt;div class=&quot;carousel-panel&quot;&gt;
         &lt;span class=&quot;eyebrow&quot;&gt;PANEL 01 / 03&lt;/span&gt;
-        &lt;h3&gt;The first line&lt;/h3&gt;
-        &lt;p&gt;A new world begins on a blank page.&lt;/p&gt;
+        &lt;h3&gt;Planning overview&lt;/h3&gt;
+        &lt;p&gt;Set priorities, align the team, and define success.&lt;/p&gt;
       &lt;/div&gt;
     &lt;/div&gt;
     &lt;div class=&quot;carousel-item&quot;&gt;
       &lt;div class=&quot;carousel-panel&quot;&gt;
         &lt;span class=&quot;eyebrow&quot;&gt;PANEL 02 / 03&lt;/span&gt;
-        &lt;h3&gt;Beyond the frame&lt;/h3&gt;
-        &lt;p&gt;Give every character a story worth telling.&lt;/p&gt;
+        &lt;h3&gt;Project delivery&lt;/h3&gt;
+        &lt;p&gt;Track milestones, budgets, and customer expectations.&lt;/p&gt;
       &lt;/div&gt;
     &lt;/div&gt;
     &lt;div class=&quot;carousel-item&quot;&gt;
       &lt;div class=&quot;carousel-panel&quot;&gt;
         &lt;span class=&quot;eyebrow&quot;&gt;PANEL 03 / 03&lt;/span&gt;
-        &lt;h3&gt;The next chapter&lt;/h3&gt;
-        &lt;p&gt;Keep drawing. Keep discovering.&lt;/p&gt;
+        &lt;h3&gt;Team review&lt;/h3&gt;
+        &lt;p&gt;Review outcomes and decide what comes next.&lt;/p&gt;
       &lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
   &lt;button
     class=&quot;carousel-control-prev&quot;
     type=&quot;button&quot;
-    data-bs-target=&quot;#storyCarousel&quot;
+    data-bs-target=&quot;#projectCarousel&quot;
     data-bs-slide=&quot;prev&quot;
   &gt;
     &lt;i class=&quot;bi bi-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i
@@ -281,7 +283,7 @@
   &gt;&lt;button
     class=&quot;carousel-control-next&quot;
     type=&quot;button&quot;
-    data-bs-target=&quot;#storyCarousel&quot;
+    data-bs-target=&quot;#projectCarousel&quot;
     data-bs-slide=&quot;next&quot;
   &gt;
     &lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i
@@ -296,14 +298,14 @@
         </section>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -321,7 +323,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"

@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>List groups — SUMI Admin</title>
+    <title>List groups — Manga Admin</title>
     <script src="../assets/js/icons.js"></script>
     <script src="../assets/js/theme.js"></script>
     <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="../index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="../tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link" href="../forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="../docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -129,16 +130,16 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
             <h1 class="mt-2 mb-0">List groups</h1>
             <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
           </div>
@@ -175,18 +176,18 @@
           <div class="demo-area">
             <div class="row g-3">
               <div class="col-md-5">
-                <div class="list-group" role="tablist" aria-label="Editorial queues">
+                <div class="list-group" role="tablist" aria-label="Project queues">
                   <button
                     type="button"
                     class="list-group-item list-group-item-action active"
-                    id="queueDrafts"
+                    id="queuePlanned"
                     data-bs-toggle="list"
-                    data-bs-target="#queueDraftPanel"
+                    data-bs-target="#queuePlanningPanel"
                     role="tab"
-                    aria-controls="queueDraftPanel"
+                    aria-controls="queuePlanningPanel"
                     aria-selected="true"
                   >
-                    Draft queue</button
+                    Planning queue</button
                   ><button
                     type="button"
                     class="list-group-item list-group-item-action"
@@ -205,12 +206,12 @@
                 <div class="tab-content">
                   <div
                     class="tab-pane fade show active"
-                    id="queueDraftPanel"
+                    id="queuePlanningPanel"
                     role="tabpanel"
-                    aria-labelledby="queueDrafts"
+                    aria-labelledby="queuePlanned"
                     tabindex="0"
                   >
-                    Two illustrative stories are in the draft queue.
+                    Two sample projects are in the planning queue.
                   </div>
                   <div
                     class="tab-pane fade"
@@ -219,22 +220,22 @@
                     aria-labelledby="queueReview"
                     tabindex="0"
                   >
-                    Three illustrative chapters await review.
+                    Three sample tasks await review.
                   </div>
                 </div>
               </div>
             </div>
             <ul class="list-group mt-4">
               <li class="list-group-item">
-                <input class="form-check-input me-2" type="checkbox" id="checkLettering" /><label
-                  for="checkLettering"
-                  >Check lettering</label
+                <input class="form-check-input me-2" type="checkbox" id="checkRequirements" /><label
+                  for="checkRequirements"
+                  >Confirm requirements</label
                 >
               </li>
               <li class="list-group-item">
-                <input class="form-check-input me-2" type="checkbox" id="checkMargins" /><label
-                  for="checkMargins"
-                  >Check panel margins</label
+                <input class="form-check-input me-2" type="checkbox" id="checkBudget" /><label
+                  for="checkBudget"
+                  >Review budget</label
                 >
               </li>
             </ul>
@@ -254,18 +255,18 @@
             </div>
             <pre><code id="snippet-list-groups">&lt;div class=&quot;row g-3&quot;&gt;
   &lt;div class=&quot;col-md-5&quot;&gt;
-    &lt;div class=&quot;list-group&quot; role=&quot;tablist&quot; aria-label=&quot;Editorial queues&quot;&gt;
+    &lt;div class=&quot;list-group&quot; role=&quot;tablist&quot; aria-label=&quot;Project queues&quot;&gt;
       &lt;button
         type=&quot;button&quot;
         class=&quot;list-group-item list-group-item-action active&quot;
-        id=&quot;queueDrafts&quot;
+        id=&quot;queuePlanned&quot;
         data-bs-toggle=&quot;list&quot;
-        data-bs-target=&quot;#queueDraftPanel&quot;
+        data-bs-target=&quot;#queuePlanningPanel&quot;
         role=&quot;tab&quot;
-        aria-controls=&quot;queueDraftPanel&quot;
+        aria-controls=&quot;queuePlanningPanel&quot;
         aria-selected=&quot;true&quot;
       &gt;
-        Draft queue&lt;/button
+        Planning queue&lt;/button
       &gt;&lt;button
         type=&quot;button&quot;
         class=&quot;list-group-item list-group-item-action&quot;
@@ -284,12 +285,12 @@
     &lt;div class=&quot;tab-content&quot;&gt;
       &lt;div
         class=&quot;tab-pane fade show active&quot;
-        id=&quot;queueDraftPanel&quot;
+        id=&quot;queuePlanningPanel&quot;
         role=&quot;tabpanel&quot;
-        aria-labelledby=&quot;queueDrafts&quot;
+        aria-labelledby=&quot;queuePlanned&quot;
         tabindex=&quot;0&quot;
       &gt;
-        Two illustrative stories are in the draft queue.
+        Two sample projects are in the planning queue.
       &lt;/div&gt;
       &lt;div
         class=&quot;tab-pane fade&quot;
@@ -298,22 +299,22 @@
         aria-labelledby=&quot;queueReview&quot;
         tabindex=&quot;0&quot;
       &gt;
-        Three illustrative chapters await review.
+        Three sample tasks await review.
       &lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
 &lt;/div&gt;
 &lt;ul class=&quot;list-group mt-4&quot;&gt;
   &lt;li class=&quot;list-group-item&quot;&gt;
-    &lt;input class=&quot;form-check-input me-2&quot; type=&quot;checkbox&quot; id=&quot;checkLettering&quot; /&gt;&lt;label
-      for=&quot;checkLettering&quot;
-      &gt;Check lettering&lt;/label
+    &lt;input class=&quot;form-check-input me-2&quot; type=&quot;checkbox&quot; id=&quot;checkRequirements&quot; /&gt;&lt;label
+      for=&quot;checkRequirements&quot;
+      &gt;Confirm requirements&lt;/label
     &gt;
   &lt;/li&gt;
   &lt;li class=&quot;list-group-item&quot;&gt;
-    &lt;input class=&quot;form-check-input me-2&quot; type=&quot;checkbox&quot; id=&quot;checkMargins&quot; /&gt;&lt;label
-      for=&quot;checkMargins&quot;
-      &gt;Check panel margins&lt;/label
+    &lt;input class=&quot;form-check-input me-2&quot; type=&quot;checkbox&quot; id=&quot;checkBudget&quot; /&gt;&lt;label
+      for=&quot;checkBudget&quot;
+      &gt;Review budget&lt;/label
     &gt;
   &lt;/li&gt;
 &lt;/ul&gt;
@@ -322,14 +323,14 @@
         </section>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -347,7 +348,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"

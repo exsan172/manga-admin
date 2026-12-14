@@ -1,11 +1,11 @@
 /** Genuine DataTables with local data and explicit English labels. */
 const tableLanguage = {
-  search: 'Search manga:',
+  search: 'Search projects:',
   lengthMenu: 'Show _MENU_ rows',
-  info: 'Showing _START_–_END_ of _TOTAL_ manga',
-  infoEmpty: 'No manga to display',
-  infoFiltered: '(filtered from _MAX_ manga)',
-  zeroRecords: 'No matching manga found.',
+  info: 'Showing _START_–_END_ of _TOTAL_ projects',
+  infoEmpty: 'No projects to display',
+  infoFiltered: '(filtered from _MAX_ projects)',
+  zeroRecords: 'No matching projects found.',
   emptyTable: 'No data available',
   paginate: { first: 'First', previous: 'Previous', next: 'Next', last: 'Last' },
   aria: {

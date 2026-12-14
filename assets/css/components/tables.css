@@ -78,7 +78,7 @@ div.dt-container .dt-paging {
   min-width: 650px;
 }
 
-.series-no {
+.record-id {
   font: 11px monospace;
   color: var(--muted);
 }

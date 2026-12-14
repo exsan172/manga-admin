@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>Scrollspy — SUMI Admin</title>
+    <title>Scrollspy — Manga Admin</title>
     <script src="../assets/js/icons.js"></script>
     <script src="../assets/js/theme.js"></script>
     <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="../index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="../tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link" href="../forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="../docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -129,16 +130,16 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
             <h1 class="mt-2 mb-0">Scrollspy</h1>
             <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
           </div>
@@ -172,47 +173,47 @@
         <section class="panel panel-body component-example" aria-labelledby="heading-scrollspy">
           <h2 id="heading-scrollspy">Scrollspy</h2>
           <p class="docs-intro muted">
-            Scroll the bordered reading pane. The active chapter link tracks the visible section.
+            Scroll the bordered project pane. The active workflow link tracks the visible section.
           </p>
           <div class="demo-area">
             <nav
-              id="chapterSpyNav"
+              id="projectSpyNav"
               class="nav nav-pills gap-2 mb-3"
-              aria-label="Chapter reading sections"
+              aria-label="Project workflow sections"
             >
-              <a class="nav-link active" href="#spyDraft">Draft</a
-              ><a class="nav-link" href="#spyInk">Ink</a
-              ><a class="nav-link" href="#spyPublish">Publish</a>
+              <a class="nav-link active" href="#spyPlan">Planning</a
+              ><a class="nav-link" href="#spyDeliver">Deliver</a
+              ><a class="nav-link" href="#spyReview">Review</a>
             </nav>
             <div
               class="spy-viewport"
-              data-sumi-scrollspy
-              data-bs-target="#chapterSpyNav"
+              data-project-scrollspy
+              data-bs-target="#projectSpyNav"
               tabindex="0"
-              aria-label="Scrollable chapter preview"
+              aria-label="Scrollable project workflow preview"
             >
-              <section id="spyDraft" class="spy-section" tabindex="0">
-                <h3>Draft</h3>
-                <p>Begin with thumbnail sketches and a clear story direction.</p>
+              <section id="spyPlan" class="spy-section" tabindex="0">
+                <h3>Plan</h3>
+                <p>Plan the scope, schedule, and budget before delivery.</p>
                 <p>
-                  This chapter section is tall enough to scroll independently. Follow the
-                  highlighted navigation item as you move between sections.
+                  Each workflow section scrolls independently. Follow the highlighted navigation
+                  item as you move between phases.
                 </p>
               </section>
-              <section id="spyInk" class="spy-section" tabindex="0">
-                <h3>Ink</h3>
-                <p>Develop the panel rhythm with confident black lines.</p>
+              <section id="spyDeliver" class="spy-section" tabindex="0">
+                <h3>Deliver</h3>
+                <p>Track milestones and keep the team aligned.</p>
                 <p>
-                  This chapter section is tall enough to scroll independently. Follow the
-                  highlighted navigation item as you move between sections.
+                  Each workflow section scrolls independently. Follow the highlighted navigation
+                  item as you move between phases.
                 </p>
               </section>
-              <section id="spyPublish" class="spy-section" tabindex="0">
-                <h3>Publish</h3>
-                <p>Review the final pages before the next chapter begins.</p>
+              <section id="spyReview" class="spy-section" tabindex="0">
+                <h3>Review</h3>
+                <p>Review outcomes and capture the next actions.</p>
                 <p>
-                  This chapter section is tall enough to scroll independently. Follow the
-                  highlighted navigation item as you move between sections.
+                  Each workflow section scrolls independently. Follow the highlighted navigation
+                  item as you move between phases.
                 </p>
               </section>
             </div>
@@ -232,42 +233,42 @@
               </button>
             </div>
             <pre><code id="snippet-scrollspy">&lt;nav
-  id=&quot;chapterSpyNav&quot;
+  id=&quot;projectSpyNav&quot;
   class=&quot;nav nav-pills gap-2 mb-3&quot;
-  aria-label=&quot;Chapter reading sections&quot;
+  aria-label=&quot;Project workflow sections&quot;
 &gt;
-  &lt;a class=&quot;nav-link active&quot; href=&quot;#spyDraft&quot;&gt;Draft&lt;/a
-  &gt;&lt;a class=&quot;nav-link&quot; href=&quot;#spyInk&quot;&gt;Ink&lt;/a
-  &gt;&lt;a class=&quot;nav-link&quot; href=&quot;#spyPublish&quot;&gt;Publish&lt;/a&gt;
+  &lt;a class=&quot;nav-link active&quot; href=&quot;#spyPlan&quot;&gt;Planning&lt;/a
+  &gt;&lt;a class=&quot;nav-link&quot; href=&quot;#spyDeliver&quot;&gt;Deliver&lt;/a
+  &gt;&lt;a class=&quot;nav-link&quot; href=&quot;#spyReview&quot;&gt;Review&lt;/a&gt;
 &lt;/nav&gt;
 &lt;div
   class=&quot;spy-viewport&quot;
-  data-sumi-scrollspy
-  data-bs-target=&quot;#chapterSpyNav&quot;
+  data-project-scrollspy
+  data-bs-target=&quot;#projectSpyNav&quot;
   tabindex=&quot;0&quot;
-  aria-label=&quot;Scrollable chapter preview&quot;
+  aria-label=&quot;Scrollable project workflow preview&quot;
 &gt;
-  &lt;section id=&quot;spyDraft&quot; class=&quot;spy-section&quot; tabindex=&quot;0&quot;&gt;
-    &lt;h3&gt;Draft&lt;/h3&gt;
-    &lt;p&gt;Begin with thumbnail sketches and a clear story direction.&lt;/p&gt;
+  &lt;section id=&quot;spyPlan&quot; class=&quot;spy-section&quot; tabindex=&quot;0&quot;&gt;
+    &lt;h3&gt;Plan&lt;/h3&gt;
+    &lt;p&gt;Plan the scope, schedule, and budget before delivery.&lt;/p&gt;
     &lt;p&gt;
-      This chapter section is tall enough to scroll independently. Follow the
+      This project section is tall enough to scroll independently. Follow the
       highlighted navigation item as you move between sections.
     &lt;/p&gt;
   &lt;/section&gt;
-  &lt;section id=&quot;spyInk&quot; class=&quot;spy-section&quot; tabindex=&quot;0&quot;&gt;
-    &lt;h3&gt;Ink&lt;/h3&gt;
-    &lt;p&gt;Develop the panel rhythm with confident black lines.&lt;/p&gt;
+  &lt;section id=&quot;spyDeliver&quot; class=&quot;spy-section&quot; tabindex=&quot;0&quot;&gt;
+    &lt;h3&gt;Deliver&lt;/h3&gt;
+    &lt;p&gt;Track milestones and keep the team aligned.&lt;/p&gt;
     &lt;p&gt;
-      This chapter section is tall enough to scroll independently. Follow the
+      This project section is tall enough to scroll independently. Follow the
       highlighted navigation item as you move between sections.
     &lt;/p&gt;
   &lt;/section&gt;
-  &lt;section id=&quot;spyPublish&quot; class=&quot;spy-section&quot; tabindex=&quot;0&quot;&gt;
-    &lt;h3&gt;Publish&lt;/h3&gt;
-    &lt;p&gt;Review the final pages before the next chapter begins.&lt;/p&gt;
+  &lt;section id=&quot;spyReview&quot; class=&quot;spy-section&quot; tabindex=&quot;0&quot;&gt;
+    &lt;h3&gt;Review&lt;/h3&gt;
+    &lt;p&gt;Review outcomes and capture the next actions.&lt;/p&gt;
     &lt;p&gt;
-      This chapter section is tall enough to scroll independently. Follow the
+      This project section is tall enough to scroll independently. Follow the
       highlighted navigation item as you move between sections.
     &lt;/p&gt;
   &lt;/section&gt;
@@ -277,14 +278,14 @@
         </section>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -302,7 +303,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"

@@ -2,7 +2,7 @@
 const formMessages = {
   invalid: 'Check the highlighted fields. No data has been processed.',
   auth: 'Simulation complete. No account was created, email sent, password changed, or sign-in session stored.',
-  editor: 'Validation passed. These changes are a simulation and are not saved.',
+  project: 'Validation passed. These project details are a simulation and are not saved.',
 };
 
 function setFormFeedback(form, message) {
@@ -15,7 +15,7 @@ function setFormFeedback(form, message) {
 function setPasswordVisibility(button, isVisible) {
   const passwordInput = document.getElementById(button.dataset.passwordToggle);
   passwordInput.type = isVisible ? 'text' : 'password';
-  window.SumiUI.setButtonLabel(
+  window.MangaAdminUI.setButtonLabel(
     button,
     isVisible ? 'Hide' : 'Show',
     isVisible ? 'eye-slash' : 'eye',
@@ -55,7 +55,7 @@ function setupDemoForm(form) {
       return;
     }
 
-    const message = form.dataset.demoForm === 'auth' ? formMessages.auth : formMessages.editor;
+    const message = form.dataset.demoForm === 'auth' ? formMessages.auth : formMessages.project;
     setFormFeedback(form, message).focus();
     form.reset();
     resetPasswordVisibility(form);

@@ -45,7 +45,7 @@
     <path d="M430 114l9 3 2-33z" fill="#fff" />
   </g>
   <path fill="#fff" stroke="#191919" stroke-width="3" d="M43 153h92v63h-43l-21 19 4-19H43z" />
-  <text x="58" y="194" font-family="sans-serif" font-weight="bold" font-size="20">DRAW!</text>
+  <text x="58" y="194" font-family="sans-serif" font-weight="bold" font-size="16">CREATE!</text>
   <path fill="#fff" stroke="#191919" stroke-width="3" d="M450 231h105v56H450z" />
-  <text x="466" y="268" font-family="sans-serif" font-weight="bold" font-size="25">墨 / 01</text>
+  <text x="466" y="268" font-family="sans-serif" font-weight="bold" font-size="19">MA / 01</text>
 </svg>

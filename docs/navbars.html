@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>Navbars — SUMI Admin</title>
+    <title>Navbars — Manga Admin</title>
     <script src="../assets/js/icons.js"></script>
     <script src="../assets/js/theme.js"></script>
     <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="../index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="../tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link" href="../forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="../docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -128,16 +129,16 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
             <h1 class="mt-2 mb-0">Navbars</h1>
             <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
           </div>
@@ -175,7 +176,7 @@
           <div class="demo-area">
             <nav class="navbar navbar-expand-md demo-navbar" aria-label="Demo navbar">
               <div class="container-fluid">
-                <a class="navbar-brand display-ink" href="../index.html">SUMI / STUDIO</a
+                <a class="navbar-brand display-ink" href="../index.html">Manga Admin</a
                 ><button
                   type="button"
                   class="navbar-toggler"
@@ -183,16 +184,18 @@
                   data-bs-target="#demoNavbarLinks"
                   aria-controls="demoNavbarLinks"
                   aria-expanded="false"
-                  aria-label="Toggle studio navigation"
+                  aria-label="Toggle business navigation"
                 >
                   <i class="bi bi-list" aria-hidden="true"></i>
                 </button>
                 <div class="collapse navbar-collapse" id="demoNavbarLinks">
                   <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                      <a class="nav-link" href="../tables.html">Collection</a>
+                      <a class="nav-link" href="../tables.html">Projects</a>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="../forms.html">Editor</a></li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="../forms.html">Project manager</a>
+                    </li>
                     <li class="nav-item"><a class="nav-link" href="index.html">Catalog</a></li>
                   </ul>
                 </div>
@@ -214,7 +217,7 @@
             </div>
             <pre><code id="snippet-navbars">&lt;nav class=&quot;navbar navbar-expand-md demo-navbar&quot; aria-label=&quot;Demo navbar&quot;&gt;
   &lt;div class=&quot;container-fluid&quot;&gt;
-    &lt;a class=&quot;navbar-brand display-ink&quot; href=&quot;../index.html&quot;&gt;SUMI / STUDIO&lt;/a
+    &lt;a class=&quot;navbar-brand display-ink&quot; href=&quot;../index.html&quot;&gt;Manga Admin&lt;/a
     &gt;&lt;button
       type=&quot;button&quot;
       class=&quot;navbar-toggler&quot;
@@ -222,16 +225,18 @@
       data-bs-target=&quot;#demoNavbarLinks&quot;
       aria-controls=&quot;demoNavbarLinks&quot;
       aria-expanded=&quot;false&quot;
-      aria-label=&quot;Toggle studio navigation&quot;
+      aria-label=&quot;Toggle business navigation&quot;
     &gt;
       &lt;i class=&quot;bi bi-list&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
     &lt;/button&gt;
     &lt;div class=&quot;collapse navbar-collapse&quot; id=&quot;demoNavbarLinks&quot;&gt;
       &lt;ul class=&quot;navbar-nav ms-auto&quot;&gt;
         &lt;li class=&quot;nav-item&quot;&gt;
-          &lt;a class=&quot;nav-link&quot; href=&quot;../tables.html&quot;&gt;Collection&lt;/a&gt;
+          &lt;a class=&quot;nav-link&quot; href=&quot;../tables.html&quot;&gt;Projects&lt;/a&gt;
         &lt;/li&gt;
-        &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link&quot; href=&quot;../forms.html&quot;&gt;Editor&lt;/a&gt;&lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; href=&quot;../forms.html&quot;&gt;Project manager&lt;/a&gt;
+        &lt;/li&gt;
         &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link&quot; href=&quot;index.html&quot;&gt;Catalog&lt;/a&gt;&lt;/li&gt;
       &lt;/ul&gt;
     &lt;/div&gt;
@@ -242,14 +247,14 @@
         </section>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -267,7 +272,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"

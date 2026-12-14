@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>Tables — SUMI Admin</title>
+    <title>Tables — Manga Admin</title>
     <script src="../assets/js/icons.js"></script>
     <script src="../assets/js/theme.js"></script>
     <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="../index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="../tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link" href="../forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="../docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -128,16 +129,16 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
             <h1 class="mt-2 mb-0">Tables</h1>
             <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
           </div>
@@ -184,202 +185,138 @@
             <div class="table-responsive">
               <table class="table mb-0" data-datatable>
                 <caption class="visually-hidden">
-                  Manga catalog with illustrative data
+                  Illustrative business project portfolio
                 </caption>
                 <thead>
                   <tr>
-                    <th scope="col">No.</th>
-                    <th scope="col">Manga title</th>
-                    <th scope="col">Genre</th>
-                    <th scope="col">Chapters</th>
+                    <th scope="col">Project ID</th>
+                    <th scope="col">Project</th>
+                    <th scope="col">Customer</th>
+                    <th scope="col">Due date</th>
+                    <th scope="col">Budget</th>
                     <th scope="col">Status</th>
-                    <th scope="col">Readers</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><span class="series-no">01</span></td>
-                    <td>
-                      <span class="title">Ronin at Dusk</span><br /><span class="muted small"
-                        >A. Kuroda</span
-                      >
-                    </td>
-                    <td>Seinen</td>
-                    <td>48</td>
-                    <td class="table-status"><span class="badge badge-solid">Published</span></td>
-                    <td>18,430</td>
+                    <td><span class="record-id">PRJ-1001</span></td>
+                    <td class="title">Atlas Website</td>
+                    <td>Northstar Labs</td>
+                    <td>2026-12-18</td>
+                    <td data-order="18430">$18,430</td>
+                    <td class="table-status"><span class="badge">In progress</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">02</span></td>
-                    <td>
-                      <span class="title">The Colorless City</span><br /><span class="muted small"
-                        >M. Sora</span
-                      >
-                    </td>
-                    <td>Slice of life</td>
-                    <td>46</td>
-                    <td class="table-status"><span class="badge">Draft</span></td>
-                    <td>17,617</td>
+                    <td><span class="record-id">PRJ-1002</span></td>
+                    <td class="title">Beacon CRM</td>
+                    <td>Orbit Retail</td>
+                    <td>2026-12-20</td>
+                    <td data-order="17600">$17,600</td>
+                    <td class="table-status"><span class="badge">Planning</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">03</span></td>
-                    <td>
-                      <span class="title">Tokyo Rain Notes</span><br /><span class="muted small"
-                        >R. Hoshino</span
-                      >
-                    </td>
-                    <td>Shōnen</td>
-                    <td>44</td>
-                    <td class="table-status"><span class="badge">In review</span></td>
-                    <td>16,804</td>
+                    <td><span class="record-id">PRJ-1003</span></td>
+                    <td class="title">Cedar Mobile App</td>
+                    <td>Cedar Works</td>
+                    <td>2026-12-22</td>
+                    <td data-order="24000">$24,000</td>
+                    <td class="table-status"><span class="badge badge-solid">Completed</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">04</span></td>
-                    <td>
-                      <span class="title">The Seventh Sky</span><br /><span class="muted small"
-                        >A. Kuroda</span
-                      >
-                    </td>
-                    <td>Seinen</td>
-                    <td>42</td>
-                    <td class="table-status"><span class="badge badge-solid">Published</span></td>
-                    <td>15,991</td>
+                    <td><span class="record-id">PRJ-1004</span></td>
+                    <td class="title">Delta Analytics</td>
+                    <td>Summit Finance</td>
+                    <td>2026-12-23</td>
+                    <td data-order="15250">$15,250</td>
+                    <td class="table-status"><span class="badge">On hold</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">05</span></td>
-                    <td>
-                      <span class="title">Northern Shrine Guardian</span><br /><span
-                        class="muted small"
-                        >M. Sora</span
-                      >
-                    </td>
-                    <td>Slice of life</td>
-                    <td>40</td>
-                    <td class="table-status"><span class="badge">Draft</span></td>
-                    <td>15,178</td>
+                    <td><span class="record-id">PRJ-1005</span></td>
+                    <td class="title">Ember Storefront</td>
+                    <td>Ember Goods</td>
+                    <td>2026-12-24</td>
+                    <td data-order="12800">$12,800</td>
+                    <td class="table-status"><span class="badge">In progress</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">06</span></td>
-                    <td>
-                      <span class="title">Summer Frequency</span><br /><span class="muted small"
-                        >R. Hoshino</span
-                      >
-                    </td>
-                    <td>Shōnen</td>
-                    <td>38</td>
-                    <td class="table-status"><span class="badge">In review</span></td>
-                    <td>14,365</td>
+                    <td><span class="record-id">PRJ-1006</span></td>
+                    <td class="title">Field Service Portal</td>
+                    <td>Field Services</td>
+                    <td>2026-12-28</td>
+                    <td data-order="19600">$19,600</td>
+                    <td class="table-status"><span class="badge">Planning</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">07</span></td>
-                    <td>
-                      <span class="title">Ink and Stars</span><br /><span class="muted small"
-                        >A. Kuroda</span
-                      >
-                    </td>
-                    <td>Seinen</td>
-                    <td>36</td>
-                    <td class="table-status"><span class="badge badge-solid">Published</span></td>
-                    <td>13,552</td>
+                    <td><span class="record-id">PRJ-1007</span></td>
+                    <td class="title">Grove Brand System</td>
+                    <td>Grove Partners</td>
+                    <td>2026-12-29</td>
+                    <td data-order="8650">$8,650</td>
+                    <td class="table-status"><span class="badge badge-solid">Completed</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">08</span></td>
-                    <td>
-                      <span class="title">White Moon Expedition</span><br /><span
-                        class="muted small"
-                        >M. Sora</span
-                      >
-                    </td>
-                    <td>Slice of life</td>
-                    <td>34</td>
-                    <td class="table-status"><span class="badge">Draft</span></td>
-                    <td>12,739</td>
+                    <td><span class="record-id">PRJ-1008</span></td>
+                    <td class="title">Harbor Client Portal</td>
+                    <td>Harbor Logistics</td>
+                    <td>2026-12-30</td>
+                    <td data-order="21000">$21,000</td>
+                    <td class="table-status"><span class="badge">In progress</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">09</span></td>
-                    <td>
-                      <span class="title">Letters from Kyoto</span><br /><span class="muted small"
-                        >R. Hoshino</span
-                      >
-                    </td>
-                    <td>Shōnen</td>
-                    <td>32</td>
-                    <td class="table-status"><span class="badge">In review</span></td>
-                    <td>11,926</td>
+                    <td><span class="record-id">PRJ-1009</span></td>
+                    <td class="title">Iris Booking Platform</td>
+                    <td>Iris Health</td>
+                    <td>2027-01-04</td>
+                    <td data-order="16400">$16,400</td>
+                    <td class="table-status"><span class="badge">Planning</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">10</span></td>
-                    <td>
-                      <span class="title">Midnight Orchestra</span><br /><span class="muted small"
-                        >A. Kuroda</span
-                      >
-                    </td>
-                    <td>Seinen</td>
-                    <td>30</td>
-                    <td class="table-status"><span class="badge badge-solid">Published</span></td>
-                    <td>11,113</td>
+                    <td><span class="record-id">PRJ-1010</span></td>
+                    <td class="title">Juniper Inventory</td>
+                    <td>Juniper Supply</td>
+                    <td>2027-01-05</td>
+                    <td data-order="14500">$14,500</td>
+                    <td class="table-status"><span class="badge">In progress</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">11</span></td>
-                    <td>
-                      <span class="title">One More Step</span><br /><span class="muted small"
-                        >M. Sora</span
-                      >
-                    </td>
-                    <td>Slice of life</td>
-                    <td>28</td>
-                    <td class="table-status"><span class="badge">Draft</span></td>
-                    <td>10,300</td>
+                    <td><span class="record-id">PRJ-1011</span></td>
+                    <td class="title">Kestrel Reporting</td>
+                    <td>Kestrel Group</td>
+                    <td>2027-01-08</td>
+                    <td data-order="11200">$11,200</td>
+                    <td class="table-status"><span class="badge badge-solid">Completed</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">12</span></td>
-                    <td>
-                      <span class="title">The Quiet Alley Cafe</span><br /><span class="muted small"
-                        >R. Hoshino</span
-                      >
-                    </td>
-                    <td>Shōnen</td>
-                    <td>26</td>
-                    <td class="table-status"><span class="badge">In review</span></td>
-                    <td>9,487</td>
+                    <td><span class="record-id">PRJ-1012</span></td>
+                    <td class="title">Linden Checkout</td>
+                    <td>Linden Market</td>
+                    <td>2027-01-11</td>
+                    <td data-order="9800">$9,800</td>
+                    <td class="table-status"><span class="badge">On hold</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">13</span></td>
-                    <td>
-                      <span class="title">Island of a Thousand Winds</span><br /><span
-                        class="muted small"
-                        >A. Kuroda</span
-                      >
-                    </td>
-                    <td>Seinen</td>
-                    <td>24</td>
-                    <td class="table-status"><span class="badge badge-solid">Published</span></td>
-                    <td>8,674</td>
+                    <td><span class="record-id">PRJ-1013</span></td>
+                    <td class="title">Meridian Onboarding</td>
+                    <td>Meridian People</td>
+                    <td>2027-01-12</td>
+                    <td data-order="12750">$12,750</td>
+                    <td class="table-status"><span class="badge">Planning</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">14</span></td>
-                    <td>
-                      <span class="title">The Painter&#x27;s Trail</span><br /><span
-                        class="muted small"
-                        >M. Sora</span
-                      >
-                    </td>
-                    <td>Slice of life</td>
-                    <td>22</td>
-                    <td class="table-status"><span class="badge">Draft</span></td>
-                    <td>7,861</td>
+                    <td><span class="record-id">PRJ-1014</span></td>
+                    <td class="title">Nova Help Center</td>
+                    <td>Nova Systems</td>
+                    <td>2027-01-15</td>
+                    <td data-order="15600">$15,600</td>
+                    <td class="table-status"><span class="badge">In progress</span></td>
                   </tr>
                   <tr>
-                    <td><span class="series-no">15</span></td>
-                    <td>
-                      <span class="title">Snow Blossom</span><br /><span class="muted small"
-                        >R. Hoshino</span
-                      >
-                    </td>
-                    <td>Shōnen</td>
-                    <td>20</td>
-                    <td class="table-status"><span class="badge">In review</span></td>
-                    <td>7,048</td>
+                    <td><span class="record-id">PRJ-1015</span></td>
+                    <td class="title">Oak Scheduling</td>
+                    <td>Oak Consulting</td>
+                    <td>2027-01-18</td>
+                    <td data-order="7400">$7,400</td>
+                    <td class="table-status"><span class="badge badge-solid">Completed</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -393,19 +330,146 @@
                 ><span data-button-label>Copy snippet</span>
               </button>
             </div>
-            <pre><code id="snippet">&lt;table data-datatable&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Title&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Ronin at Dusk&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;!-- Load jquery.min.js, dataTables.min.js, then tables.js --&gt;
+            <pre><code id="snippet">&lt;div class=&quot;table-responsive&quot;&gt;
+  &lt;table class=&quot;table mb-0&quot; data-datatable&gt;
+    &lt;caption class=&quot;visually-hidden&quot;&gt;
+      Illustrative business project portfolio
+    &lt;/caption&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th scope=&quot;col&quot;&gt;Project ID&lt;/th&gt;
+        &lt;th scope=&quot;col&quot;&gt;Project&lt;/th&gt;
+        &lt;th scope=&quot;col&quot;&gt;Customer&lt;/th&gt;
+        &lt;th scope=&quot;col&quot;&gt;Due date&lt;/th&gt;
+        &lt;th scope=&quot;col&quot;&gt;Budget&lt;/th&gt;
+        &lt;th scope=&quot;col&quot;&gt;Status&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1001&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Atlas Website&lt;/td&gt;
+        &lt;td&gt;Northstar Labs&lt;/td&gt;
+        &lt;td&gt;2026-12-18&lt;/td&gt;
+        &lt;td data-order=&quot;18430&quot;&gt;$18,430&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;In progress&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1002&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Beacon CRM&lt;/td&gt;
+        &lt;td&gt;Orbit Retail&lt;/td&gt;
+        &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;td data-order=&quot;17600&quot;&gt;$17,600&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;Planning&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1003&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Cedar Mobile App&lt;/td&gt;
+        &lt;td&gt;Cedar Works&lt;/td&gt;
+        &lt;td&gt;2026-12-22&lt;/td&gt;
+        &lt;td data-order=&quot;24000&quot;&gt;$24,000&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge badge-solid&quot;&gt;Completed&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1004&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Delta Analytics&lt;/td&gt;
+        &lt;td&gt;Summit Finance&lt;/td&gt;
+        &lt;td&gt;2026-12-23&lt;/td&gt;
+        &lt;td data-order=&quot;15250&quot;&gt;$15,250&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;On hold&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1005&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Ember Storefront&lt;/td&gt;
+        &lt;td&gt;Ember Goods&lt;/td&gt;
+        &lt;td&gt;2026-12-24&lt;/td&gt;
+        &lt;td data-order=&quot;12800&quot;&gt;$12,800&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;In progress&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1006&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Field Service Portal&lt;/td&gt;
+        &lt;td&gt;Field Services&lt;/td&gt;
+        &lt;td&gt;2026-12-28&lt;/td&gt;
+        &lt;td data-order=&quot;19600&quot;&gt;$19,600&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;Planning&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1007&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Grove Brand System&lt;/td&gt;
+        &lt;td&gt;Grove Partners&lt;/td&gt;
+        &lt;td&gt;2026-12-29&lt;/td&gt;
+        &lt;td data-order=&quot;8650&quot;&gt;$8,650&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge badge-solid&quot;&gt;Completed&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1008&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Harbor Client Portal&lt;/td&gt;
+        &lt;td&gt;Harbor Logistics&lt;/td&gt;
+        &lt;td&gt;2026-12-30&lt;/td&gt;
+        &lt;td data-order=&quot;21000&quot;&gt;$21,000&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;In progress&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1009&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Iris Booking Platform&lt;/td&gt;
+        &lt;td&gt;Iris Health&lt;/td&gt;
+        &lt;td&gt;2027-01-04&lt;/td&gt;
+        &lt;td data-order=&quot;16400&quot;&gt;$16,400&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;Planning&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1010&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Juniper Inventory&lt;/td&gt;
+        &lt;td&gt;Juniper Supply&lt;/td&gt;
+        &lt;td&gt;2027-01-05&lt;/td&gt;
+        &lt;td data-order=&quot;14500&quot;&gt;$14,500&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;In progress&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1011&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Kestrel Reporting&lt;/td&gt;
+        &lt;td&gt;Kestrel Group&lt;/td&gt;
+        &lt;td&gt;2027-01-08&lt;/td&gt;
+        &lt;td data-order=&quot;11200&quot;&gt;$11,200&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge badge-solid&quot;&gt;Completed&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1012&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Linden Checkout&lt;/td&gt;
+        &lt;td&gt;Linden Market&lt;/td&gt;
+        &lt;td&gt;2027-01-11&lt;/td&gt;
+        &lt;td data-order=&quot;9800&quot;&gt;$9,800&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;On hold&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1013&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Meridian Onboarding&lt;/td&gt;
+        &lt;td&gt;Meridian People&lt;/td&gt;
+        &lt;td&gt;2027-01-12&lt;/td&gt;
+        &lt;td data-order=&quot;12750&quot;&gt;$12,750&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;Planning&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1014&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Nova Help Center&lt;/td&gt;
+        &lt;td&gt;Nova Systems&lt;/td&gt;
+        &lt;td&gt;2027-01-15&lt;/td&gt;
+        &lt;td data-order=&quot;15600&quot;&gt;$15,600&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge&quot;&gt;In progress&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;span class=&quot;record-id&quot;&gt;PRJ-1015&lt;/span&gt;&lt;/td&gt;
+        &lt;td class=&quot;title&quot;&gt;Oak Scheduling&lt;/td&gt;
+        &lt;td&gt;Oak Consulting&lt;/td&gt;
+        &lt;td&gt;2027-01-18&lt;/td&gt;
+        &lt;td data-order=&quot;7400&quot;&gt;$7,400&lt;/td&gt;
+        &lt;td class=&quot;table-status&quot;&gt;&lt;span class=&quot;badge badge-solid&quot;&gt;Completed&lt;/span&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+&lt;!-- Load local jQuery, Bootstrap bundle, DataTables, then tables.js. --&gt;
 </code></pre>
           </div>
           <p class="small muted mt-3 mb-0">
@@ -423,29 +487,29 @@
             <div class="table-responsive">
               <table class="table table-striped table-hover table-bordered table-sm">
                 <caption>
-                  Sample chapter production; striped, hoverable, bordered, compact.
+                  Sample project delivery; striped, hoverable, bordered, compact.
                 </caption>
                 <thead>
                   <tr>
-                    <th scope="col">Chapter</th>
+                    <th scope="col">Milestone</th>
                     <th scope="col">Stage</th>
-                    <th scope="col">Pages</th>
+                    <th scope="col">Tasks</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <th scope="row">The first line</th>
-                    <td>Draft</td>
+                    <th scope="row">Project discovery</th>
+                    <td>Planning</td>
                     <td>24</td>
                   </tr>
                   <tr class="table-active">
-                    <th scope="row">Beyond the frame</th>
+                    <th scope="row">Prototype build</th>
                     <td>In review</td>
                     <td>32</td>
                   </tr>
                   <tr>
-                    <th scope="row">A quiet beginning</th>
-                    <td>Published</td>
+                    <th scope="row">Launch review</th>
+                    <td>Completed</td>
                     <td>28</td>
                   </tr>
                 </tbody>
@@ -454,8 +518,8 @@
           </div>
           <p class="dependency-note">
             <strong>Setup & accessibility:</strong> CSS only for native tables. Keep a caption,
-            scope attributes, and a .table-responsive wrapper. SUMI uses monochrome emphasis rather
-            than status colors. tables.js initializes only tables marked data-datatable.
+            scope attributes, and a .table-responsive wrapper. Manga Admin uses monochrome emphasis
+            rather than status colors. tables.js initializes only tables marked data-datatable.
           </p>
           <div class="code-block">
             <div class="code-toolbar">
@@ -468,29 +532,29 @@
             <pre><code id="snippet-native-tables">&lt;div class=&quot;table-responsive&quot;&gt;
   &lt;table class=&quot;table table-striped table-hover table-bordered table-sm&quot;&gt;
     &lt;caption&gt;
-      Sample chapter production; striped, hoverable, bordered, compact.
+      Sample project delivery; striped, hoverable, bordered, compact.
     &lt;/caption&gt;
     &lt;thead&gt;
       &lt;tr&gt;
-        &lt;th scope=&quot;col&quot;&gt;Chapter&lt;/th&gt;
+        &lt;th scope=&quot;col&quot;&gt;Milestone&lt;/th&gt;
         &lt;th scope=&quot;col&quot;&gt;Stage&lt;/th&gt;
-        &lt;th scope=&quot;col&quot;&gt;Pages&lt;/th&gt;
+        &lt;th scope=&quot;col&quot;&gt;Tasks&lt;/th&gt;
       &lt;/tr&gt;
     &lt;/thead&gt;
     &lt;tbody&gt;
       &lt;tr&gt;
-        &lt;th scope=&quot;row&quot;&gt;The first line&lt;/th&gt;
-        &lt;td&gt;Draft&lt;/td&gt;
+        &lt;th scope=&quot;row&quot;&gt;Planning overview&lt;/th&gt;
+        &lt;td&gt;Planning&lt;/td&gt;
         &lt;td&gt;24&lt;/td&gt;
       &lt;/tr&gt;
       &lt;tr class=&quot;table-active&quot;&gt;
-        &lt;th scope=&quot;row&quot;&gt;Beyond the frame&lt;/th&gt;
+        &lt;th scope=&quot;row&quot;&gt;Project delivery&lt;/th&gt;
         &lt;td&gt;In review&lt;/td&gt;
         &lt;td&gt;32&lt;/td&gt;
       &lt;/tr&gt;
       &lt;tr&gt;
         &lt;th scope=&quot;row&quot;&gt;A quiet beginning&lt;/th&gt;
-        &lt;td&gt;Published&lt;/td&gt;
+        &lt;td&gt;Completed&lt;/td&gt;
         &lt;td&gt;28&lt;/td&gt;
       &lt;/tr&gt;
     &lt;/tbody&gt;
@@ -501,14 +565,14 @@
         </section>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -526,7 +590,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"

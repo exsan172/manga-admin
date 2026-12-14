@@ -1,21 +1,33 @@
-/** Apply the saved theme before styles load to avoid a theme flash. */
+/** Restore the current preference, migrating the previous product key once. */
 (() => {
-  const storageKey = 'sumi-theme';
-  let savedTheme;
+  const storageKey = 'manga-admin-theme';
+  const legacyStorageKey = 'sumi-theme';
+  const isTheme = (value) => value === 'light' || value === 'dark';
+  let savedTheme = 'light';
 
   try {
-    savedTheme = localStorage.getItem(storageKey);
+    const currentPreference = localStorage.getItem(storageKey);
+    if (isTheme(currentPreference)) {
+      savedTheme = currentPreference;
+    } else {
+      const previousPreference = localStorage.getItem(legacyStorageKey);
+      if (isTheme(previousPreference)) {
+        savedTheme = previousPreference;
+        localStorage.setItem(storageKey, savedTheme);
+        localStorage.removeItem(legacyStorageKey);
+      }
+    }
   } catch {
-    // Storage may be unavailable when opening local files or in private mode.
+    // The chosen theme still applies if browser storage is unavailable or read-only.
   }
 
-  document.documentElement.dataset.bsTheme = savedTheme === 'dark' ? 'dark' : 'light';
+  document.documentElement.dataset.bsTheme = savedTheme;
 
   function updateThemeButtons() {
     const isDark = document.documentElement.dataset.bsTheme === 'dark';
     document.querySelectorAll('[data-theme-toggle]').forEach((button) => {
       button.setAttribute('aria-pressed', String(isDark));
-      window.SumiUI.setButtonLabel(
+      window.MangaAdminUI.setButtonLabel(
         button,
         isDark ? 'Light mode' : 'Dark mode',
         isDark ? 'sun' : 'moon-stars',

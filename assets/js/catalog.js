@@ -48,7 +48,7 @@ function setupCarousels() {
 function setupDemoPagination() {
   const pager = document.querySelector('[data-demo-pagination]');
   if (!pager) return;
-  const chapters = ['The first line.', 'Beyond the frame.', 'The next chapter.'];
+  const projectPages = ['Planning overview.', 'Project delivery.', 'Team review.'];
   pager.querySelectorAll('[data-demo-page]').forEach((button) => {
     button.addEventListener('click', () => {
       pager.querySelectorAll('[data-demo-page]').forEach((item) => {
@@ -59,7 +59,7 @@ function setupDemoPagination() {
       });
       const page = Number(button.dataset.demoPage);
       document.getElementById('demoPageContent').textContent =
-        `Page ${page} — ${chapters[page - 1]}`;
+        `Page ${page} — ${projectPages[page - 1]}`;
     });
   });
 }
@@ -74,7 +74,7 @@ function setupPlaceholderDemo() {
     preview.querySelector('[data-placeholder-skeleton]').hidden = isLoaded;
     preview.querySelector('[data-placeholder-content]').hidden = !isLoaded;
     button.setAttribute('aria-pressed', String(isLoaded));
-    window.SumiUI.setButtonLabel(
+    window.MangaAdminUI.setButtonLabel(
       button,
       isLoaded ? 'Show loading skeleton' : 'Load sample content',
     );
@@ -111,14 +111,14 @@ function setupBusyDemo() {
     button.setAttribute('aria-pressed', String(isBusy));
     document.getElementById('busyIndicators').hidden = !isBusy;
     document.getElementById('busyStatus').textContent = isBusy
-      ? 'Preparing the sample chapter…'
+      ? 'Preparing the sample project…'
       : 'The demo is idle.';
-    window.SumiUI.setButtonLabel(button, isBusy ? 'Stop busy demo' : 'Start busy demo');
+    window.MangaAdminUI.setButtonLabel(button, isBusy ? 'Stop busy demo' : 'Start busy demo');
   });
 }
 
 function setupScrollspy() {
-  document.querySelectorAll('[data-sumi-scrollspy]').forEach((container) => {
+  document.querySelectorAll('[data-project-scrollspy]').forEach((container) => {
     const navigation = document.querySelector(container.dataset.bsTarget);
     const scrollspy = bootstrap.ScrollSpy.getOrCreateInstance(container, {
       target: navigation,

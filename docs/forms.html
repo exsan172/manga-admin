@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>Forms — SUMI Admin</title>
+    <title>Forms — Manga Admin</title>
     <script src="../assets/js/icons.js"></script>
     <script src="../assets/js/theme.js"></script>
     <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="../index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="../tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link" href="../forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="../docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -128,16 +129,16 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
             <h1 class="mt-2 mb-0">Forms</h1>
             <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
           </div>
@@ -170,7 +171,7 @@
         <section class="panel panel-body">
           <h2>Usage</h2>
           <p class="docs-intro muted">
-            Validation uses the Constraint Validation API and Bootstrap&#x27;s was-validated class.
+            Validation uses the Constraint Validation API and Bootstrap's was-validated class.
             Submission is prevented, invalid fields receive focus, and results are announced without
             a backend.
           </p>
@@ -182,99 +183,119 @@
           </p>
           <h2 class="mt-4">Live demo</h2>
           <div class="demo-area">
-            <form data-demo-form="editor" novalidate>
+            <form data-demo-form="project" novalidate>
               <div class="mb-3">
-                <label class="form-label" for="title">Manga title</label
+                <label class="form-label" for="projectName">Project name</label
                 ><input
                   class="form-control"
-                  id="title"
-                  name="title"
-                  type="text"
+                  id="projectName"
+                  name="projectName"
                   required
                   minlength="3"
                   maxlength="100"
                 />
-                <div class="invalid-feedback">Enter a valid manga title.</div>
+                <div class="invalid-feedback">
+                  Enter a project name of at least three characters.
+                </div>
               </div>
               <div class="row">
                 <div class="col-sm-6 mb-3">
-                  <label class="form-label" for="genre">Genre</label
-                  ><select class="form-select" id="genre" required>
-                    <option value="">Select a genre</option>
-                    <option>Seinen</option>
-                    <option>Shōnen</option>
-                    <option>Slice of life</option>
+                  <label class="form-label" for="projectCustomer">Customer</label
+                  ><select class="form-select" id="projectCustomer" name="customer" required>
+                    <option value="">Select a customer</option>
+                    <option>Northstar Labs</option>
+                    <option>Orbit Retail</option>
+                    <option>Cedar Works</option>
                   </select>
-                  <div class="invalid-feedback">Select a manga genre.</div>
+                  <div class="invalid-feedback">Select a customer for this project.</div>
                 </div>
-                <div class="col-sm-6">
-                  <div class="mb-3">
-                    <label class="form-label" for="chapter">Chapter count</label
-                    ><input
-                      class="form-control"
-                      id="chapter"
-                      name="chapter"
-                      type="number"
-                      required
-                      min="1"
-                      max="9999"
-                    />
-                    <div class="invalid-feedback">Enter a valid chapter count.</div>
-                  </div>
+                <div class="col-sm-6 mb-3">
+                  <label class="form-label" for="projectBudget">Budget (USD)</label
+                  ><input
+                    class="form-control"
+                    id="projectBudget"
+                    name="budget"
+                    type="number"
+                    required
+                    min="100"
+                    max="1000000"
+                    step="0.01"
+                  />
+                  <div class="invalid-feedback">Enter a budget between $100 and $1,000,000.</div>
                 </div>
               </div>
               <div class="mb-3">
-                <label class="form-label" for="synopsis">Synopsis</label
+                <label class="form-label" for="projectDueDate">Due date</label
+                ><input
+                  class="form-control"
+                  id="projectDueDate"
+                  name="dueDate"
+                  type="date"
+                  required
+                />
+                <div class="invalid-feedback">Choose a valid project due date.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="projectBrief">Project brief</label
                 ><textarea
                   class="form-control"
-                  id="synopsis"
+                  id="projectBrief"
+                  name="brief"
                   rows="4"
                   minlength="15"
                   required
-                  aria-describedby="synopsisHelp"
+                  aria-describedby="projectBriefHelp"
                 ></textarea>
-                <div class="form-text" id="synopsisHelp">
-                  Use at least 15 characters to introduce your story.
+                <div class="form-text" id="projectBriefHelp">
+                  Use at least 15 characters to describe the goals and deliverables.
                 </div>
-                <div class="invalid-feedback">Write a synopsis of at least 15 characters.</div>
+                <div class="invalid-feedback">Write a project brief of at least 15 characters.</div>
               </div>
               <fieldset class="mb-3">
-                <legend class="form-label">Publication status</legend>
+                <legend class="form-label">Project status</legend>
                 <div class="form-check">
                   <input
                     class="form-check-input"
                     type="radio"
                     name="status"
-                    id="draft"
+                    id="projectPlanning"
+                    value="planning"
                     checked
-                    value="draft"
-                  /><label class="form-check-label" for="draft">Draft</label>
+                  /><label class="form-check-label" for="projectPlanning">Planning</label>
                 </div>
                 <div class="form-check">
                   <input
                     class="form-check-input"
                     type="radio"
                     name="status"
-                    id="review"
-                    value="review"
-                  /><label class="form-check-label" for="review">Submit for review (demo)</label>
+                    id="projectInProgress"
+                    value="in-progress"
+                  /><label class="form-check-label" for="projectInProgress">In progress</label>
                 </div>
               </fieldset>
               <div class="mb-4">
-                <label class="form-label" for="cover">Optional cover</label
-                ><input type="file" class="form-control" id="cover" accept="image/*" />
+                <label class="form-label" for="projectAttachment">Optional attachment</label
+                ><input
+                  type="file"
+                  class="form-control"
+                  id="projectAttachment"
+                  accept=".pdf,image/*"
+                />
                 <div class="form-text">Local file selection only; nothing is uploaded.</div>
               </div>
               <div class="form-check mb-4">
-                <input class="form-check-input" type="checkbox" id="original" required /><label
-                  class="form-check-label"
-                  for="original"
-                  >I own the rights to this work.</label
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="projectConfirmed"
+                  required
+                /><label class="form-check-label" for="projectConfirmed"
+                  >I confirm these project details are ready for review.</label
                 >
-                <div class="invalid-feedback">Confirm that you own the rights to this work.</div>
+                <div class="invalid-feedback">Confirm the project details before continuing.</div>
               </div>
-              <button class="btn btn-primary" type="submit">
-                Validate demo manga <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              <button type="submit" class="btn btn-primary">
+                <i class="bi bi-check2" aria-hidden="true"></i> Validate project demo
               </button>
               <div class="feedback-region" role="status" aria-live="polite" tabindex="-1"></div>
             </form>
@@ -287,99 +308,119 @@
                 ><span data-button-label>Copy snippet</span>
               </button>
             </div>
-            <pre><code id="snippet">&lt;form data-demo-form=&quot;editor&quot; novalidate&gt;
+            <pre><code id="snippet">&lt;form data-demo-form=&quot;project&quot; novalidate&gt;
   &lt;div class=&quot;mb-3&quot;&gt;
-    &lt;label class=&quot;form-label&quot; for=&quot;title&quot;&gt;Manga title&lt;/label
+    &lt;label class=&quot;form-label&quot; for=&quot;projectName&quot;&gt;Project name&lt;/label
     &gt;&lt;input
       class=&quot;form-control&quot;
-      id=&quot;title&quot;
-      name=&quot;title&quot;
-      type=&quot;text&quot;
+      id=&quot;projectName&quot;
+      name=&quot;projectName&quot;
       required
       minlength=&quot;3&quot;
       maxlength=&quot;100&quot;
     /&gt;
-    &lt;div class=&quot;invalid-feedback&quot;&gt;Enter a valid manga title.&lt;/div&gt;
+    &lt;div class=&quot;invalid-feedback&quot;&gt;
+      Enter a project name of at least three characters.
+    &lt;/div&gt;
   &lt;/div&gt;
   &lt;div class=&quot;row&quot;&gt;
     &lt;div class=&quot;col-sm-6 mb-3&quot;&gt;
-      &lt;label class=&quot;form-label&quot; for=&quot;genre&quot;&gt;Genre&lt;/label
-      &gt;&lt;select class=&quot;form-select&quot; id=&quot;genre&quot; required&gt;
-        &lt;option value=&quot;&quot;&gt;Select a genre&lt;/option&gt;
-        &lt;option&gt;Seinen&lt;/option&gt;
-        &lt;option&gt;Shōnen&lt;/option&gt;
-        &lt;option&gt;Slice of life&lt;/option&gt;
+      &lt;label class=&quot;form-label&quot; for=&quot;projectCustomer&quot;&gt;Customer&lt;/label
+      &gt;&lt;select class=&quot;form-select&quot; id=&quot;projectCustomer&quot; name=&quot;customer&quot; required&gt;
+        &lt;option value=&quot;&quot;&gt;Select a customer&lt;/option&gt;
+        &lt;option&gt;Northstar Labs&lt;/option&gt;
+        &lt;option&gt;Orbit Retail&lt;/option&gt;
+        &lt;option&gt;Cedar Works&lt;/option&gt;
       &lt;/select&gt;
-      &lt;div class=&quot;invalid-feedback&quot;&gt;Select a manga genre.&lt;/div&gt;
+      &lt;div class=&quot;invalid-feedback&quot;&gt;Select a customer for this project.&lt;/div&gt;
     &lt;/div&gt;
-    &lt;div class=&quot;col-sm-6&quot;&gt;
-      &lt;div class=&quot;mb-3&quot;&gt;
-        &lt;label class=&quot;form-label&quot; for=&quot;chapter&quot;&gt;Chapter count&lt;/label
-        &gt;&lt;input
-          class=&quot;form-control&quot;
-          id=&quot;chapter&quot;
-          name=&quot;chapter&quot;
-          type=&quot;number&quot;
-          required
-          min=&quot;1&quot;
-          max=&quot;9999&quot;
-        /&gt;
-        &lt;div class=&quot;invalid-feedback&quot;&gt;Enter a valid chapter count.&lt;/div&gt;
-      &lt;/div&gt;
+    &lt;div class=&quot;col-sm-6 mb-3&quot;&gt;
+      &lt;label class=&quot;form-label&quot; for=&quot;projectBudget&quot;&gt;Budget (USD)&lt;/label
+      &gt;&lt;input
+        class=&quot;form-control&quot;
+        id=&quot;projectBudget&quot;
+        name=&quot;budget&quot;
+        type=&quot;number&quot;
+        required
+        min=&quot;100&quot;
+        max=&quot;1000000&quot;
+        step=&quot;0.01&quot;
+      /&gt;
+      &lt;div class=&quot;invalid-feedback&quot;&gt;Enter a budget between $100 and $1,000,000.&lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
   &lt;div class=&quot;mb-3&quot;&gt;
-    &lt;label class=&quot;form-label&quot; for=&quot;synopsis&quot;&gt;Synopsis&lt;/label
+    &lt;label class=&quot;form-label&quot; for=&quot;projectDueDate&quot;&gt;Due date&lt;/label
+    &gt;&lt;input
+      class=&quot;form-control&quot;
+      id=&quot;projectDueDate&quot;
+      name=&quot;dueDate&quot;
+      type=&quot;date&quot;
+      required
+    /&gt;
+    &lt;div class=&quot;invalid-feedback&quot;&gt;Choose a valid project due date.&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;mb-3&quot;&gt;
+    &lt;label class=&quot;form-label&quot; for=&quot;projectBrief&quot;&gt;Project brief&lt;/label
     &gt;&lt;textarea
       class=&quot;form-control&quot;
-      id=&quot;synopsis&quot;
+      id=&quot;projectBrief&quot;
+      name=&quot;brief&quot;
       rows=&quot;4&quot;
       minlength=&quot;15&quot;
       required
-      aria-describedby=&quot;synopsisHelp&quot;
+      aria-describedby=&quot;projectBriefHelp&quot;
     &gt;&lt;/textarea&gt;
-    &lt;div class=&quot;form-text&quot; id=&quot;synopsisHelp&quot;&gt;
-      Use at least 15 characters to introduce your story.
+    &lt;div class=&quot;form-text&quot; id=&quot;projectBriefHelp&quot;&gt;
+      Use at least 15 characters to describe the goals and deliverables.
     &lt;/div&gt;
-    &lt;div class=&quot;invalid-feedback&quot;&gt;Write a synopsis of at least 15 characters.&lt;/div&gt;
+    &lt;div class=&quot;invalid-feedback&quot;&gt;Write a project brief of at least 15 characters.&lt;/div&gt;
   &lt;/div&gt;
   &lt;fieldset class=&quot;mb-3&quot;&gt;
-    &lt;legend class=&quot;form-label&quot;&gt;Publication status&lt;/legend&gt;
+    &lt;legend class=&quot;form-label&quot;&gt;Project status&lt;/legend&gt;
     &lt;div class=&quot;form-check&quot;&gt;
       &lt;input
         class=&quot;form-check-input&quot;
         type=&quot;radio&quot;
         name=&quot;status&quot;
-        id=&quot;draft&quot;
+        id=&quot;projectPlanning&quot;
+        value=&quot;planning&quot;
         checked
-        value=&quot;draft&quot;
-      /&gt;&lt;label class=&quot;form-check-label&quot; for=&quot;draft&quot;&gt;Draft&lt;/label&gt;
+      /&gt;&lt;label class=&quot;form-check-label&quot; for=&quot;projectPlanning&quot;&gt;Planning&lt;/label&gt;
     &lt;/div&gt;
     &lt;div class=&quot;form-check&quot;&gt;
       &lt;input
         class=&quot;form-check-input&quot;
         type=&quot;radio&quot;
         name=&quot;status&quot;
-        id=&quot;review&quot;
-        value=&quot;review&quot;
-      /&gt;&lt;label class=&quot;form-check-label&quot; for=&quot;review&quot;&gt;Submit for review (demo)&lt;/label&gt;
+        id=&quot;projectInProgress&quot;
+        value=&quot;in-progress&quot;
+      /&gt;&lt;label class=&quot;form-check-label&quot; for=&quot;projectInProgress&quot;&gt;In progress&lt;/label&gt;
     &lt;/div&gt;
   &lt;/fieldset&gt;
   &lt;div class=&quot;mb-4&quot;&gt;
-    &lt;label class=&quot;form-label&quot; for=&quot;cover&quot;&gt;Optional cover&lt;/label
-    &gt;&lt;input type=&quot;file&quot; class=&quot;form-control&quot; id=&quot;cover&quot; accept=&quot;image/*&quot; /&gt;
+    &lt;label class=&quot;form-label&quot; for=&quot;projectAttachment&quot;&gt;Optional attachment&lt;/label
+    &gt;&lt;input
+      type=&quot;file&quot;
+      class=&quot;form-control&quot;
+      id=&quot;projectAttachment&quot;
+      accept=&quot;.pdf,image/*&quot;
+    /&gt;
     &lt;div class=&quot;form-text&quot;&gt;Local file selection only; nothing is uploaded.&lt;/div&gt;
   &lt;/div&gt;
   &lt;div class=&quot;form-check mb-4&quot;&gt;
-    &lt;input class=&quot;form-check-input&quot; type=&quot;checkbox&quot; id=&quot;original&quot; required /&gt;&lt;label
-      class=&quot;form-check-label&quot;
-      for=&quot;original&quot;
-      &gt;I own the rights to this work.&lt;/label
+    &lt;input
+      class=&quot;form-check-input&quot;
+      type=&quot;checkbox&quot;
+      id=&quot;projectConfirmed&quot;
+      required
+    /&gt;&lt;label class=&quot;form-check-label&quot; for=&quot;projectConfirmed&quot;
+      &gt;I confirm these project details are ready for review.&lt;/label
     &gt;
-    &lt;div class=&quot;invalid-feedback&quot;&gt;Confirm that you own the rights to this work.&lt;/div&gt;
+    &lt;div class=&quot;invalid-feedback&quot;&gt;Confirm the project details before continuing.&lt;/div&gt;
   &lt;/div&gt;
-  &lt;button class=&quot;btn btn-primary&quot; type=&quot;submit&quot;&gt;
-    Validate demo manga &lt;i class=&quot;bi bi-arrow-up-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
+  &lt;button type=&quot;submit&quot; class=&quot;btn btn-primary&quot;&gt;
+    &lt;i class=&quot;bi bi-check2&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; Validate project demo
   &lt;/button&gt;
   &lt;div class=&quot;feedback-region&quot; role=&quot;status&quot; aria-live=&quot;polite&quot; tabindex=&quot;-1&quot;&gt;&lt;/div&gt;
 &lt;/form&gt;
@@ -400,13 +441,13 @@
             radios, and a switch.
           </p>
           <div class="demo-area">
-            <form data-demo-form="editor" novalidate>
+            <form data-demo-form="project" novalidate>
               <div class="row g-3">
                 <div class="col-md-6">
-                  <label class="form-label" for="controlTitle">Story title</label
+                  <label class="form-label" for="controlProjectName">Project name</label
                   ><input
                     class="form-control"
-                    id="controlTitle"
+                    id="controlProjectName"
                     required
                     minlength="3"
                     placeholder="A descriptive title"
@@ -425,10 +466,10 @@
                   <div class="invalid-feedback">Enter a valid email.</div>
                 </div>
                 <div class="col-md-6">
-                  <label class="form-label" for="controlSelect">Reading direction</label
+                  <label class="form-label" for="controlSelect">Project priority</label
                   ><select class="form-select" id="controlSelect">
-                    <option>Right to left</option>
-                    <option>Left to right</option>
+                    <option>Standard priority</option>
+                    <option>High priority</option>
                   </select>
                 </div>
                 <div class="col-md-6">
@@ -441,7 +482,7 @@
                   />
                 </div>
                 <div class="col-12">
-                  <label class="form-label" for="controlNotes">Production notes</label
+                  <label class="form-label" for="controlNotes">Project notes</label
                   ><textarea class="form-control" id="controlNotes" rows="3"></textarea>
                 </div>
               </div>
@@ -449,11 +490,11 @@
                 <input class="form-check-input" type="checkbox" id="controlChecklist" /><label
                   class="form-check-label"
                   for="controlChecklist"
-                  >Lettering checked</label
+                  >Scope checked</label
                 >
               </div>
               <fieldset class="mt-3">
-                <legend class="form-label">Release cadence</legend>
+                <legend class="form-label">Check-in cadence</legend>
                 <div class="form-check">
                   <input
                     class="form-check-input"
@@ -503,13 +544,13 @@
                 ><span data-button-label>Copy snippet</span>
               </button>
             </div>
-            <pre><code id="snippet-native-controls">&lt;form data-demo-form=&quot;editor&quot; novalidate&gt;
+            <pre><code id="snippet-native-controls">&lt;form data-demo-form=&quot;project&quot; novalidate&gt;
   &lt;div class=&quot;row g-3&quot;&gt;
     &lt;div class=&quot;col-md-6&quot;&gt;
-      &lt;label class=&quot;form-label&quot; for=&quot;controlTitle&quot;&gt;Story title&lt;/label
+      &lt;label class=&quot;form-label&quot; for=&quot;controlProjectName&quot;&gt;Project name&lt;/label
       &gt;&lt;input
         class=&quot;form-control&quot;
-        id=&quot;controlTitle&quot;
+        id=&quot;controlProjectName&quot;
         required
         minlength=&quot;3&quot;
         placeholder=&quot;A descriptive title&quot;
@@ -528,10 +569,10 @@
       &lt;div class=&quot;invalid-feedback&quot;&gt;Enter a valid email.&lt;/div&gt;
     &lt;/div&gt;
     &lt;div class=&quot;col-md-6&quot;&gt;
-      &lt;label class=&quot;form-label&quot; for=&quot;controlSelect&quot;&gt;Reading direction&lt;/label
+      &lt;label class=&quot;form-label&quot; for=&quot;controlSelect&quot;&gt;Project priority&lt;/label
       &gt;&lt;select class=&quot;form-select&quot; id=&quot;controlSelect&quot;&gt;
-        &lt;option&gt;Right to left&lt;/option&gt;
-        &lt;option&gt;Left to right&lt;/option&gt;
+        &lt;option&gt;Standard priority&lt;/option&gt;
+        &lt;option&gt;High priority&lt;/option&gt;
       &lt;/select&gt;
     &lt;/div&gt;
     &lt;div class=&quot;col-md-6&quot;&gt;
@@ -544,7 +585,7 @@
       /&gt;
     &lt;/div&gt;
     &lt;div class=&quot;col-12&quot;&gt;
-      &lt;label class=&quot;form-label&quot; for=&quot;controlNotes&quot;&gt;Production notes&lt;/label
+      &lt;label class=&quot;form-label&quot; for=&quot;controlNotes&quot;&gt;Project notes&lt;/label
       &gt;&lt;textarea class=&quot;form-control&quot; id=&quot;controlNotes&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;
     &lt;/div&gt;
   &lt;/div&gt;
@@ -552,11 +593,11 @@
     &lt;input class=&quot;form-check-input&quot; type=&quot;checkbox&quot; id=&quot;controlChecklist&quot; /&gt;&lt;label
       class=&quot;form-check-label&quot;
       for=&quot;controlChecklist&quot;
-      &gt;Lettering checked&lt;/label
+      &gt;Scope checked&lt;/label
     &gt;
   &lt;/div&gt;
   &lt;fieldset class=&quot;mt-3&quot;&gt;
-    &lt;legend class=&quot;form-label&quot;&gt;Release cadence&lt;/legend&gt;
+    &lt;legend class=&quot;form-label&quot;&gt;Check-in cadence&lt;/legend&gt;
     &lt;div class=&quot;form-check&quot;&gt;
       &lt;input
         class=&quot;form-check-input&quot;
@@ -597,14 +638,14 @@
             Two practical field layouts with explicit labels and descriptive suffixes.
           </p>
           <div class="demo-area">
-            <label class="form-label" for="handleInput">Artist handle</label>
+            <label class="form-label" for="handleInput">Customer handle</label>
             <div class="input-group mb-4">
               <span class="input-group-text" id="handlePrefix">@</span
               ><input
                 class="form-control"
                 id="handleInput"
                 aria-describedby="handlePrefix"
-                placeholder="inkartist"
+                placeholder="northstar"
               /><button
                 type="button"
                 class="btn btn-outline-secondary"
@@ -635,14 +676,14 @@
                 ><span data-button-label>Copy snippet</span>
               </button>
             </div>
-            <pre><code id="snippet-input-layouts">&lt;label class=&quot;form-label&quot; for=&quot;handleInput&quot;&gt;Artist handle&lt;/label&gt;
+            <pre><code id="snippet-input-layouts">&lt;label class=&quot;form-label&quot; for=&quot;handleInput&quot;&gt;Customer handle&lt;/label&gt;
 &lt;div class=&quot;input-group mb-4&quot;&gt;
   &lt;span class=&quot;input-group-text&quot; id=&quot;handlePrefix&quot;&gt;@&lt;/span
   &gt;&lt;input
     class=&quot;form-control&quot;
     id=&quot;handleInput&quot;
     aria-describedby=&quot;handlePrefix&quot;
-    placeholder=&quot;inkartist&quot;
+    placeholder=&quot;northstar&quot;
   /&gt;&lt;button
     type=&quot;button&quot;
     class=&quot;btn btn-outline-secondary&quot;
@@ -668,23 +709,27 @@
             Adjust a numeric input and choose a local file without uploading it.
           </p>
           <div class="demo-area">
-            <label class="form-label" for="qualityRange">Preview quality</label
+            <label class="form-label" for="confidenceRange">Delivery confidence</label
             ><input
               type="range"
               class="form-range"
-              id="qualityRange"
+              id="confidenceRange"
               min="1"
               max="10"
               value="7"
-              data-range-output="qualityValue"
-            /><output id="qualityValue" for="qualityRange" class="d-block mb-4" aria-live="polite"
+              data-range-output="confidenceValue"
+            /><output
+              id="confidenceValue"
+              for="confidenceRange"
+              class="d-block mb-4"
+              aria-live="polite"
               >7</output
-            ><label class="form-label" for="sampleFile">Local artwork file</label
+            ><label class="form-label" for="sampleFile">Project attachment</label
             ><input
               type="file"
               class="form-control"
               id="sampleFile"
-              accept="image/*"
+              accept=".pdf,image/*"
               aria-describedby="sampleFileHelp"
             />
             <p class="form-text" id="sampleFileHelp">
@@ -704,23 +749,27 @@
                 ><span data-button-label>Copy snippet</span>
               </button>
             </div>
-            <pre><code id="snippet-range-files">&lt;label class=&quot;form-label&quot; for=&quot;qualityRange&quot;&gt;Preview quality&lt;/label
+            <pre><code id="snippet-range-files">&lt;label class=&quot;form-label&quot; for=&quot;confidenceRange&quot;&gt;Delivery confidence&lt;/label
 &gt;&lt;input
   type=&quot;range&quot;
   class=&quot;form-range&quot;
-  id=&quot;qualityRange&quot;
+  id=&quot;confidenceRange&quot;
   min=&quot;1&quot;
   max=&quot;10&quot;
   value=&quot;7&quot;
-  data-range-output=&quot;qualityValue&quot;
-/&gt;&lt;output id=&quot;qualityValue&quot; for=&quot;qualityRange&quot; class=&quot;d-block mb-4&quot; aria-live=&quot;polite&quot;
+  data-range-output=&quot;confidenceValue&quot;
+/&gt;&lt;output
+  id=&quot;confidenceValue&quot;
+  for=&quot;confidenceRange&quot;
+  class=&quot;d-block mb-4&quot;
+  aria-live=&quot;polite&quot;
   &gt;7&lt;/output
-&gt;&lt;label class=&quot;form-label&quot; for=&quot;sampleFile&quot;&gt;Local artwork file&lt;/label
+&gt;&lt;label class=&quot;form-label&quot; for=&quot;sampleFile&quot;&gt;Project attachment&lt;/label
 &gt;&lt;input
   type=&quot;file&quot;
   class=&quot;form-control&quot;
   id=&quot;sampleFile&quot;
-  accept=&quot;image/*&quot;
+  accept=&quot;.pdf,image/*&quot;
   aria-describedby=&quot;sampleFileHelp&quot;
 /&gt;
 &lt;p class=&quot;form-text&quot; id=&quot;sampleFileHelp&quot;&gt;
@@ -731,14 +780,14 @@
         </section>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -756,7 +805,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"

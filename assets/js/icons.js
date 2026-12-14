@@ -1,5 +1,5 @@
 /** Preserve icon and label children when interactive button state changes. */
-window.SumiUI = Object.freeze({
+window.MangaAdminUI = Object.freeze({
   setButtonLabel(button, text, iconName) {
     let label = button.querySelector('[data-button-label], [data-theme-label]');
     if (!label) {

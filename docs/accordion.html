@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>Accordion — SUMI Admin</title>
+    <title>Accordion — Manga Admin</title>
     <script src="../assets/js/icons.js"></script>
     <script src="../assets/js/theme.js"></script>
     <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="../index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="../tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link" href="../forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="../docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -129,16 +130,16 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">SUMI / COMPONENT CATALOG</div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
             <h1 class="mt-2 mb-0">Accordion</h1>
             <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
           </div>
@@ -171,29 +172,31 @@
         </div>
         <section class="panel panel-body component-example" aria-labelledby="heading-accordion">
           <h2 id="heading-accordion">Accordion</h2>
-          <p class="docs-intro muted">Expand one chapter at a time. The first panel starts open.</p>
+          <p class="docs-intro muted">
+            Expand one project phase at a time. The planning phase starts open.
+          </p>
           <div class="demo-area">
-            <div class="accordion" id="chapterAccordion">
+            <div class="accordion" id="projectAccordion">
               <div class="accordion-item">
                 <h3 class="accordion-header">
                   <button
                     class="accordion-button"
                     type="button"
                     data-bs-toggle="collapse"
-                    data-bs-target="#chapterOne"
+                    data-bs-target="#phasePlanning"
                     aria-expanded="true"
-                    aria-controls="chapterOne"
+                    aria-controls="phasePlanning"
                   >
-                    Chapter 01 — The first line
+                    Phase 01 — Planning
                   </button>
                 </h3>
                 <div
-                  id="chapterOne"
+                  id="phasePlanning"
                   class="accordion-collapse collapse show"
-                  data-bs-parent="#chapterAccordion"
+                  data-bs-parent="#projectAccordion"
                 >
                   <div class="accordion-body">
-                    Every story starts with a single line. This chapter is open.
+                    Define the project scope, budget, and customer requirements. Planning is open.
                   </div>
                 </div>
               </div>
@@ -203,20 +206,20 @@
                     class="accordion-button collapsed"
                     type="button"
                     data-bs-toggle="collapse"
-                    data-bs-target="#chapterTwo"
+                    data-bs-target="#phaseDelivery"
                     aria-expanded="false"
-                    aria-controls="chapterTwo"
+                    aria-controls="phaseDelivery"
                   >
-                    Chapter 02 — Beyond the frame
+                    Phase 02 — Delivery
                   </button>
                 </h3>
                 <div
-                  id="chapterTwo"
+                  id="phaseDelivery"
                   class="accordion-collapse collapse"
-                  data-bs-parent="#chapterAccordion"
+                  data-bs-parent="#projectAccordion"
                 >
                   <div class="accordion-body">
-                    Chapter two is now open. Only one chapter stays expanded.
+                    Delivery is now open. Only one phase stays expanded.
                   </div>
                 </div>
               </div>
@@ -225,8 +228,8 @@
           <p class="dependency-note">
             <strong>Setup & accessibility:</strong> Bootstrap Collapse uses data-bs-parent for
             exclusive panels. Each native button supports Enter/Space and exposes aria-expanded and
-            aria-controls. Tab moves between chapter buttons; Bootstrap does not add custom
-            arrow-key accordion navigation.
+            aria-controls. Tab moves between phase buttons; Bootstrap does not add custom arrow-key
+            accordion navigation.
           </p>
           <div class="code-block">
             <div class="code-toolbar">
@@ -236,27 +239,27 @@
                 ><span data-button-label>Copy snippet</span>
               </button>
             </div>
-            <pre><code id="snippet-accordion">&lt;div class=&quot;accordion&quot; id=&quot;chapterAccordion&quot;&gt;
+            <pre><code id="snippet-accordion">&lt;div class=&quot;accordion&quot; id=&quot;projectAccordion&quot;&gt;
   &lt;div class=&quot;accordion-item&quot;&gt;
     &lt;h3 class=&quot;accordion-header&quot;&gt;
       &lt;button
         class=&quot;accordion-button&quot;
         type=&quot;button&quot;
         data-bs-toggle=&quot;collapse&quot;
-        data-bs-target=&quot;#chapterOne&quot;
+        data-bs-target=&quot;#phasePlanning&quot;
         aria-expanded=&quot;true&quot;
-        aria-controls=&quot;chapterOne&quot;
+        aria-controls=&quot;phasePlanning&quot;
       &gt;
-        Chapter 01 — The first line
+        Phase 01 — Planning
       &lt;/button&gt;
     &lt;/h3&gt;
     &lt;div
-      id=&quot;chapterOne&quot;
+      id=&quot;phasePlanning&quot;
       class=&quot;accordion-collapse collapse show&quot;
-      data-bs-parent=&quot;#chapterAccordion&quot;
+      data-bs-parent=&quot;#projectAccordion&quot;
     &gt;
       &lt;div class=&quot;accordion-body&quot;&gt;
-        Every story starts with a single line. This chapter is open.
+        Define the project scope, budget, and customer requirements. Planning is open.
       &lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
@@ -266,20 +269,20 @@
         class=&quot;accordion-button collapsed&quot;
         type=&quot;button&quot;
         data-bs-toggle=&quot;collapse&quot;
-        data-bs-target=&quot;#chapterTwo&quot;
+        data-bs-target=&quot;#phaseDelivery&quot;
         aria-expanded=&quot;false&quot;
-        aria-controls=&quot;chapterTwo&quot;
+        aria-controls=&quot;phaseDelivery&quot;
       &gt;
-        Chapter 02 — Beyond the frame
+        Phase 02 — Delivery
       &lt;/button&gt;
     &lt;/h3&gt;
     &lt;div
-      id=&quot;chapterTwo&quot;
+      id=&quot;phaseDelivery&quot;
       class=&quot;accordion-collapse collapse&quot;
-      data-bs-parent=&quot;#chapterAccordion&quot;
+      data-bs-parent=&quot;#projectAccordion&quot;
     &gt;
       &lt;div class=&quot;accordion-body&quot;&gt;
-        Chapter two is now open. Only one chapter stays expanded.
+        Delivery is now open. Only one phase stays expanded.
       &lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
@@ -289,14 +292,14 @@
         </section>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -314,7 +317,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"

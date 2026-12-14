@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
     />
-    <title>Forms — SUMI Admin</title>
+    <title>Forms — Manga Admin</title>
     <script src="assets/js/icons.js"></script>
     <script src="assets/js/theme.js"></script>
     <link rel="icon" href="assets/image/favicon.svg" type="image/svg+xml" />
@@ -36,7 +36,7 @@
       aria-labelledby="sidebarTitle"
     >
       <div class="offcanvas-header">
-        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
         ><button
           type="button"
           class="btn-close"
@@ -49,8 +49,9 @@
       </div>
       <div class="offcanvas-body">
         <div class="d-none d-lg-block">
-          <a class="brand" href="index.html" aria-label="SUMI home"
-            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          <a class="brand" href="index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
           >
         </div>
         <div class="nav-label">WORKSPACE</div>
@@ -62,7 +63,7 @@
           ><a class="nav-link" href="tables.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-journal-text" aria-hidden="true"></i></span
-            >Manga collection</a
+            >Projects</a
           ><a class="nav-link active" aria-current="page" href="forms.html"
             ><span class="nav-symbol" aria-hidden="true"
               ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
@@ -91,13 +92,13 @@
         </nav>
         <div class="sidebar-note">
           <span class="eyebrow">VOL. 01 / TEMPLATE</span>
-          <h3 class="mt-2">MAKE YOUR STORY.</h3>
-          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
           <a class="small fw-bold" href="docs/index.html"
             >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
           ></a>
         </div>
-        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
       </div>
     </aside>
     <div class="workspace">
@@ -128,125 +129,147 @@
             data-toast="You are all caught up. These are demo notifications."
           >
             <i class="bi bi-bell" aria-hidden="true"></i></button
-          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="avatar" aria-hidden="true">AM</span
           ><span class="user-label small"
-            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
           >
         </div>
       </header>
       <main id="main">
         <div class="page-heading">
           <div>
-            <div class="eyebrow">EDITOR / 03</div>
-            <h1 class="mt-2 mb-0">Make room for ideas.</h1>
-            <p>An editorial form with local validation. No data is sent.</p>
+            <div class="eyebrow">PROJECTS / 03</div>
+            <h1 class="mt-2 mb-0">Create a project.</h1>
+            <p>A project form with local validation. No data is sent.</p>
           </div>
         </div>
         <div class="row g-4">
           <div class="col-lg-8">
             <section class="panel">
               <div class="panel-head">
-                <h2>New manga</h2>
+                <h2>New project</h2>
                 <span class="badge">DEMO</span>
               </div>
               <div class="panel-body">
-                <form data-demo-form="editor" novalidate>
+                <form data-demo-form="project" novalidate>
                   <div class="mb-3">
-                    <label class="form-label" for="title">Manga title</label
+                    <label class="form-label" for="projectName">Project name</label
                     ><input
                       class="form-control"
-                      id="title"
-                      name="title"
-                      type="text"
+                      id="projectName"
+                      name="projectName"
                       required
                       minlength="3"
                       maxlength="100"
                     />
-                    <div class="invalid-feedback">Enter a valid manga title.</div>
+                    <div class="invalid-feedback">
+                      Enter a project name of at least three characters.
+                    </div>
                   </div>
                   <div class="row">
                     <div class="col-sm-6 mb-3">
-                      <label class="form-label" for="genre">Genre</label
-                      ><select class="form-select" id="genre" required>
-                        <option value="">Select a genre</option>
-                        <option>Seinen</option>
-                        <option>Shōnen</option>
-                        <option>Slice of life</option>
+                      <label class="form-label" for="projectCustomer">Customer</label
+                      ><select class="form-select" id="projectCustomer" name="customer" required>
+                        <option value="">Select a customer</option>
+                        <option>Northstar Labs</option>
+                        <option>Orbit Retail</option>
+                        <option>Cedar Works</option>
                       </select>
-                      <div class="invalid-feedback">Select a manga genre.</div>
+                      <div class="invalid-feedback">Select a customer for this project.</div>
                     </div>
-                    <div class="col-sm-6">
-                      <div class="mb-3">
-                        <label class="form-label" for="chapter">Chapter count</label
-                        ><input
-                          class="form-control"
-                          id="chapter"
-                          name="chapter"
-                          type="number"
-                          required
-                          min="1"
-                          max="9999"
-                        />
-                        <div class="invalid-feedback">Enter a valid chapter count.</div>
+                    <div class="col-sm-6 mb-3">
+                      <label class="form-label" for="projectBudget">Budget (USD)</label
+                      ><input
+                        class="form-control"
+                        id="projectBudget"
+                        name="budget"
+                        type="number"
+                        required
+                        min="100"
+                        max="1000000"
+                        step="0.01"
+                      />
+                      <div class="invalid-feedback">
+                        Enter a budget between $100 and $1,000,000.
                       </div>
                     </div>
                   </div>
                   <div class="mb-3">
-                    <label class="form-label" for="synopsis">Synopsis</label
+                    <label class="form-label" for="projectDueDate">Due date</label
+                    ><input
+                      class="form-control"
+                      id="projectDueDate"
+                      name="dueDate"
+                      type="date"
+                      required
+                    />
+                    <div class="invalid-feedback">Choose a valid project due date.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label" for="projectBrief">Project brief</label
                     ><textarea
                       class="form-control"
-                      id="synopsis"
+                      id="projectBrief"
+                      name="brief"
                       rows="4"
                       minlength="15"
                       required
-                      aria-describedby="synopsisHelp"
+                      aria-describedby="projectBriefHelp"
                     ></textarea>
-                    <div class="form-text" id="synopsisHelp">
-                      Use at least 15 characters to introduce your story.
+                    <div class="form-text" id="projectBriefHelp">
+                      Use at least 15 characters to describe the goals and deliverables.
                     </div>
-                    <div class="invalid-feedback">Write a synopsis of at least 15 characters.</div>
+                    <div class="invalid-feedback">
+                      Write a project brief of at least 15 characters.
+                    </div>
                   </div>
                   <fieldset class="mb-3">
-                    <legend class="form-label">Publication status</legend>
+                    <legend class="form-label">Project status</legend>
                     <div class="form-check">
                       <input
                         class="form-check-input"
                         type="radio"
                         name="status"
-                        id="draft"
+                        id="projectPlanning"
+                        value="planning"
                         checked
-                        value="draft"
-                      /><label class="form-check-label" for="draft">Draft</label>
+                      /><label class="form-check-label" for="projectPlanning">Planning</label>
                     </div>
                     <div class="form-check">
                       <input
                         class="form-check-input"
                         type="radio"
                         name="status"
-                        id="review"
-                        value="review"
-                      /><label class="form-check-label" for="review"
-                        >Submit for review (demo)</label
-                      >
+                        id="projectInProgress"
+                        value="in-progress"
+                      /><label class="form-check-label" for="projectInProgress">In progress</label>
                     </div>
                   </fieldset>
                   <div class="mb-4">
-                    <label class="form-label" for="cover">Optional cover</label
-                    ><input type="file" class="form-control" id="cover" accept="image/*" />
+                    <label class="form-label" for="projectAttachment">Optional attachment</label
+                    ><input
+                      type="file"
+                      class="form-control"
+                      id="projectAttachment"
+                      accept=".pdf,image/*"
+                    />
                     <div class="form-text">Local file selection only; nothing is uploaded.</div>
                   </div>
                   <div class="form-check mb-4">
-                    <input class="form-check-input" type="checkbox" id="original" required /><label
-                      class="form-check-label"
-                      for="original"
-                      >I own the rights to this work.</label
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="projectConfirmed"
+                      required
+                    /><label class="form-check-label" for="projectConfirmed"
+                      >I confirm these project details are ready for review.</label
                     >
                     <div class="invalid-feedback">
-                      Confirm that you own the rights to this work.
+                      Confirm the project details before continuing.
                     </div>
                   </div>
-                  <button class="btn btn-primary" type="submit">
-                    Validate demo manga <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check2" aria-hidden="true"></i> Validate project demo
                   </button>
                   <div class="feedback-region" role="status" aria-live="polite" tabindex="-1"></div>
                 </form>
@@ -255,16 +278,14 @@
           </div>
           <aside class="col-lg-4">
             <div class="panel panel-body">
-              <div class="eyebrow">EDITOR&#x27;S GUIDE</div>
-              <h2 class="mt-3">Stories ready to be read.</h2>
+              <div class="eyebrow">PROJECT GUIDE</div>
+              <h2 class="mt-3">Projects ready to move forward.</h2>
               <p class="muted">
-                Enter a title, genre, chapter count, and synopsis. Required fields are checked
-                before the simulation succeeds.
+                Choose a customer, set a budget and due date, and describe the project goals.
+                Required fields are checked before the simulation succeeds.
               </p>
               <hr />
-              <p class="small">
-                Cover files, drafts, and form values are not saved after a reload.
-              </p>
+              <p class="small">Attachments and project data are not saved after a reload.</p>
               <a href="docs/forms.html" class="small fw-bold"
                 >Form documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
               ></a>
@@ -273,14 +294,14 @@
         </div>
       </main>
       <footer>
-        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        <span>© 2026 Manga Admin. Built for clear work.</span
         ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
       </footer>
     </div>
     <div class="toast-container position-fixed bottom-0 end-0 p-3">
       <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
         <div class="toast-header">
-          <strong class="me-auto">SUMI / Notification</strong
+          <strong class="me-auto">Manga Admin / Notification</strong
           ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
             <i class="bi bi-x-lg" aria-hidden="true"></i>
           </button>
@@ -298,7 +319,7 @@
       <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
             <button
               type="button"
               class="btn-close"
