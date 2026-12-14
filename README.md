@@ -1,91 +1,98 @@
-# SUMI / 墨 — Admin Manga
+# SUMI / 墨 — Manga Admin
 
-Template admin statis berbahasa Indonesia dengan Bootstrap 5: garis tinta tebal, panel monokrom, halftone, font lokal, dan ilustrasi manga SVG orisinal. Seluruh aset runtime tersedia lokal. Tidak perlu npm, build, CDN, atau koneksi internet.
+A static Bootstrap 5 admin template in English, with bold ink borders, monochrome panels, halftone textures, a local heading font, and original manga SVG artwork. All runtime assets are bundled locally. No npm, build step, CDN, or internet connection is required.
 
-## Membuka template
+## Getting started
 
-Buka `index.html` langsung dengan browser modern, atau gunakan preview statis lokal. Semua tautan memakai jalur relatif sehingga folder dapat dipindah utuh. Di Orchestrator: `ao preview index.html`. Tidak perlu menyalakan server aplikasi. Jika browser membatasi clipboard atau localStorage pada `file://`, gunakan preview HTTP lokal. Jangan membuka dokumentasi dengan memindahkan file HTML keluar dari struktur folder.
+Open `index.html` in a modern browser, or use a local static preview. All page and asset links are relative, so you can move the complete folder. In Orchestrator, run `ao preview index.html`. No application server is needed. If your browser restricts clipboard access or localStorage on `file://`, use a local HTTP preview. Keep the documentation inside the supplied folder structure.
 
-## Inventaris halaman
+## Page inventory
 
-| Berkas | Isi |
+| File | Contents |
 | --- | --- |
-| `index.html` | Dashboard, statistik demo, grafik SVG dengan kontrol Minggu/Bulan, aktivitas, modal |
-| `login.html` | Validasi masuk dan lihat/sembunyikan kata sandi |
-| `forgot-password.html` | Simulasi permintaan pemulihan; tautan ke demo reset |
-| `reset-password.html` | Validasi panjang dan kecocokan kata sandi baru |
-| `register.html` | Pendaftaran demo dengan konfirmasi kata sandi dan persetujuan |
-| `tables.html` | 15 manga contoh, DataTables asli: cari, sort, pagination, panjang halaman |
-| `forms.html` | Formulir editorial, genre, bab, sinopsis, status, pemilih sampul, validasi |
-| `docs/buttons.html` | Tombol utama, sekunder, nonaktif |
-| `docs/alerts-toasts.html` | Alert yang dapat ditutup/dipulihkan dan toast |
-| `docs/cards.html` | Kartu dengan ilustrasi dan aksi |
-| `docs/forms.html` | Demo validasi formulir |
-| `docs/tables.html` | Demo DataTables lengkap |
-| `docs/modals.html` | Modal konfirmasi, Escape dan focus trap |
-| `docs/navigation.html` | Breadcrumb, tab Bootstrap, panduan sidebar mobile |
+| `index.html` | Dashboard, sample statistics, SVG chart with Week/Month controls, activity, modal |
+| `login.html` | Sign-in simulation, validation, password visibility control |
+| `forgot-password.html` | Recovery request simulation and a link to the reset demo |
+| `reset-password.html` | Password length and confirmation validation |
+| `register.html` | Registration simulation with matching passwords and demo acknowledgment |
+| `tables.html` | 15 sample manga titles; genuine DataTables search, sort, pagination, page length |
+| `forms.html` | Editorial form: genre, chapters, synopsis, status, cover picker, validation |
+| `docs/buttons.html` | Primary, secondary, and disabled buttons |
+| `docs/alerts-toasts.html` | Dismissible and restorable alerts, live toast notifications |
+| `docs/cards.html` | A card with local artwork and a demo action |
+| `docs/forms.html` | A working validation example |
+| `docs/tables.html` | A complete DataTables example |
+| `docs/modals.html` | A confirmation dialog with Escape and focus management |
+| `docs/navigation.html` | Breadcrumb, Bootstrap tabs, mobile sidebar guidance |
 
-Masing-masing halaman dokumentasi memiliki penjelasan, demo langsung, dan snippet HTML yang dapat disalin. Snippet menggunakan gaya dan handler bersama; muat dependensi di bawah. Untuk toast, sediakan markup `#appToast` seperti di halaman contoh. Gunakan ID unik ketika menggandakan demo. Pada snippet kartu dari folder docs, sesuaikan `../assets/` dengan lokasi halaman tujuan.
+Every component reference includes usage guidance, a working demo, and a copyable HTML snippet. Examples use the shared styles and scripts described below. Toast actions need the `#appToast` markup from the complete pages. Give duplicated components unique IDs. When copying the card example out of `docs/`, adjust its `../assets/` image path to match the destination page.
 
-## Struktur
+## File structure
 
 ```text
 index.html, login.html, forgot-password.html,
 reset-password.html, register.html, tables.html, forms.html
-docs/                        # tujuh referensi komponen
+docs/                        # Seven component reference pages
 assets/
   css/
-    tokens.css               # warna/variabel kedua tema, @font-face
-    layout.css               # shell, sidebar, auth, breakpoint
-    components/              # buttons, cards, forms, feedback, modals, tables, docs, navigation
-    dashboard.css            # hero, statistik, grafik, aktivitas
-    vendor/                  # Bootstrap CSS, DataTables CSS, lisensi
+    tokens.css               # Theme tokens and local @font-face
+    layout.css               # Application shell, sidebar, auth, breakpoints
+    components/              # Buttons, cards, forms, feedback, modals,
+                             # tables, documentation, navigation
+    dashboard.css            # Hero, statistics, chart, activity
+    vendor/                  # Bootstrap and DataTables CSS; Bootstrap license
   js/
-    theme.js                 # tema awal dan penyimpanan preferensi
-    components.js            # toast, copy, sidebar, pemulihan alert
-    forms.js                 # validasi, konfirmasi sandi, tombol lihat
-    tables.js                # konfigurasi DataTables dan bahasa Indonesia
-    dashboard.js             # kontrol periode grafik demo
-    vendor/                  # Bootstrap bundle, jQuery, DataTables, lisensi
-  image/                     # manga-artist.svg, favicon.svg; ilustrasi asli
-  font/                      # Barlow Condensed 700 WOFF2 + OFL
-LICENSE                      # MIT untuk kode dan ilustrasi template
+    theme.js                 # Initial theme and preference persistence
+    components.js            # Shared notifications, copying, sidebar, alerts
+    forms.js                 # Form validation and password controls
+    tables.js                # DataTables setup and English labels
+    dashboard.js             # Sample chart period controls
+    vendor/                  # Bootstrap bundle, jQuery, DataTables, licenses
+  image/                     # Original manga-artist.svg and favicon.svg
+  font/                      # Barlow Condensed 700 WOFF2 and OFL license
+LICENSE                      # MIT license for original template code and art
 ```
 
-## Memakai komponen
+## Loading the components
 
-Muat `assets/js/theme.js` di `<head>` sebelum stylesheet. Urutan CSS: Bootstrap, DataTables (jika dipakai), tokens, layout, seluruh stylesheet components/, dashboard. Di akhir body muat jQuery, Bootstrap bundle, DataTables, components, forms, tables, dashboard. Halaman lengkap menyertakan seluruh berkas ini untuk konsistensi; boleh hilangkan DataTables/jQuery/tables.js pada halaman tanpa tabel interaktif.
+Load `assets/js/theme.js` in the document head before the stylesheets. CSS order is Bootstrap, DataTables when needed, tokens, layout, the component stylesheets, then dashboard. At the end of the body, load jQuery, the Bootstrap bundle, DataTables, components, forms, tables, and dashboard. The complete pages include these consistently. You may omit jQuery, DataTables, and `tables.js` on pages without an interactive table.
 
-- Tema: tombol `data-theme-toggle` mengubah `data-bs-theme` pada `<html>`. Kunci localStorage adalah `sumi-theme`, nilainya `light` atau `dark`. Berlaku pada dashboard, auth, dan semua docs. Default terang. Jika storage diblokir browser, perubahan tetap bekerja untuk halaman aktif, tetapi tidak persisten. Untuk reset preferensi, hapus kunci tersebut lewat pengaturan situs browser.
-- Tombol toast: `data-toast="Pesan"`, membutuhkan `#appToast` dan `components.js`.
-- Salin: `data-copy="id-code"` pada tombol dengan target `<code id="id-code">`. Clipboard API dipakai pada secure context, dengan fallback salin seleksi pada browser yang mendukung. Jika keduanya diblokir, UI meminta salin manual secara jelas.
-- Form: `data-demo-form="editor"` atau `"auth"`, `novalidate`, `.feedback-region`, serta constraint HTML (`required`, `minlength`, `min`, dll.). JavaScript mencegah submit, memeriksa constraint, memfokuskan kolom salah, dan mengumumkan hasil lewat live region. Kata sandi konfirmasi memakai `name="confirm"` dan password memakai `name="password"`.
-- Tabel: `data-datatable` pada tabel HTML berisi `thead` dan `tbody`. Tidak memakai AJAX. Label dan aksesibilitas pagination dilokalkan di `tables.js`.
-- Sidebar: Bootstrap `offcanvas-lg`, berubah menjadi drawer di bawah 992 px. Tombol menu/penutup berlabel, status expanded disinkronkan, fokus dikurung saat terbuka dan kembali ke tombol setelah ditutup. Escape dan backdrop tersedia.
-- Modal/tab/alert/toast: API Bootstrap 5 asli. Tab mendukung navigasi keyboard. Gerakan dikurangi bila sistem memilih `prefers-reduced-motion`.
+- **Theme:** A `data-theme-toggle` button changes `data-bs-theme` on `<html>`. The `sumi-theme` localStorage key stores `light` or `dark`. All pages, including auth and docs, share this preference. The default is light. If storage is blocked, the toggle still works for the current page. Delete the key in your browser's site storage settings to reset the preference.
+- **Toast:** Add `data-toast="Your message"` to a button. It uses `#appToast` and `components.js`.
+- **Copy:** Add `data-copy="code-id"` to a button with a matching `<code id="code-id">`. The handler uses the Clipboard API in a secure context, with a selection-based fallback where supported. If both are blocked, it explains how to copy manually.
+- **Forms:** Use `data-demo-form="editor"` or `"auth"`, `novalidate`, a `.feedback-region`, and native constraints such as `required`, `minlength`, and `min`. The handler prevents submission, checks validity, focuses the first invalid field, and announces the result. Password confirmation fields use `name="confirm"`; password fields use `name="password"`.
+- **Tables:** Add `data-datatable` to a table with a `thead` and `tbody`. DataTables runs locally without AJAX. All labels and pagination accessibility names are English.
+- **Sidebar:** Bootstrap `offcanvas-lg` becomes a drawer below 992 px. Menu controls are labeled, `aria-expanded` is synchronized, focus stays inside the open drawer, and closing it returns focus to the menu button. Escape and the backdrop close it.
+- **Modal, tabs, alerts, and toast:** These use genuine Bootstrap 5 behavior. Tabs support keyboard navigation. Animations respect `prefers-reduced-motion`.
 
-Sesuaikan warna melalui token `--paper`, `--surface`, `--ink`, `--muted`, `--soft`, `--line` di `tokens.css`. Pertahankan kontras kedua tema. Barlow dipakai untuk heading; teks isi memakai font sistem tanpa permintaan jaringan. Glyph Jepang menggunakan fallback font perangkat.
+Form feedback and password matching are shared between the auth and editorial pages. The alert restore action clones the original alert instead of repeating its markup in JavaScript. There are no inline event handlers or runtime source-generation dependencies.
 
-## Dependensi dan lisensi
+## Customizing the appearance
 
-| Dependensi | Versi | Lisensi | Sumber unduhan |
+Edit `--paper`, `--surface`, `--ink`, `--muted`, `--soft`, and `--line` in `tokens.css`. Check contrast in both themes after changes. Barlow is used for headings, while body text uses a system font without network requests. The Japanese ink logomark is decorative artwork; all interface text is English. Device font fallback supplies its glyph.
+
+Source HTML, CSS, and JavaScript use consistent two-space formatting. Shared CSS is split by component, and scripts use named setup functions with descriptive English identifiers. Vendor bundles retain their upstream formatting and licenses.
+
+## Dependencies and licenses
+
+| Dependency | Version | License | Download source |
 | --- | --- | --- | --- |
-| Bootstrap CSS + bundle (termasuk Popper) | 5.3.3 | MIT | cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/ |
-| DataTables core + CSS | 2.1.8 | MIT | cdn.datatables.net/2.1.8/ |
+| Bootstrap CSS and bundle, including Popper | 5.3.3 | MIT | cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/ |
+| DataTables core and CSS | 2.1.8 | MIT | cdn.datatables.net/2.1.8/ |
 | jQuery | 3.7.1 | MIT | code.jquery.com/jquery-3.7.1.min.js |
-| Barlow Condensed bold latin | 700 normal | SIL OFL 1.1 | cdn.jsdelivr.net/fontsource/fonts/barlow-condensed@latest/latin-700-normal.woff2 |
+| Barlow Condensed bold Latin | 700 normal | SIL OFL 1.1 | cdn.jsdelivr.net/fontsource/fonts/barlow-condensed@latest/latin-700-normal.woff2 |
 
-Dependensi diunduh dan disertakan pada 14 Desember 2026. Berkas lisensi vendor ada bersama dependensinya; lisensi font di `assets/font/OFL-barlow.txt`. Kode SUMI dan dua SVG orisinal tersedia dengan MIT pada `LICENSE`. Tidak ada karakter atau karya manga pihak ketiga yang digunakan. Tautan source map pada komentar vendor hanya membantu developer tools dan tidak diperlukan runtime offline.
+Dependencies were downloaded and bundled on December 14, 2026. Vendor licenses are included alongside their assets; the font license is `assets/font/OFL-barlow.txt`. Original SUMI code and both SVG illustrations are licensed under MIT in `LICENSE`. No third-party manga characters or artwork are used. Source-map comments in vendor bundles are optional developer tooling references and are not needed for offline operation.
 
-## Batas demo
+## Demo limitations
 
-Semua judul, nama, statistik, aktivitas, dan grafik adalah data ilustrasi tetap. Tidak ada API, database, sesi login, pembuatan akun, email pemulihan, token reset, unggahan, atau penyimpanan perubahan formulir. Submit valid hanya menampilkan hasil simulasi lalu mereset formulir. Jangan memakai kata sandi asli. Pilihan “ingat” di halaman login hanya kontrol formulir demo, tidak menciptakan sesi. Hanya preferensi tema yang disimpan. Pencarian dan sort tabel berjalan di memori dan kembali ke kondisi awal setelah reload. Untuk produksi, integrasikan backend dan otorisasi yang sesuai secara terpisah.
+All titles, names, statistics, activity, and chart values are fixed illustrative data. There is no API, database, login session, account creation, recovery email, reset token, upload, or persistent form storage. A valid submission displays simulation feedback and resets the form. Do not use a real password. The login checkbox is a demo form control and does not create a session. Only the theme preference is stored. Table filtering and sorting run in memory and reset on reload. A production application needs a separately implemented backend and authorization.
 
-## Verifikasi manual
+## Manual verification
 
-1. Buka seluruh halaman dari tabel inventaris, lalu ubah tema dan pindah halaman/reload; cek auth dan docs.
-2. Di tabel cari `Ronin` (1 hasil), kosongkan pencarian, urutkan Judul (Bunga Salju pertama), pindah halaman (baris 6–10), dan ubah panjang halaman.
-3. Submit form kosong, coba nilai bab di bawah 1 dan sinopsis pendek, kemudian isi data valid. Pada register/reset, coba konfirmasi sandi yang berbeda.
-4. Di docs tutup/pulihkan alert, buka/tutup toast, salin snippet, buka modal lalu Escape/Batal/Konfirmasi, dan pindah tab.
-5. Uji 390 px dan desktop. Drawer harus terbuka dari tombol menu, menjebak fokus, dapat ditutup, dan mengembalikan fokus. Tabel lebar bergulir di dalam panel tanpa melebarkan halaman.
-6. Putus jaringan dan reload. Seluruh CSS, JS, font, dan ilustrasi tetap lokal. Browser tertentu membatasi storage/clipboard pada file lokal; preview HTTP lokal memberi perilaku lebih konsisten.
+1. Open every listed page. Toggle the theme, navigate, and reload; include auth and documentation pages.
+2. Search the table for `Ronin` to get one result. Clear the search, sort by Manga title so `Ink and Stars` appears first, navigate to rows 6–10, and change the page length.
+3. Submit an empty form, try a chapter count below 1 or a short synopsis, then enter valid sample data. On registration and reset pages, try different confirmation passwords before matching them.
+4. Dismiss and restore an alert, show and close a toast, copy a snippet, open a modal and try Escape/Cancel/Confirm, and switch tabs.
+5. Check a 390 px phone layout and a desktop layout. The drawer must open from the menu, keep focus inside, close, and return focus. Wide tables must scroll inside their panels without widening the page.
+6. Disconnect the network and reload. CSS, JavaScript, the font, and artwork remain local. Storage and clipboard restrictions on local files vary by browser; use a local HTTP preview for more consistent behavior.

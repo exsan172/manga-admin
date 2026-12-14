@@ -1,1 +1,419 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="SUMI — template admin manga monokrom. Demo statis Bootstrap 5."><title>Dashboard — SUMI Admin</title><script src="assets/js/theme.js"></script><link rel="icon" href="assets/image/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css"><link rel="stylesheet" href="assets/css/vendor/dataTables.min.css"><link rel="stylesheet" href="assets/css/tokens.css"><link rel="stylesheet" href="assets/css/layout.css"><link rel="stylesheet" href="assets/css/components/buttons.css"><link rel="stylesheet" href="assets/css/components/cards.css"><link rel="stylesheet" href="assets/css/components/forms.css"><link rel="stylesheet" href="assets/css/components/feedback.css"><link rel="stylesheet" href="assets/css/components/modals.css"><link rel="stylesheet" href="assets/css/components/tables.css"><link rel="stylesheet" href="assets/css/components/documentation.css"><link rel="stylesheet" href="assets/css/components/navigation.css"><link rel="stylesheet" href="assets/css/dashboard.css"></head><body><a class="skip-link" href="#main">Lewati ke konten</a><aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="sidebar" aria-labelledby="sidebarTitle"><div class="offcanvas-header"><span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Tutup navigasi"></button></div><div class="offcanvas-body"><div class="d-none d-lg-block"><a class="brand" href="index.html" aria-label="SUMI beranda"><span class="brand-mark">墨</span>SUMI<span style="font:10px monospace;letter-spacing:0;align-self:flex-end;margin-bottom:6px">ADMIN</span></a></div><div class="nav-label">RUANG KERJA</div><nav aria-label="Navigasi utama" class="nav flex-column"><a class="nav-link active" aria-current=page href="index.html"><span class="nav-symbol" aria-hidden="true">▦</span>Dashboard</a><a class="nav-link "  href="tables.html"><span class="nav-symbol" aria-hidden="true">▤</span>Daftar manga</a><a class="nav-link "  href="forms.html"><span class="nav-symbol" aria-hidden="true">✎</span>Formulir</a><a class="nav-link "  href="docs/buttons.html"><span class="nav-symbol" aria-hidden="true">◈</span>Dokumentasi</a><a class="nav-link "  href="login.html"><span class="nav-symbol" aria-hidden="true">↗</span>Halaman autentikasi</a></nav><div class="nav-label">SISTEM DESAIN</div><nav class="nav flex-column" aria-label="Komponen"><a class="nav-link" href="docs/navigation.html"><span class="nav-symbol" aria-hidden="true">☷</span>Navigasi</a><a class="nav-link" href="docs/modals.html"><span class="nav-symbol" aria-hidden="true">□</span>Modal & dialog</a></nav><div class="sidebar-note"><span class="eyebrow">VOL. 01 / TEMPLATE</span><h3 class="mt-2">BUAT CERITAMU.</h3><p class="small muted">Komponen siap pakai untuk ruang kerja kreatif.</p><a class="small fw-bold" href="docs/buttons.html">Buka dokumentasi ↗</a></div><p class="eyebrow px-4">静かな力 / KEKUATAN TENANG</p></div></aside><div class="workspace"><header class="topbar"><div class="d-flex align-items-center gap-3"><button class="btn icon-btn mobile-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar" aria-expanded="false" aria-label="Buka navigasi">☰</button><span class="crumb">Ruang kerja <span class="mx-2">/</span> <strong class="text-body">Dashboard</strong></span></div><div class="d-flex align-items-center gap-3"><button class="btn icon-btn" data-theme-toggle></button><button class="btn icon-btn" aria-label="Lihat pemberitahuan" data-toast="Semua pemberitahuan sudah dibaca. Ini data demo.">♧</button><span class="avatar" aria-hidden="true">AK</span><span class="user-label small">Akira<br><span class="muted" style="font-size:10px">Editor · demo</span></span></div></header><main id="main"><div class="page-heading"><div><div class="eyebrow">IKHTISAR / 01</div><h1 class="mt-2 mb-0">Dashboard</h1><p>Selamat datang kembali, Akira. Mari lanjutkan ceritanya.</p></div><a href="forms.html" class="btn btn-primary">＋ Tambah manga</a></div><section class="hero-panel" aria-labelledby="heroTitle"><div class="hero-copy"><div class="eyebrow">RUANG REDAKSI DIGITAL</div><h2 id="heroTitle">CERITA BESAR.<br>DIMULAI DI SINI.</h2><p>Kelola karya, pantau pembaca, dan beri ruang untuk ide berikutnya. Satu panel, semua cerita.</p><a class="btn btn-light btn-sm" href="tables.html">Jelajahi koleksi ↗</a></div><div class="hero-art"><img src="assets/image/manga-artist.svg" alt="Seniman manga dengan pena, ilustrasi tinta orisinal"><span class="hero-stamp">描く! / BERKARYA</span></div></section><section class="stats-grid" aria-label="Statistik demo"><article class="panel stat"><div class="stat-top"><span>Total manga</span><span aria-hidden="true">▤</span></div><div class="stat-number">248</div><div class="stat-foot"><strong>↗ +12</strong> bulan ini · demo</div></article><article class="panel stat"><div class="stat-top"><span>Bab diterbitkan</span><span aria-hidden="true">▧</span></div><div class="stat-number">1.842</div><div class="stat-foot"><strong>↗ +86</strong> bulan ini · demo</div></article><article class="panel stat"><div class="stat-top"><span>Pembaca aktif</span><span aria-hidden="true">◎</span></div><div class="stat-number">128,4K</div><div class="stat-foot"><strong>↗ +18,6%</strong> bulan ini · demo</div></article><article class="panel stat"><div class="stat-top"><span>Menunggu ulasan</span><span aria-hidden="true">✎</span></div><div class="stat-number">07</div><div class="stat-foot"><strong>↗ 3 baru</strong> bulan ini · demo</div></article></section><div class="dashboard-grid"><div><section class="panel"><div class="panel-head"><h2>Pembaca & cerita</h2><div class="chart-switch" role="group" aria-label="Periode grafik"><button class="btn btn-sm icon-btn" data-period="week" aria-pressed="false">Minggu</button><button class="btn btn-sm icon-btn active" data-period="month" aria-pressed="true">Bulan</button></div></div><div class="panel-body"><div class="chart-summary"><div aria-live="polite"><span class="chart-number" id="chartTotal">128.430</span><div class="muted small" id="chartLabel">pembaca bulan ini · data demo</div></div><span class="badge">↗ 18,6%</span></div><svg class="chart" viewBox="0 0 630 200" role="img" aria-label="Grafik pembaca demo; kontrol periode mengubah grafik dan total"><path class="chart-grid" d="M35 25H595M35 70H595M35 115H595M35 160H595"/><text x="0" y="29">40k</text><text x="0" y="74">30k</text><text x="0" y="119">20k</text><text x="0" y="164">10k</text><path class="chart-area" d="M35 145L115 120 195 132 275 70 355 87 435 37 515 48 595 15V160H35Z"/><path id="chartPath" class="chart-line" d="M35 145L115 120 195 132 275 70 355 87 435 37 515 48 595 15"/><text data-chart-tick x="35" y="190">01 Des</text><text data-chart-tick x="125" y="190">05 Des</text><text data-chart-tick x="215" y="190">10 Des</text><text data-chart-tick x="305" y="190">15 Des</text><text data-chart-tick x="395" y="190">20 Des</text><text data-chart-tick x="485" y="190">25 Des</text><text data-chart-tick x="575" y="190">30 Des</text></svg></div></section><section class="panel mt-4"><div class="panel-head"><h2>Manga terbaru</h2><a class="small fw-bold" href="tables.html">Lihat semua ↗</a></div><div class="table-responsive"><table class="table mb-0" ><caption class="visually-hidden">Katalog manga dengan data ilustrasi</caption><thead><tr><th scope="col">No.</th><th scope="col">Judul manga</th><th scope="col">Genre</th><th scope="col">Bab</th><th scope="col">Status</th><th scope="col">Pembaca</th></tr></thead><tbody><tr><td><span class="series-no">01</span></td><td><span class="title">Ronin di Ujung Senja</span><br><span class="muted small">A. Kuroda</span></td><td>Seinen</td><td>48</td><td class="table-status"><span class="badge badge-solid">Terbit</span></td><td>18,430</td></tr><tr><td><span class="series-no">02</span></td><td><span class="title">Kota Tanpa Warna</span><br><span class="muted small">M. Sora</span></td><td>Slice of life</td><td>46</td><td class="table-status"><span class="badge ">Draf</span></td><td>17,617</td></tr><tr><td><span class="series-no">03</span></td><td><span class="title">Catatan Hujan Tokyo</span><br><span class="muted small">R. Hoshino</span></td><td>Shōnen</td><td>44</td><td class="table-status"><span class="badge ">Dalam ulasan</span></td><td>16,804</td></tr><tr><td><span class="series-no">04</span></td><td><span class="title">Langit Ketujuh</span><br><span class="muted small">A. Kuroda</span></td><td>Seinen</td><td>42</td><td class="table-status"><span class="badge badge-solid">Terbit</span></td><td>15,991</td></tr></tbody></table></div></section></div><div><section class="panel"><div class="panel-head"><h2>Di balik panel</h2><span class="badge">AKTIVITAS</span></div><div class="panel-body"><ul class="activity"><li><span class="activity-mark">✎</span><div><p><strong>Ronin di Ujung Senja</strong><br>Bab 48 siap untuk dibaca.</p><time>10 menit lalu · demo</time></div></li><li><span class="activity-mark">＋</span><div><p><strong>Cerita baru dimulai</strong><br>Kota Tanpa Warna masuk draf.</p><time>35 menit lalu · demo</time></div></li><li><span class="activity-mark">✓</span><div><p><strong>Ulasan selesai</strong><br>Catatan Hujan Tokyo disetujui.</p><time>1 jam lalu · demo</time></div></li><li><span class="activity-mark">◎</span><div><p><strong>Babak baru, pembaca baru</strong><br>Target mingguan tercapai.</p><time>2 jam lalu · demo</time></div></li></ul><button class="btn btn-outline-secondary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#demoModal">Buka catatan redaksi ↗</button></div></section><div class="editor-note"><div><div class="eyebrow">CATATAN HARI INI</div><h2 class="mt-2">TETAP MENGGAMBAR.</h2><p class="small muted">Setiap halaman kosong adalah awal dari dunia yang baru.</p><span class="small">— Tim editorial SUMI</span></div></div></div></div></main><footer><span>© 2026 SUMI Studio. Dibuat dengan garis & imajinasi.</span><span>BOOTSTRAP 5 / DEMO STATIS / V.1.0</span></footer></div><div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-header"><strong class="me-auto">SUMI / Pemberitahuan</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Tutup toast"></button></div><div class="toast-body"></div></div></div><div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title fs-4" id="modalTitle">Catatan ruang redaksi</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup modal"></button></div><div class="modal-body">Ini modal demo. Semua data di template adalah ilustrasi, tanpa koneksi backend.</div><div class="modal-footer"><button class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button><button class="btn btn-primary" data-bs-dismiss="modal" data-toast="Catatan dikonfirmasi dalam demo.">Konfirmasi demo</button></div></div></div></div><script src="assets/js/vendor/jquery.min.js"></script><script src="assets/js/vendor/bootstrap.bundle.min.js"></script><script src="assets/js/vendor/dataTables.min.js"></script><script src="assets/js/components.js"></script><script src="assets/js/forms.js"></script><script src="assets/js/tables.js"></script><script src="assets/js/dashboard.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+    />
+    <title>Dashboard — SUMI Admin</title>
+    <script src="assets/js/theme.js"></script>
+    <link rel="icon" href="assets/image/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/vendor/dataTables.min.css" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/components/buttons.css" />
+    <link rel="stylesheet" href="assets/css/components/cards.css" />
+    <link rel="stylesheet" href="assets/css/components/forms.css" />
+    <link rel="stylesheet" href="assets/css/components/feedback.css" />
+    <link rel="stylesheet" href="assets/css/components/modals.css" />
+    <link rel="stylesheet" href="assets/css/components/tables.css" />
+    <link rel="stylesheet" href="assets/css/components/documentation.css" />
+    <link rel="stylesheet" href="assets/css/components/navigation.css" />
+    <link rel="stylesheet" href="assets/css/dashboard.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside
+      class="sidebar offcanvas-lg offcanvas-start"
+      tabindex="-1"
+      id="sidebar"
+      aria-labelledby="sidebarTitle"
+    >
+      <div class="offcanvas-header">
+        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        ><button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          data-bs-target="#sidebar"
+          aria-label="Close navigation"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="d-none d-lg-block">
+          <a class="brand" href="index.html" aria-label="SUMI home"
+            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          >
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav aria-label="Main navigation" class="nav flex-column">
+          <a class="nav-link active" aria-current="page" href="index.html"
+            ><span class="nav-symbol" aria-hidden="true">▦</span>Dashboard</a
+          ><a class="nav-link" href="tables.html"
+            ><span class="nav-symbol" aria-hidden="true">▤</span>Manga collection</a
+          ><a class="nav-link" href="forms.html"
+            ><span class="nav-symbol" aria-hidden="true">✎</span>Forms</a
+          ><a class="nav-link" href="docs/buttons.html"
+            ><span class="nav-symbol" aria-hidden="true">◈</span>Documentation</a
+          ><a class="nav-link" href="login.html"
+            ><span class="nav-symbol" aria-hidden="true">↗</span>Authentication pages</a
+          >
+        </nav>
+        <div class="nav-label">DESIGN SYSTEM</div>
+        <nav class="nav flex-column" aria-label="Components">
+          <a class="nav-link" href="docs/navigation.html"
+            ><span class="nav-symbol" aria-hidden="true">☷</span>Navigation</a
+          ><a class="nav-link" href="docs/modals.html"
+            ><span class="nav-symbol" aria-hidden="true">□</span>Modals & dialogs</a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <span class="eyebrow">VOL. 01 / TEMPLATE</span>
+          <h3 class="mt-2">MAKE YOUR STORY.</h3>
+          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <a class="small fw-bold" href="docs/buttons.html">Open documentation ↗</a>
+        </div>
+        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn icon-btn mobile-menu"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebar"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            ☰</button
+          ><span class="crumb"
+            >Workspace <span class="mx-2">/</span>
+            <strong class="text-body">Dashboard</strong></span
+          >
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn icon-btn" data-theme-toggle></button
+          ><button
+            class="btn icon-btn"
+            aria-label="View notifications"
+            data-toast="You are all caught up. These are demo notifications."
+          >
+            ♧</button
+          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="user-label small"
+            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+          >
+        </div>
+      </header>
+      <main id="main">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">OVERVIEW / 01</div>
+            <h1 class="mt-2 mb-0">Dashboard</h1>
+            <p>Welcome back, Akira. Let&#x27;s continue the story.</p>
+          </div>
+          <a href="forms.html" class="btn btn-primary">＋ Add manga</a>
+        </div>
+        <section class="hero-panel" aria-labelledby="heroTitle">
+          <div class="hero-copy">
+            <div class="eyebrow">THE DIGITAL EDITORIAL STUDIO</div>
+            <h2 id="heroTitle">GREAT STORIES.<br />START HERE.</h2>
+            <p>
+              Manage your work, follow your readers, and make room for the next idea. One workspace,
+              every story.
+            </p>
+            <a class="btn btn-light btn-sm" href="tables.html">Explore the collection ↗</a>
+          </div>
+          <div class="hero-art">
+            <img
+              src="assets/image/manga-artist.svg"
+              alt="Manga artist with a pen, original ink illustration"
+            /><span class="hero-stamp">CREATE! / VOL. 01</span>
+          </div>
+        </section>
+        <section class="stats-grid" aria-label="Demo statistics">
+          <article class="panel stat">
+            <div class="stat-top"><span>Total manga</span><span aria-hidden="true">▤</span></div>
+            <div class="stat-number">248</div>
+            <div class="stat-foot"><strong>↗ +12</strong> this month · demo</div>
+          </article>
+          <article class="panel stat">
+            <div class="stat-top">
+              <span>Published chapters</span><span aria-hidden="true">▧</span>
+            </div>
+            <div class="stat-number">1,842</div>
+            <div class="stat-foot"><strong>↗ +86</strong> this month · demo</div>
+          </article>
+          <article class="panel stat">
+            <div class="stat-top"><span>Active readers</span><span aria-hidden="true">◎</span></div>
+            <div class="stat-number">128.4K</div>
+            <div class="stat-foot"><strong>↗ +18.6%</strong> this month · demo</div>
+          </article>
+          <article class="panel stat">
+            <div class="stat-top">
+              <span>Awaiting review</span><span aria-hidden="true">✎</span>
+            </div>
+            <div class="stat-number">07</div>
+            <div class="stat-foot"><strong>↗ 3 new</strong> this month · demo</div>
+          </article>
+        </section>
+        <div class="dashboard-grid">
+          <div>
+            <section class="panel">
+              <div class="panel-head">
+                <h2>Readers & stories</h2>
+                <div class="chart-switch" role="group" aria-label="Chart period">
+                  <button class="btn btn-sm icon-btn" data-period="week" aria-pressed="false">
+                    Week</button
+                  ><button
+                    class="btn btn-sm icon-btn active"
+                    data-period="month"
+                    aria-pressed="true"
+                  >
+                    Month
+                  </button>
+                </div>
+              </div>
+              <div class="panel-body">
+                <div class="chart-summary">
+                  <div aria-live="polite">
+                    <span class="chart-number" id="chartTotal">128,430</span>
+                    <div class="muted small" id="chartLabel">readers this month · demo data</div>
+                  </div>
+                  <span class="badge">↗ 18.6%</span>
+                </div>
+                <svg
+                  class="chart"
+                  viewBox="0 0 630 200"
+                  role="img"
+                  aria-label="Demo reader chart; period controls update the chart and total"
+                >
+                  <path class="chart-grid" d="M35 25H595M35 70H595M35 115H595M35 160H595" />
+                  <text x="0" y="29">40k</text>
+                  <text x="0" y="74">30k</text>
+                  <text x="0" y="119">20k</text>
+                  <text x="0" y="164">10k</text>
+                  <path
+                    class="chart-area"
+                    d="M35 145L115 120 195 132 275 70 355 87 435 37 515 48 595 15V160H35Z"
+                  />
+                  <path
+                    id="chartPath"
+                    class="chart-line"
+                    d="M35 145L115 120 195 132 275 70 355 87 435 37 515 48 595 15"
+                  />
+                  <text data-chart-tick x="35" y="190">01 Dec</text>
+                  <text data-chart-tick x="125" y="190">05 Dec</text>
+                  <text data-chart-tick x="215" y="190">10 Dec</text>
+                  <text data-chart-tick x="305" y="190">15 Dec</text>
+                  <text data-chart-tick x="395" y="190">20 Dec</text>
+                  <text data-chart-tick x="485" y="190">25 Dec</text>
+                  <text data-chart-tick x="575" y="190">30 Dec</text>
+                </svg>
+              </div>
+            </section>
+            <section class="panel mt-4">
+              <div class="panel-head">
+                <h2>Recent manga</h2>
+                <a class="small fw-bold" href="tables.html">View all ↗</a>
+              </div>
+              <div class="table-responsive">
+                <table class="table mb-0">
+                  <caption class="visually-hidden">
+                    Manga catalog with illustrative data
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">No.</th>
+                      <th scope="col">Manga title</th>
+                      <th scope="col">Genre</th>
+                      <th scope="col">Chapters</th>
+                      <th scope="col">Status</th>
+                      <th scope="col">Readers</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="series-no">01</span></td>
+                      <td>
+                        <span class="title">Ronin at Dusk</span><br /><span class="muted small"
+                          >A. Kuroda</span
+                        >
+                      </td>
+                      <td>Seinen</td>
+                      <td>48</td>
+                      <td class="table-status"><span class="badge badge-solid">Published</span></td>
+                      <td>18,430</td>
+                    </tr>
+                    <tr>
+                      <td><span class="series-no">02</span></td>
+                      <td>
+                        <span class="title">The Colorless City</span><br /><span class="muted small"
+                          >M. Sora</span
+                        >
+                      </td>
+                      <td>Slice of life</td>
+                      <td>46</td>
+                      <td class="table-status"><span class="badge">Draft</span></td>
+                      <td>17,617</td>
+                    </tr>
+                    <tr>
+                      <td><span class="series-no">03</span></td>
+                      <td>
+                        <span class="title">Tokyo Rain Notes</span><br /><span class="muted small"
+                          >R. Hoshino</span
+                        >
+                      </td>
+                      <td>Shōnen</td>
+                      <td>44</td>
+                      <td class="table-status"><span class="badge">In review</span></td>
+                      <td>16,804</td>
+                    </tr>
+                    <tr>
+                      <td><span class="series-no">04</span></td>
+                      <td>
+                        <span class="title">The Seventh Sky</span><br /><span class="muted small"
+                          >A. Kuroda</span
+                        >
+                      </td>
+                      <td>Seinen</td>
+                      <td>42</td>
+                      <td class="table-status"><span class="badge badge-solid">Published</span></td>
+                      <td>15,991</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+          <div>
+            <section class="panel">
+              <div class="panel-head">
+                <h2>Behind the panels</h2>
+                <span class="badge">ACTIVITY</span>
+              </div>
+              <div class="panel-body">
+                <ul class="activity">
+                  <li>
+                    <span class="activity-mark">✎</span>
+                    <div>
+                      <p><strong>Ronin at Dusk</strong><br />Chapter 48 is ready to read.</p>
+                      <time>10 minutes ago · demo</time>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="activity-mark">＋</span>
+                    <div>
+                      <p>
+                        <strong>A new story begins</strong><br />The Colorless City was added to
+                        drafts.
+                      </p>
+                      <time>35 minutes ago · demo</time>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="activity-mark">✓</span>
+                    <div>
+                      <p><strong>Review complete</strong><br />Tokyo Rain Notes was approved.</p>
+                      <time>1 hour ago · demo</time>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="activity-mark">◎</span>
+                    <div>
+                      <p>
+                        <strong>New chapters, new readers</strong><br />The weekly target has been
+                        reached.
+                      </p>
+                      <time>2 hours ago · demo</time>
+                    </div>
+                  </li>
+                </ul>
+                <button
+                  class="btn btn-outline-secondary w-100 mt-3"
+                  data-bs-toggle="modal"
+                  data-bs-target="#demoModal"
+                >
+                  Open editorial notes ↗
+                </button>
+              </div>
+            </section>
+            <div class="editor-note">
+              <div>
+                <div class="eyebrow">TODAY&#x27;S NOTE</div>
+                <h2 class="mt-2">KEEP DRAWING.</h2>
+                <p class="small muted">Every blank page is the beginning of a new world.</p>
+                <span class="small">— The SUMI editorial team</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
+      </footer>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">SUMI / Notification</strong
+          ><button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="toast"
+            aria-label="Close toast"
+          ></button>
+        </div>
+        <div class="toast-body"></div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="demoModal"
+      tabindex="-1"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            This is a demo modal. All template data is illustrative, with no backend connection.
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button
+            ><button
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+              data-toast="The note was confirmed in this demo."
+            >
+              Confirm demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery.min.js"></script>
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/vendor/dataTables.min.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/forms.js"></script>
+    <script src="assets/js/tables.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+  </body>
+</html>

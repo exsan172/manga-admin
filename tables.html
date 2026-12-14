@@ -1,1 +1,396 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="SUMI — template admin manga monokrom. Demo statis Bootstrap 5."><title>Daftar manga — SUMI Admin</title><script src="assets/js/theme.js"></script><link rel="icon" href="assets/image/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css"><link rel="stylesheet" href="assets/css/vendor/dataTables.min.css"><link rel="stylesheet" href="assets/css/tokens.css"><link rel="stylesheet" href="assets/css/layout.css"><link rel="stylesheet" href="assets/css/components/buttons.css"><link rel="stylesheet" href="assets/css/components/cards.css"><link rel="stylesheet" href="assets/css/components/forms.css"><link rel="stylesheet" href="assets/css/components/feedback.css"><link rel="stylesheet" href="assets/css/components/modals.css"><link rel="stylesheet" href="assets/css/components/tables.css"><link rel="stylesheet" href="assets/css/components/documentation.css"><link rel="stylesheet" href="assets/css/components/navigation.css"><link rel="stylesheet" href="assets/css/dashboard.css"></head><body><a class="skip-link" href="#main">Lewati ke konten</a><aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="sidebar" aria-labelledby="sidebarTitle"><div class="offcanvas-header"><span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Tutup navigasi"></button></div><div class="offcanvas-body"><div class="d-none d-lg-block"><a class="brand" href="index.html" aria-label="SUMI beranda"><span class="brand-mark">墨</span>SUMI<span style="font:10px monospace;letter-spacing:0;align-self:flex-end;margin-bottom:6px">ADMIN</span></a></div><div class="nav-label">RUANG KERJA</div><nav aria-label="Navigasi utama" class="nav flex-column"><a class="nav-link "  href="index.html"><span class="nav-symbol" aria-hidden="true">▦</span>Dashboard</a><a class="nav-link active" aria-current=page href="tables.html"><span class="nav-symbol" aria-hidden="true">▤</span>Daftar manga</a><a class="nav-link "  href="forms.html"><span class="nav-symbol" aria-hidden="true">✎</span>Formulir</a><a class="nav-link "  href="docs/buttons.html"><span class="nav-symbol" aria-hidden="true">◈</span>Dokumentasi</a><a class="nav-link "  href="login.html"><span class="nav-symbol" aria-hidden="true">↗</span>Halaman autentikasi</a></nav><div class="nav-label">SISTEM DESAIN</div><nav class="nav flex-column" aria-label="Komponen"><a class="nav-link" href="docs/navigation.html"><span class="nav-symbol" aria-hidden="true">☷</span>Navigasi</a><a class="nav-link" href="docs/modals.html"><span class="nav-symbol" aria-hidden="true">□</span>Modal & dialog</a></nav><div class="sidebar-note"><span class="eyebrow">VOL. 01 / TEMPLATE</span><h3 class="mt-2">BUAT CERITAMU.</h3><p class="small muted">Komponen siap pakai untuk ruang kerja kreatif.</p><a class="small fw-bold" href="docs/buttons.html">Buka dokumentasi ↗</a></div><p class="eyebrow px-4">静かな力 / KEKUATAN TENANG</p></div></aside><div class="workspace"><header class="topbar"><div class="d-flex align-items-center gap-3"><button class="btn icon-btn mobile-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar" aria-expanded="false" aria-label="Buka navigasi">☰</button><span class="crumb">Ruang kerja <span class="mx-2">/</span> <strong class="text-body">Daftar manga</strong></span></div><div class="d-flex align-items-center gap-3"><button class="btn icon-btn" data-theme-toggle></button><button class="btn icon-btn" aria-label="Lihat pemberitahuan" data-toast="Semua pemberitahuan sudah dibaca. Ini data demo.">♧</button><span class="avatar" aria-hidden="true">AK</span><span class="user-label small">Akira<br><span class="muted" style="font-size:10px">Editor · demo</span></span></div></header><main id="main"><div class="page-heading"><div><div class="eyebrow">KOLEKSI / 02</div><h1 class="mt-2 mb-0">Arsip cerita</h1><p>15 judul ilustrasi. Cari, urutkan, dan jelajahi koleksi secara lokal.</p></div><a class="btn btn-primary" href="forms.html">＋ Tambah manga</a></div><section class="panel"><div class="panel-head"><h2>Semua manga</h2><span class="badge">DATATABLES 2</span></div><div class="table-responsive"><table class="table mb-0" data-datatable><caption class="visually-hidden">Katalog manga dengan data ilustrasi</caption><thead><tr><th scope="col">No.</th><th scope="col">Judul manga</th><th scope="col">Genre</th><th scope="col">Bab</th><th scope="col">Status</th><th scope="col">Pembaca</th></tr></thead><tbody><tr><td><span class="series-no">01</span></td><td><span class="title">Ronin di Ujung Senja</span><br><span class="muted small">A. Kuroda</span></td><td>Seinen</td><td>48</td><td class="table-status"><span class="badge badge-solid">Terbit</span></td><td>18,430</td></tr><tr><td><span class="series-no">02</span></td><td><span class="title">Kota Tanpa Warna</span><br><span class="muted small">M. Sora</span></td><td>Slice of life</td><td>46</td><td class="table-status"><span class="badge ">Draf</span></td><td>17,617</td></tr><tr><td><span class="series-no">03</span></td><td><span class="title">Catatan Hujan Tokyo</span><br><span class="muted small">R. Hoshino</span></td><td>Shōnen</td><td>44</td><td class="table-status"><span class="badge ">Dalam ulasan</span></td><td>16,804</td></tr><tr><td><span class="series-no">04</span></td><td><span class="title">Langit Ketujuh</span><br><span class="muted small">A. Kuroda</span></td><td>Seinen</td><td>42</td><td class="table-status"><span class="badge badge-solid">Terbit</span></td><td>15,991</td></tr><tr><td><span class="series-no">05</span></td><td><span class="title">Penjaga Kuil Utara</span><br><span class="muted small">M. Sora</span></td><td>Slice of life</td><td>40</td><td class="table-status"><span class="badge ">Draf</span></td><td>15,178</td></tr><tr><td><span class="series-no">06</span></td><td><span class="title">Frekuensi Musim Panas</span><br><span class="muted small">R. Hoshino</span></td><td>Shōnen</td><td>38</td><td class="table-status"><span class="badge ">Dalam ulasan</span></td><td>14,365</td></tr><tr><td><span class="series-no">07</span></td><td><span class="title">Tinta dan Bintang</span><br><span class="muted small">A. Kuroda</span></td><td>Seinen</td><td>36</td><td class="table-status"><span class="badge badge-solid">Terbit</span></td><td>13,552</td></tr><tr><td><span class="series-no">08</span></td><td><span class="title">Ekspedisi Bulan Putih</span><br><span class="muted small">M. Sora</span></td><td>Slice of life</td><td>34</td><td class="table-status"><span class="badge ">Draf</span></td><td>12,739</td></tr><tr><td><span class="series-no">09</span></td><td><span class="title">Surat dari Kyoto</span><br><span class="muted small">R. Hoshino</span></td><td>Shōnen</td><td>32</td><td class="table-status"><span class="badge ">Dalam ulasan</span></td><td>11,926</td></tr><tr><td><span class="series-no">10</span></td><td><span class="title">Orkestra Tengah Malam</span><br><span class="muted small">A. Kuroda</span></td><td>Seinen</td><td>30</td><td class="table-status"><span class="badge badge-solid">Terbit</span></td><td>11,113</td></tr><tr><td><span class="series-no">11</span></td><td><span class="title">Satu Langkah Lagi</span><br><span class="muted small">M. Sora</span></td><td>Slice of life</td><td>28</td><td class="table-status"><span class="badge ">Draf</span></td><td>10,300</td></tr><tr><td><span class="series-no">12</span></td><td><span class="title">Kedai di Gang Sunyi</span><br><span class="muted small">R. Hoshino</span></td><td>Shōnen</td><td>26</td><td class="table-status"><span class="badge ">Dalam ulasan</span></td><td>9,487</td></tr><tr><td><span class="series-no">13</span></td><td><span class="title">Pulau Seribu Angin</span><br><span class="muted small">A. Kuroda</span></td><td>Seinen</td><td>24</td><td class="table-status"><span class="badge badge-solid">Terbit</span></td><td>8,674</td></tr><tr><td><span class="series-no">14</span></td><td><span class="title">Jejak Sang Pelukis</span><br><span class="muted small">M. Sora</span></td><td>Slice of life</td><td>22</td><td class="table-status"><span class="badge ">Draf</span></td><td>7,861</td></tr><tr><td><span class="series-no">15</span></td><td><span class="title">Bunga Salju</span><br><span class="muted small">R. Hoshino</span></td><td>Shōnen</td><td>20</td><td class="table-status"><span class="badge ">Dalam ulasan</span></td><td>7,048</td></tr></tbody></table></div></section><p class="small muted mt-3">Data demo tetap tersedia offline. Perubahan urutan dan pencarian tidak mengubah berkas sumber.</p></main><footer><span>© 2026 SUMI Studio. Dibuat dengan garis & imajinasi.</span><span>BOOTSTRAP 5 / DEMO STATIS / V.1.0</span></footer></div><div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-header"><strong class="me-auto">SUMI / Pemberitahuan</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Tutup toast"></button></div><div class="toast-body"></div></div></div><div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title fs-4" id="modalTitle">Catatan ruang redaksi</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup modal"></button></div><div class="modal-body">Ini modal demo. Semua data di template adalah ilustrasi, tanpa koneksi backend.</div><div class="modal-footer"><button class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button><button class="btn btn-primary" data-bs-dismiss="modal" data-toast="Catatan dikonfirmasi dalam demo.">Konfirmasi demo</button></div></div></div></div><script src="assets/js/vendor/jquery.min.js"></script><script src="assets/js/vendor/bootstrap.bundle.min.js"></script><script src="assets/js/vendor/dataTables.min.js"></script><script src="assets/js/components.js"></script><script src="assets/js/forms.js"></script><script src="assets/js/tables.js"></script><script src="assets/js/dashboard.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+    />
+    <title>Manga collection — SUMI Admin</title>
+    <script src="assets/js/theme.js"></script>
+    <link rel="icon" href="assets/image/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/vendor/dataTables.min.css" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/components/buttons.css" />
+    <link rel="stylesheet" href="assets/css/components/cards.css" />
+    <link rel="stylesheet" href="assets/css/components/forms.css" />
+    <link rel="stylesheet" href="assets/css/components/feedback.css" />
+    <link rel="stylesheet" href="assets/css/components/modals.css" />
+    <link rel="stylesheet" href="assets/css/components/tables.css" />
+    <link rel="stylesheet" href="assets/css/components/documentation.css" />
+    <link rel="stylesheet" href="assets/css/components/navigation.css" />
+    <link rel="stylesheet" href="assets/css/dashboard.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside
+      class="sidebar offcanvas-lg offcanvas-start"
+      tabindex="-1"
+      id="sidebar"
+      aria-labelledby="sidebarTitle"
+    >
+      <div class="offcanvas-header">
+        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        ><button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          data-bs-target="#sidebar"
+          aria-label="Close navigation"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="d-none d-lg-block">
+          <a class="brand" href="index.html" aria-label="SUMI home"
+            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          >
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav aria-label="Main navigation" class="nav flex-column">
+          <a class="nav-link" href="index.html"
+            ><span class="nav-symbol" aria-hidden="true">▦</span>Dashboard</a
+          ><a class="nav-link active" aria-current="page" href="tables.html"
+            ><span class="nav-symbol" aria-hidden="true">▤</span>Manga collection</a
+          ><a class="nav-link" href="forms.html"
+            ><span class="nav-symbol" aria-hidden="true">✎</span>Forms</a
+          ><a class="nav-link" href="docs/buttons.html"
+            ><span class="nav-symbol" aria-hidden="true">◈</span>Documentation</a
+          ><a class="nav-link" href="login.html"
+            ><span class="nav-symbol" aria-hidden="true">↗</span>Authentication pages</a
+          >
+        </nav>
+        <div class="nav-label">DESIGN SYSTEM</div>
+        <nav class="nav flex-column" aria-label="Components">
+          <a class="nav-link" href="docs/navigation.html"
+            ><span class="nav-symbol" aria-hidden="true">☷</span>Navigation</a
+          ><a class="nav-link" href="docs/modals.html"
+            ><span class="nav-symbol" aria-hidden="true">□</span>Modals & dialogs</a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <span class="eyebrow">VOL. 01 / TEMPLATE</span>
+          <h3 class="mt-2">MAKE YOUR STORY.</h3>
+          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <a class="small fw-bold" href="docs/buttons.html">Open documentation ↗</a>
+        </div>
+        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn icon-btn mobile-menu"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebar"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            ☰</button
+          ><span class="crumb"
+            >Workspace <span class="mx-2">/</span>
+            <strong class="text-body">Manga collection</strong></span
+          >
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn icon-btn" data-theme-toggle></button
+          ><button
+            class="btn icon-btn"
+            aria-label="View notifications"
+            data-toast="You are all caught up. These are demo notifications."
+          >
+            ♧</button
+          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="user-label small"
+            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+          >
+        </div>
+      </header>
+      <main id="main">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">COLLECTION / 02</div>
+            <h1 class="mt-2 mb-0">Story archive</h1>
+            <p>15 illustrative titles. Search, sort, and browse the collection locally.</p>
+          </div>
+          <a class="btn btn-primary" href="forms.html">＋ Add manga</a>
+        </div>
+        <section class="panel">
+          <div class="panel-head">
+            <h2>All manga</h2>
+            <span class="badge">DATATABLES 2</span>
+          </div>
+          <div class="table-responsive">
+            <table class="table mb-0" data-datatable>
+              <caption class="visually-hidden">
+                Manga catalog with illustrative data
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">No.</th>
+                  <th scope="col">Manga title</th>
+                  <th scope="col">Genre</th>
+                  <th scope="col">Chapters</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Readers</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="series-no">01</span></td>
+                  <td>
+                    <span class="title">Ronin at Dusk</span><br /><span class="muted small"
+                      >A. Kuroda</span
+                    >
+                  </td>
+                  <td>Seinen</td>
+                  <td>48</td>
+                  <td class="table-status"><span class="badge badge-solid">Published</span></td>
+                  <td>18,430</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">02</span></td>
+                  <td>
+                    <span class="title">The Colorless City</span><br /><span class="muted small"
+                      >M. Sora</span
+                    >
+                  </td>
+                  <td>Slice of life</td>
+                  <td>46</td>
+                  <td class="table-status"><span class="badge">Draft</span></td>
+                  <td>17,617</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">03</span></td>
+                  <td>
+                    <span class="title">Tokyo Rain Notes</span><br /><span class="muted small"
+                      >R. Hoshino</span
+                    >
+                  </td>
+                  <td>Shōnen</td>
+                  <td>44</td>
+                  <td class="table-status"><span class="badge">In review</span></td>
+                  <td>16,804</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">04</span></td>
+                  <td>
+                    <span class="title">The Seventh Sky</span><br /><span class="muted small"
+                      >A. Kuroda</span
+                    >
+                  </td>
+                  <td>Seinen</td>
+                  <td>42</td>
+                  <td class="table-status"><span class="badge badge-solid">Published</span></td>
+                  <td>15,991</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">05</span></td>
+                  <td>
+                    <span class="title">Northern Shrine Guardian</span><br /><span
+                      class="muted small"
+                      >M. Sora</span
+                    >
+                  </td>
+                  <td>Slice of life</td>
+                  <td>40</td>
+                  <td class="table-status"><span class="badge">Draft</span></td>
+                  <td>15,178</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">06</span></td>
+                  <td>
+                    <span class="title">Summer Frequency</span><br /><span class="muted small"
+                      >R. Hoshino</span
+                    >
+                  </td>
+                  <td>Shōnen</td>
+                  <td>38</td>
+                  <td class="table-status"><span class="badge">In review</span></td>
+                  <td>14,365</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">07</span></td>
+                  <td>
+                    <span class="title">Ink and Stars</span><br /><span class="muted small"
+                      >A. Kuroda</span
+                    >
+                  </td>
+                  <td>Seinen</td>
+                  <td>36</td>
+                  <td class="table-status"><span class="badge badge-solid">Published</span></td>
+                  <td>13,552</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">08</span></td>
+                  <td>
+                    <span class="title">White Moon Expedition</span><br /><span class="muted small"
+                      >M. Sora</span
+                    >
+                  </td>
+                  <td>Slice of life</td>
+                  <td>34</td>
+                  <td class="table-status"><span class="badge">Draft</span></td>
+                  <td>12,739</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">09</span></td>
+                  <td>
+                    <span class="title">Letters from Kyoto</span><br /><span class="muted small"
+                      >R. Hoshino</span
+                    >
+                  </td>
+                  <td>Shōnen</td>
+                  <td>32</td>
+                  <td class="table-status"><span class="badge">In review</span></td>
+                  <td>11,926</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">10</span></td>
+                  <td>
+                    <span class="title">Midnight Orchestra</span><br /><span class="muted small"
+                      >A. Kuroda</span
+                    >
+                  </td>
+                  <td>Seinen</td>
+                  <td>30</td>
+                  <td class="table-status"><span class="badge badge-solid">Published</span></td>
+                  <td>11,113</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">11</span></td>
+                  <td>
+                    <span class="title">One More Step</span><br /><span class="muted small"
+                      >M. Sora</span
+                    >
+                  </td>
+                  <td>Slice of life</td>
+                  <td>28</td>
+                  <td class="table-status"><span class="badge">Draft</span></td>
+                  <td>10,300</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">12</span></td>
+                  <td>
+                    <span class="title">The Quiet Alley Cafe</span><br /><span class="muted small"
+                      >R. Hoshino</span
+                    >
+                  </td>
+                  <td>Shōnen</td>
+                  <td>26</td>
+                  <td class="table-status"><span class="badge">In review</span></td>
+                  <td>9,487</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">13</span></td>
+                  <td>
+                    <span class="title">Island of a Thousand Winds</span><br /><span
+                      class="muted small"
+                      >A. Kuroda</span
+                    >
+                  </td>
+                  <td>Seinen</td>
+                  <td>24</td>
+                  <td class="table-status"><span class="badge badge-solid">Published</span></td>
+                  <td>8,674</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">14</span></td>
+                  <td>
+                    <span class="title">The Painter&#x27;s Trail</span><br /><span
+                      class="muted small"
+                      >M. Sora</span
+                    >
+                  </td>
+                  <td>Slice of life</td>
+                  <td>22</td>
+                  <td class="table-status"><span class="badge">Draft</span></td>
+                  <td>7,861</td>
+                </tr>
+                <tr>
+                  <td><span class="series-no">15</span></td>
+                  <td>
+                    <span class="title">Snow Blossom</span><br /><span class="muted small"
+                      >R. Hoshino</span
+                    >
+                  </td>
+                  <td>Shōnen</td>
+                  <td>20</td>
+                  <td class="table-status"><span class="badge">In review</span></td>
+                  <td>7,048</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <p class="small muted mt-3">
+          Demo data remains available offline. Sorting and searching do not change the source files.
+        </p>
+      </main>
+      <footer>
+        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
+      </footer>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">SUMI / Notification</strong
+          ><button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="toast"
+            aria-label="Close toast"
+          ></button>
+        </div>
+        <div class="toast-body"></div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="demoModal"
+      tabindex="-1"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            This is a demo modal. All template data is illustrative, with no backend connection.
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button
+            ><button
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+              data-toast="The note was confirmed in this demo."
+            >
+              Confirm demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery.min.js"></script>
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/vendor/dataTables.min.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/forms.js"></script>
+    <script src="assets/js/tables.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+  </body>
+</html>

@@ -1,1 +1,248 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="SUMI — template admin manga monokrom. Demo statis Bootstrap 5."><title>Cards — SUMI Admin</title><script src="../assets/js/theme.js"></script><link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/css/vendor/bootstrap.min.css"><link rel="stylesheet" href="../assets/css/vendor/dataTables.min.css"><link rel="stylesheet" href="../assets/css/tokens.css"><link rel="stylesheet" href="../assets/css/layout.css"><link rel="stylesheet" href="../assets/css/components/buttons.css"><link rel="stylesheet" href="../assets/css/components/cards.css"><link rel="stylesheet" href="../assets/css/components/forms.css"><link rel="stylesheet" href="../assets/css/components/feedback.css"><link rel="stylesheet" href="../assets/css/components/modals.css"><link rel="stylesheet" href="../assets/css/components/tables.css"><link rel="stylesheet" href="../assets/css/components/documentation.css"><link rel="stylesheet" href="../assets/css/components/navigation.css"><link rel="stylesheet" href="../assets/css/dashboard.css"></head><body><a class="skip-link" href="#main">Lewati ke konten</a><aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="sidebar" aria-labelledby="sidebarTitle"><div class="offcanvas-header"><span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Tutup navigasi"></button></div><div class="offcanvas-body"><div class="d-none d-lg-block"><a class="brand" href="../index.html" aria-label="SUMI beranda"><span class="brand-mark">墨</span>SUMI<span style="font:10px monospace;letter-spacing:0;align-self:flex-end;margin-bottom:6px">ADMIN</span></a></div><div class="nav-label">RUANG KERJA</div><nav aria-label="Navigasi utama" class="nav flex-column"><a class="nav-link "  href="../index.html"><span class="nav-symbol" aria-hidden="true">▦</span>Dashboard</a><a class="nav-link "  href="../tables.html"><span class="nav-symbol" aria-hidden="true">▤</span>Daftar manga</a><a class="nav-link "  href="../forms.html"><span class="nav-symbol" aria-hidden="true">✎</span>Formulir</a><a class="nav-link active" aria-current=page href="../docs/buttons.html"><span class="nav-symbol" aria-hidden="true">◈</span>Dokumentasi</a><a class="nav-link "  href="../login.html"><span class="nav-symbol" aria-hidden="true">↗</span>Halaman autentikasi</a></nav><div class="nav-label">SISTEM DESAIN</div><nav class="nav flex-column" aria-label="Komponen"><a class="nav-link" href="../docs/navigation.html"><span class="nav-symbol" aria-hidden="true">☷</span>Navigasi</a><a class="nav-link" href="../docs/modals.html"><span class="nav-symbol" aria-hidden="true">□</span>Modal & dialog</a></nav><div class="sidebar-note"><span class="eyebrow">VOL. 01 / TEMPLATE</span><h3 class="mt-2">BUAT CERITAMU.</h3><p class="small muted">Komponen siap pakai untuk ruang kerja kreatif.</p><a class="small fw-bold" href="../docs/buttons.html">Buka dokumentasi ↗</a></div><p class="eyebrow px-4">静かな力 / KEKUATAN TENANG</p></div></aside><div class="workspace"><header class="topbar"><div class="d-flex align-items-center gap-3"><button class="btn icon-btn mobile-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar" aria-expanded="false" aria-label="Buka navigasi">☰</button><span class="crumb">Ruang kerja <span class="mx-2">/</span> <strong class="text-body">Cards</strong></span></div><div class="d-flex align-items-center gap-3"><button class="btn icon-btn" data-theme-toggle></button><button class="btn icon-btn" aria-label="Lihat pemberitahuan" data-toast="Semua pemberitahuan sudah dibaca. Ini data demo.">♧</button><span class="avatar" aria-hidden="true">AK</span><span class="user-label small">Akira<br><span class="muted" style="font-size:10px">Editor · demo</span></span></div></header><main id="main"><div class="page-heading"><div><div class="eyebrow">PUSTAKA KOMPONEN / 03</div><h1 class="mt-2 mb-0">Cards</h1><p>Referensi visual, demo interaktif, dan kode siap salin.</p></div></div><nav class="doc-list" aria-label="Dokumentasi komponen"><a href="buttons.html" >Buttons</a><a href="alerts-toasts.html" >Alerts & toasts</a><a href="cards.html" aria-current=page>Cards</a><a href="forms.html" >Forms</a><a href="tables.html" >Tables</a><a href="modals.html" >Modals</a><a href="navigation.html" >Navigation</a></nav><section class="panel panel-body"><h2>Penggunaan</h2><p class="docs-intro muted">Kartu memakai struktur Bootstrap card dengan border tinta, gambar lokal, dan aksi demo. Batasi panjang teks agar ritme visual tetap rapi.</p><p class="small muted">Prasyarat: Bootstrap CSS dan bundle JS, tokens.css, layout.css, stylesheet components/, serta components.js lokal. Formulir memerlukan forms.js; tabel memerlukan dependensi DataTables. Lihat jalur aset di README. Semua tombol contoh menggunakan type="button" kecuali submit.</p><h2 class="mt-4">Demo langsung</h2><div class="demo-area"><article class="card" style="max-width:400px"><img src="../assets/image/manga-artist.svg" class="card-img-top rounded-0" alt="Seniman manga memegang pena"><div class="card-body"><span class="badge">CATATAN STUDIO</span><h3 class="mt-3">Setiap garis bercerita.</h3><p class="muted">Panel fleksibel untuk koleksi dan konten editorial.</p><button class="btn btn-primary" data-toast="Kartu ditambahkan ke daftar demo.">Simpan ke daftar ↗</button></div></article></div><div class="code-block"><div class="code-toolbar"><span>HTML / CARDS</span><button type="button" class="btn btn-sm icon-btn" data-copy="snippet">Salin snippet</button></div><pre><code id="snippet">&lt;article class=&quot;card&quot; style=&quot;max-width:400px&quot;&gt;&lt;img src=&quot;../assets/image/manga-artist.svg&quot; class=&quot;card-img-top rounded-0&quot; alt=&quot;Seniman manga memegang pena&quot;&gt;&lt;div class=&quot;card-body&quot;&gt;&lt;span class=&quot;badge&quot;&gt;CATATAN STUDIO&lt;/span&gt;&lt;h3 class=&quot;mt-3&quot;&gt;Setiap garis bercerita.&lt;/h3&gt;&lt;p class=&quot;muted&quot;&gt;Panel fleksibel untuk koleksi dan konten editorial.&lt;/p&gt;&lt;button class=&quot;btn btn-primary&quot; data-toast=&quot;Kartu ditambahkan ke daftar demo.&quot;&gt;Simpan ke daftar ↗&lt;/button&gt;&lt;/div&gt;&lt;/article&gt;</code></pre></div><p class="small muted mt-3 mb-0">Tombol salin menyalin markup di atas. Sesuaikan ID agar unik ketika memakai beberapa komponen pada satu halaman.</p></section></main><footer><span>© 2026 SUMI Studio. Dibuat dengan garis & imajinasi.</span><span>BOOTSTRAP 5 / DEMO STATIS / V.1.0</span></footer></div><div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-header"><strong class="me-auto">SUMI / Pemberitahuan</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Tutup toast"></button></div><div class="toast-body"></div></div></div><div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title fs-4" id="modalTitle">Catatan ruang redaksi</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup modal"></button></div><div class="modal-body">Ini modal demo. Semua data di template adalah ilustrasi, tanpa koneksi backend.</div><div class="modal-footer"><button class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button><button class="btn btn-primary" data-bs-dismiss="modal" data-toast="Catatan dikonfirmasi dalam demo.">Konfirmasi demo</button></div></div></div></div><script src="../assets/js/vendor/jquery.min.js"></script><script src="../assets/js/vendor/bootstrap.bundle.min.js"></script><script src="../assets/js/vendor/dataTables.min.js"></script><script src="../assets/js/components.js"></script><script src="../assets/js/forms.js"></script><script src="../assets/js/tables.js"></script><script src="../assets/js/dashboard.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="SUMI — a monochrome manga admin template. Static Bootstrap 5 demo."
+    />
+    <title>Cards — SUMI Admin</title>
+    <script src="../assets/js/theme.js"></script>
+    <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="../assets/css/vendor/dataTables.min.css" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components/buttons.css" />
+    <link rel="stylesheet" href="../assets/css/components/cards.css" />
+    <link rel="stylesheet" href="../assets/css/components/forms.css" />
+    <link rel="stylesheet" href="../assets/css/components/feedback.css" />
+    <link rel="stylesheet" href="../assets/css/components/modals.css" />
+    <link rel="stylesheet" href="../assets/css/components/tables.css" />
+    <link rel="stylesheet" href="../assets/css/components/documentation.css" />
+    <link rel="stylesheet" href="../assets/css/components/navigation.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside
+      class="sidebar offcanvas-lg offcanvas-start"
+      tabindex="-1"
+      id="sidebar"
+      aria-labelledby="sidebarTitle"
+    >
+      <div class="offcanvas-header">
+        <span id="sidebarTitle" class="display-ink fs-3">SUMI / MENU</span
+        ><button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          data-bs-target="#sidebar"
+          aria-label="Close navigation"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="d-none d-lg-block">
+          <a class="brand" href="../index.html" aria-label="SUMI home"
+            ><span class="brand-mark">墨</span>SUMI<span class="brand-caption">ADMIN</span></a
+          >
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav aria-label="Main navigation" class="nav flex-column">
+          <a class="nav-link" href="../index.html"
+            ><span class="nav-symbol" aria-hidden="true">▦</span>Dashboard</a
+          ><a class="nav-link" href="../tables.html"
+            ><span class="nav-symbol" aria-hidden="true">▤</span>Manga collection</a
+          ><a class="nav-link" href="../forms.html"
+            ><span class="nav-symbol" aria-hidden="true">✎</span>Forms</a
+          ><a class="nav-link active" aria-current="page" href="../docs/buttons.html"
+            ><span class="nav-symbol" aria-hidden="true">◈</span>Documentation</a
+          ><a class="nav-link" href="../login.html"
+            ><span class="nav-symbol" aria-hidden="true">↗</span>Authentication pages</a
+          >
+        </nav>
+        <div class="nav-label">DESIGN SYSTEM</div>
+        <nav class="nav flex-column" aria-label="Components">
+          <a class="nav-link" href="../docs/navigation.html"
+            ><span class="nav-symbol" aria-hidden="true">☷</span>Navigation</a
+          ><a class="nav-link" href="../docs/modals.html"
+            ><span class="nav-symbol" aria-hidden="true">□</span>Modals & dialogs</a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <span class="eyebrow">VOL. 01 / TEMPLATE</span>
+          <h3 class="mt-2">MAKE YOUR STORY.</h3>
+          <p class="small muted">Ready-to-use components for a creative workspace.</p>
+          <a class="small fw-bold" href="../docs/buttons.html">Open documentation ↗</a>
+        </div>
+        <p class="eyebrow px-4">QUIET STRENGTH / SUMI</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn icon-btn mobile-menu"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebar"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            ☰</button
+          ><span class="crumb"
+            >Workspace <span class="mx-2">/</span> <strong class="text-body">Cards</strong></span
+          >
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn icon-btn" data-theme-toggle></button
+          ><button
+            class="btn icon-btn"
+            aria-label="View notifications"
+            data-toast="You are all caught up. These are demo notifications."
+          >
+            ♧</button
+          ><span class="avatar" aria-hidden="true">AK</span
+          ><span class="user-label small"
+            >Akira<br /><span class="muted user-role">Editor · demo</span></span
+          >
+        </div>
+      </header>
+      <main id="main">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">COMPONENT LIBRARY / 03</div>
+            <h1 class="mt-2 mb-0">Cards</h1>
+            <p>Visual references, interactive demos, and code ready to copy.</p>
+          </div>
+        </div>
+        <nav class="doc-list" aria-label="Component documentation">
+          <a href="buttons.html">Buttons</a><a href="alerts-toasts.html">Alerts & toasts</a
+          ><a href="cards.html" aria-current="page">Cards</a><a href="forms.html">Forms</a
+          ><a href="tables.html">Tables</a><a href="modals.html">Modals</a
+          ><a href="navigation.html">Navigation</a>
+        </nav>
+        <section class="panel panel-body">
+          <h2>Usage</h2>
+          <p class="docs-intro muted">
+            Cards use Bootstrap markup with ink borders, local artwork, and a demo action. Keep the
+            copy concise to maintain a balanced layout.
+          </p>
+          <p class="small muted">
+            Requirements: local Bootstrap CSS and bundle JS, tokens.css, layout.css, the components/
+            stylesheets, and components.js. Forms also need forms.js; tables need the DataTables
+            dependencies. See the README for asset paths. Use type="button" for controls that do not
+            submit a form.
+          </p>
+          <h2 class="mt-4">Live demo</h2>
+          <div class="demo-area">
+            <article class="card demo-card">
+              <img
+                src="../assets/image/manga-artist.svg"
+                class="card-img-top rounded-0"
+                alt="Manga artist holding a pen"
+              />
+              <div class="card-body">
+                <span class="badge">STUDIO NOTES</span>
+                <h3 class="mt-3">Every line tells a story.</h3>
+                <p class="muted">A flexible panel for collections and editorial content.</p>
+                <button class="btn btn-primary" data-toast="The card was added to the demo list.">
+                  Save to list ↗
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="code-block">
+            <div class="code-toolbar">
+              <span>HTML / CARDS</span
+              ><button type="button" class="btn btn-sm icon-btn" data-copy="snippet">
+                Copy snippet
+              </button>
+            </div>
+            <pre><code id="snippet">&lt;article class=&quot;card demo-card&quot;&gt;
+  &lt;img
+    src=&quot;../assets/image/manga-artist.svg&quot;
+    class=&quot;card-img-top rounded-0&quot;
+    alt=&quot;Manga artist holding a pen&quot;
+  /&gt;
+  &lt;div class=&quot;card-body&quot;&gt;
+    &lt;span class=&quot;badge&quot;&gt;STUDIO NOTES&lt;/span&gt;
+    &lt;h3 class=&quot;mt-3&quot;&gt;Every line tells a story.&lt;/h3&gt;
+    &lt;p class=&quot;muted&quot;&gt;A flexible panel for collections and editorial content.&lt;/p&gt;
+    &lt;button class=&quot;btn btn-primary&quot; data-toast=&quot;The card was added to the demo list.&quot;&gt;
+      Save to list ↗
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/article&gt;
+</code></pre>
+          </div>
+          <p class="small muted mt-3 mb-0">
+            The copy button copies the markup above. Give each component a unique ID when using
+            several instances on one page.
+          </p>
+        </section>
+      </main>
+      <footer>
+        <span>© 2026 SUMI Studio. Made with ink & imagination.</span
+        ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
+      </footer>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">SUMI / Notification</strong
+          ><button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="toast"
+            aria-label="Close toast"
+          ></button>
+        </div>
+        <div class="toast-body"></div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="demoModal"
+      tabindex="-1"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="modalTitle">Editorial studio notes</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            This is a demo modal. All template data is illustrative, with no backend connection.
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button
+            ><button
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+              data-toast="The note was confirmed in this demo."
+            >
+              Confirm demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/vendor/jquery.min.js"></script>
+    <script src="../assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/vendor/dataTables.min.js"></script>
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/forms.js"></script>
+    <script src="../assets/js/tables.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+  </body>
+</html>

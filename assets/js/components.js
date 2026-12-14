@@ -1,8 +1,89 @@
-document.addEventListener('DOMContentLoaded',()=>{
-const toastEl=document.getElementById('appToast');
-window.sumiToast=(text)=>{toastEl.querySelector('.toast-body').textContent=text;bootstrap.Toast.getOrCreateInstance(toastEl).show()};
-document.querySelectorAll('[data-toast]').forEach(b=>b.addEventListener('click',()=>sumiToast(b.dataset.toast)));
-document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{const text=document.getElementById(button.dataset.copy).textContent;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text)}else{const field=document.createElement('textarea');field.value=text;field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();const ok=document.execCommand('copy');field.remove();if(!ok)throw Error('copy')}button.textContent='Tersalin ✓';sumiToast('Snippet disalin ke clipboard.');setTimeout(()=>button.textContent='Salin snippet',2000)}catch{button.textContent='Pilih teks untuk menyalin';sumiToast('Clipboard tidak tersedia. Pilih snippet dan salin manual.')}}));
-const side=document.getElementById('sidebar'),trigger=document.querySelector('[aria-controls="sidebar"]');if(side&&trigger){side.addEventListener('show.bs.offcanvas',()=>trigger.setAttribute('aria-expanded','true'));side.addEventListener('hidden.bs.offcanvas',()=>{trigger.setAttribute('aria-expanded','false');trigger.focus()})}
-document.querySelectorAll('[data-revive-alert]').forEach(b=>b.addEventListener('click',()=>{const target=document.getElementById('alertDemo');target.innerHTML='<div class="alert alert-dismissible fade show" role="alert"><strong>Catatan editor.</strong> Tiga bab menunggu pemeriksaan.<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup pemberitahuan"></button></div>'}));
+/** Shared notifications, snippet copying, and responsive navigation. */
+function showToast(message) {
+  const toastElement = document.getElementById('appToast');
+  if (!toastElement) return;
+
+  toastElement.querySelector('.toast-body').textContent = message;
+  bootstrap.Toast.getOrCreateInstance(toastElement).show();
+}
+
+function setupToastButtons() {
+  document.querySelectorAll('[data-toast]').forEach((button) => {
+    button.addEventListener('click', () => showToast(button.dataset.toast));
+  });
+}
+
+async function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+
+  const temporaryField = document.createElement('textarea');
+  temporaryField.value = text;
+  temporaryField.className = 'clipboard-field';
+  document.body.append(temporaryField);
+  temporaryField.select();
+
+  try {
+    if (!document.execCommand('copy')) throw new Error('Clipboard unavailable');
+  } finally {
+    temporaryField.remove();
+  }
+}
+
+function setupSnippetCopyButtons() {
+  document.querySelectorAll('[data-copy]').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const snippet = document.getElementById(button.dataset.copy);
+      if (!snippet) return;
+
+      try {
+        await copyText(snippet.textContent);
+        button.textContent = 'Copied ✓';
+        showToast('Snippet copied to the clipboard.');
+        window.setTimeout(() => {
+          button.textContent = 'Copy snippet';
+        }, 2000);
+      } catch {
+        button.textContent = 'Select the text to copy';
+        showToast('Clipboard unavailable. Select the snippet and copy it manually.');
+      } finally {
+        button.focus();
+      }
+    });
+  });
+}
+
+function setupSidebar() {
+  const sidebar = document.getElementById('sidebar');
+  const menuButton = document.querySelector('[aria-controls="sidebar"]');
+  if (!sidebar || !menuButton) return;
+
+  sidebar.addEventListener('show.bs.offcanvas', () => {
+    menuButton.setAttribute('aria-expanded', 'true');
+  });
+  sidebar.addEventListener('hidden.bs.offcanvas', () => {
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.focus();
+  });
+}
+
+function setupAlertRestore() {
+  const alertContainer = document.getElementById('alertDemo');
+  const initialAlert = alertContainer?.firstElementChild?.cloneNode(true);
+  if (!initialAlert) return;
+
+  document.querySelectorAll('[data-revive-alert]').forEach((button) => {
+    button.addEventListener('click', () => {
+      alertContainer.replaceChildren(initialAlert.cloneNode(true));
+    });
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  setupToastButtons();
+  setupSnippetCopyButtons();
+  setupSidebar();
+  setupAlertRestore();
 });

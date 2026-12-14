@@ -1,1 +1,40 @@
-document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-period]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-period]').forEach(x=>{x.classList.remove('active');x.setAttribute('aria-pressed','false')});b.classList.add('active');b.setAttribute('aria-pressed','true');const month=b.dataset.period==='month';document.getElementById('chartTotal').textContent=month?'128.430':'32.180';document.getElementById('chartLabel').textContent=month?'pembaca bulan ini · data demo':'pembaca minggu ini · data demo';document.getElementById('chartPath').setAttribute('d',month?'M35 145L115 120 195 132 275 70 355 87 435 37 515 48 595 15':'M35 150L115 143 195 105 275 120 355 65 435 90 515 45 595 65');document.querySelector('.chart-area').setAttribute('d',document.getElementById('chartPath').getAttribute('d')+'V160H35Z');document.querySelectorAll('[data-chart-tick]').forEach((x,i)=>x.textContent=month?['01 Des','05 Des','10 Des','15 Des','20 Des','25 Des','30 Des'][i]:['Sen','Sel','Rab','Kam','Jum','Sab','Min'][i])}))});
+/** Fixed sample values for the dashboard period controls. */
+const chartPeriods = {
+  month: {
+    total: '128,430',
+    label: 'readers this month · demo data',
+    path: 'M35 145L115 120 195 132 275 70 355 87 435 37 515 48 595 15',
+    ticks: ['01 Dec', '05 Dec', '10 Dec', '15 Dec', '20 Dec', '25 Dec', '30 Dec'],
+  },
+  week: {
+    total: '32,180',
+    label: 'readers this week · demo data',
+    path: 'M35 150L115 143 195 105 275 120 355 65 435 90 515 45 595 65',
+    ticks: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+  },
+};
+
+function updateReaderChart(selectedButton) {
+  const period = chartPeriods[selectedButton.dataset.period];
+  if (!period) return;
+
+  document.querySelectorAll('[data-period]').forEach((button) => {
+    const isActive = button === selectedButton;
+    button.classList.toggle('active', isActive);
+    button.setAttribute('aria-pressed', String(isActive));
+  });
+
+  document.getElementById('chartTotal').textContent = period.total;
+  document.getElementById('chartLabel').textContent = period.label;
+  document.getElementById('chartPath').setAttribute('d', period.path);
+  document.querySelector('.chart-area').setAttribute('d', `${period.path}V160H35Z`);
+  document.querySelectorAll('[data-chart-tick]').forEach((tick, index) => {
+    tick.textContent = period.ticks[index];
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-period]').forEach((button) => {
+    button.addEventListener('click', () => updateReaderChart(button));
+  });
+});

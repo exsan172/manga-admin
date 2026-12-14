@@ -1,5 +1,20 @@
-.alert{border-radius:0;border:1px solid var(--line);border-left:5px solid var(--line);background:var(--soft);color:var(--ink)}
-.toast-container{z-index:1090}
-.toast-header{color:var(--ink);background:var(--soft)}
-.feedback-region:empty{display:none}
-.feedback-region{margin:16px 0}
+.alert {
+  border-radius: 0;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--line);
+  background: var(--soft);
+  color: var(--ink);
+}
+.toast-container {
+  z-index: 1090;
+}
+.toast-header {
+  color: var(--ink);
+  background: var(--soft);
+}
+.feedback-region:empty {
+  display: none;
+}
+.feedback-region {
+  margin: 16px 0;
+}

@@ -1,1 +1,70 @@
-document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form[data-demo-form]').forEach(form=>{const password=form.querySelector('[name="password"]'),confirm=form.querySelector('[name="confirm"]');const match=()=>{if(confirm)confirm.setCustomValidity(password.value===confirm.value?'':'Kata sandi harus sama.')};password?.addEventListener('input',match);confirm?.addEventListener('input',match);form.addEventListener('submit',e=>{e.preventDefault();match();form.classList.add('was-validated');const feedback=form.querySelector('.feedback-region');if(!form.checkValidity()){feedback.textContent='Periksa kolom yang ditandai. Data belum diproses.';feedback.className='feedback-region alert';form.querySelector(':invalid')?.focus();return}feedback.textContent=form.dataset.demoForm==='auth'?'Simulasi berhasil. Tidak ada akun dibuat, email dikirim, kata sandi diubah, atau sesi masuk disimpan.':'Validasi berhasil. Perubahan ini hanya simulasi dan tidak disimpan.';feedback.className='feedback-region alert';feedback.focus();form.reset();form.querySelectorAll('[data-password-toggle]').forEach(b=>{document.getElementById(b.dataset.passwordToggle).type='password';b.textContent='Lihat';b.setAttribute('aria-pressed','false')});form.classList.remove('was-validated')})});document.querySelectorAll('[data-password-toggle]').forEach(b=>b.addEventListener('click',()=>{const input=document.getElementById(b.dataset.passwordToggle),show=input.type==='password';input.type=show?'text':'password';b.textContent=show?'Sembunyikan':'Lihat';b.setAttribute('aria-pressed',String(show))}))});
+/** Client-side demonstration only: no form values are sent or stored. */
+const formMessages = {
+  invalid: 'Check the highlighted fields. No data has been processed.',
+  auth: 'Simulation complete. No account was created, email sent, password changed, or sign-in session stored.',
+  editor: 'Validation passed. These changes are a simulation and are not saved.',
+};
+
+function setFormFeedback(form, message) {
+  const feedback = form.querySelector('.feedback-region');
+  feedback.textContent = message;
+  feedback.className = 'feedback-region alert';
+  return feedback;
+}
+
+function resetPasswordVisibility(form) {
+  form.querySelectorAll('[data-password-toggle]').forEach((button) => {
+    document.getElementById(button.dataset.passwordToggle).type = 'password';
+    button.textContent = 'Show';
+    button.setAttribute('aria-pressed', 'false');
+  });
+}
+
+function setupDemoForm(form) {
+  const passwordInput = form.querySelector('[name="password"]');
+  const confirmationInput = form.querySelector('[name="confirm"]');
+
+  function validatePasswordMatch() {
+    if (!passwordInput || !confirmationInput) return;
+    const matches = passwordInput.value === confirmationInput.value;
+    confirmationInput.setCustomValidity(matches ? '' : 'Passwords must match.');
+  }
+
+  passwordInput?.addEventListener('input', validatePasswordMatch);
+  confirmationInput?.addEventListener('input', validatePasswordMatch);
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    validatePasswordMatch();
+    form.classList.add('was-validated');
+
+    if (!form.checkValidity()) {
+      setFormFeedback(form, formMessages.invalid);
+      form.querySelector(':invalid')?.focus();
+      return;
+    }
+
+    const message = form.dataset.demoForm === 'auth' ? formMessages.auth : formMessages.editor;
+    setFormFeedback(form, message).focus();
+    form.reset();
+    resetPasswordVisibility(form);
+    form.classList.remove('was-validated');
+  });
+}
+
+function setupPasswordToggles() {
+  document.querySelectorAll('[data-password-toggle]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const passwordInput = document.getElementById(button.dataset.passwordToggle);
+      const showPassword = passwordInput.type === 'password';
+      passwordInput.type = showPassword ? 'text' : 'password';
+      button.textContent = showPassword ? 'Hide' : 'Show';
+      button.setAttribute('aria-pressed', String(showPassword));
+    });
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('form[data-demo-form]').forEach(setupDemoForm);
+  setupPasswordToggles();
+});
