@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Manga Admin — a monochrome manga admin template. Static Bootstrap 5 demo."
+    />
+    <title>Tabs & pills — Manga Admin</title>
+    <script src="../assets/js/icons.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <link rel="icon" href="../assets/image/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="../assets/css/vendor/dataTables.min.css" />
+    <link rel="stylesheet" href="../assets/css/vendor/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components/buttons.css" />
+    <link rel="stylesheet" href="../assets/css/components/cards.css" />
+    <link rel="stylesheet" href="../assets/css/components/forms.css" />
+    <link rel="stylesheet" href="../assets/css/components/feedback.css" />
+    <link rel="stylesheet" href="../assets/css/components/modals.css" />
+    <link rel="stylesheet" href="../assets/css/components/tables.css" />
+    <link rel="stylesheet" href="../assets/css/components/documentation.css" />
+    <link rel="stylesheet" href="../assets/css/components/navigation.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+    <link rel="stylesheet" href="../assets/css/components/catalog.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside
+      class="sidebar offcanvas-lg offcanvas-start"
+      tabindex="-1"
+      id="sidebar"
+      aria-labelledby="sidebarTitle"
+    >
+      <div class="offcanvas-header">
+        <span id="sidebarTitle" class="display-ink fs-3">Manga Admin / MENU</span
+        ><button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          data-bs-target="#sidebar"
+          aria-label="Close navigation"
+        >
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="d-none d-lg-block">
+          <a class="brand" href="../index.html" aria-label="Manga Admin home"
+            ><span class="brand-mark" aria-hidden="true">MA</span
+            ><span class="brand-name">Manga Admin</span></a
+          >
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav aria-label="Main navigation" class="nav flex-column">
+          <a class="nav-link" href="../index.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-grid-1x2" aria-hidden="true"></i></span
+            >Dashboard</a
+          ><a class="nav-link" href="../tables.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-journal-text" aria-hidden="true"></i></span
+            >Projects</a
+          ><a class="nav-link" href="../forms.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-pencil-square" aria-hidden="true"></i></span
+            >Forms</a
+          ><a class="nav-link active" aria-current="page" href="../docs/index.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-collection" aria-hidden="true"></i></span
+            >Documentation</a
+          ><a class="nav-link" href="../login.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-arrow-up-right" aria-hidden="true"></i></span
+            >Authentication pages</a
+          >
+        </nav>
+        <div class="nav-label">DESIGN SYSTEM</div>
+        <nav class="nav flex-column" aria-label="Components">
+          <a class="nav-link" href="../docs/navigation.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-list" aria-hidden="true"></i></span
+            >Navigation</a
+          ><a class="nav-link" href="../docs/modals.html"
+            ><span class="nav-symbol" aria-hidden="true"
+              ><i class="bi bi-window" aria-hidden="true"></i></span
+            >Modals & dialogs</a
+          >
+        </nav>
+        <div class="sidebar-note">
+          <span class="eyebrow">VOL. 01 / TEMPLATE</span>
+          <h3 class="mt-2">KEEP WORK MOVING.</h3>
+          <p class="small muted">Ready-to-use components for a focused business workspace.</p>
+          <a class="small fw-bold" href="../docs/index.html"
+            >Open documentation <i class="bi bi-arrow-up-right" aria-hidden="true"></i
+          ></a>
+        </div>
+        <p class="eyebrow px-4">Manga Admin / BUSINESS WORKSPACE</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn icon-btn mobile-menu"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebar"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            <i class="bi bi-list" aria-hidden="true"></i></button
+          ><span class="crumb"
+            >Workspace <span class="mx-2">/</span>
+            <strong class="text-body">Tabs & pills</strong></span
+          >
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <button type="button" class="btn icon-btn" data-theme-toggle>
+            <i class="bi bi-moon-stars" data-theme-icon aria-hidden="true"></i
+            ><span data-theme-label>Dark mode</span></button
+          ><button
+            type="button"
+            class="btn icon-btn"
+            aria-label="View notifications"
+            data-toast="You are all caught up. These are demo notifications."
+          >
+            <i class="bi bi-bell" aria-hidden="true"></i></button
+          ><span class="avatar" aria-hidden="true">AM</span
+          ><span class="user-label small"
+            >Alex Morgan<br /><span class="muted user-role">Operations · demo</span></span
+          >
+        </div>
+      </header>
+      <main id="main">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">Manga Admin / COMPONENT CATALOG</div>
+            <h1 class="mt-2 mb-0">Tabs & pills</h1>
+            <p>Working Bootstrap 5 components, local dependencies, and copyable examples.</p>
+          </div>
+        </div>
+        <div class="catalog-toolbar">
+          <a class="btn btn-outline-secondary btn-sm" href="index.html"
+            ><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i> All 29 references</a
+          >
+          <details class="component-directory">
+            <summary>Browse components</summary>
+            <nav class="doc-list" aria-label="Component documentation">
+              <a href="buttons.html">Buttons</a><a href="alerts-toasts.html">Alerts & toasts</a
+              ><a href="cards.html">Cards</a><a href="forms.html">Forms</a
+              ><a href="tables.html">Tables</a><a href="modals.html">Modals</a
+              ><a href="navigation.html">Navigation</a><a href="accordion.html">Accordion</a
+              ><a href="tabs-pills.html" aria-current="page">Tabs & pills</a
+              ><a href="dropdowns.html">Dropdowns</a><a href="tooltips.html">Tooltips</a
+              ><a href="popovers.html">Popovers</a><a href="badges.html">Badges</a
+              ><a href="breadcrumbs.html">Breadcrumbs</a
+              ><a href="button-groups.html">Button groups</a><a href="carousel.html">Carousel</a
+              ><a href="collapse.html">Collapse</a><a href="list-groups.html">List groups</a
+              ><a href="navbars.html">Navbars</a><a href="offcanvas.html">Offcanvas</a
+              ><a href="pagination.html">Pagination</a><a href="placeholders.html">Placeholders</a
+              ><a href="progress.html">Progress</a><a href="scrollspy.html">Scrollspy</a
+              ><a href="spinners.html">Spinners</a><a href="close-button.html">Close button</a
+              ><a href="grid.html">Grid & layout</a
+              ><a href="typography.html">Typography & utilities</a><a href="icons.html">Icons</a>
+            </nav>
+          </details>
+        </div>
+        <section class="panel panel-body component-example" aria-labelledby="heading-tabs-pills">
+          <h2 id="heading-tabs-pills">Tabs & pills</h2>
+          <p class="docs-intro muted">
+            Two genuine Bootstrap tab groups with separate content panels and selection state.
+          </p>
+          <div class="demo-area">
+            <h3 class="mt-3">Tabs</h3>
+            <ul class="nav nav-tabs" role="tablist" aria-label="Tabs demo">
+              <li class="nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="nav-link active"
+                  id="tabs-0"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tabs-panel-0"
+                  role="tab"
+                  aria-controls="tabs-panel-0"
+                  aria-selected="true"
+                >
+                  Overview
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="nav-link"
+                  id="tabs-1"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tabs-panel-1"
+                  role="tab"
+                  aria-controls="tabs-panel-1"
+                  aria-selected="false"
+                >
+                  Tasks
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="nav-link"
+                  id="tabs-2"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tabs-panel-2"
+                  role="tab"
+                  aria-controls="tabs-panel-2"
+                  aria-selected="false"
+                >
+                  Notes
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content border p-3">
+              <div
+                class="tab-pane fade show active"
+                id="tabs-panel-0"
+                role="tabpanel"
+                aria-labelledby="tabs-0"
+                tabindex="0"
+              >
+                Tabs / Overview panel. This content updates without navigation.
+              </div>
+              <div
+                class="tab-pane fade"
+                id="tabs-panel-1"
+                role="tabpanel"
+                aria-labelledby="tabs-1"
+                tabindex="0"
+              >
+                Tabs / Tasks panel. This content updates without navigation.
+              </div>
+              <div
+                class="tab-pane fade"
+                id="tabs-panel-2"
+                role="tabpanel"
+                aria-labelledby="tabs-2"
+                tabindex="0"
+              >
+                Tabs / Notes panel. This content updates without navigation.
+              </div>
+            </div>
+            <h3 class="mt-3">Pills</h3>
+            <ul class="nav nav-pills" role="tablist" aria-label="Pills demo">
+              <li class="nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="nav-link active"
+                  id="pills-0"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-panel-0"
+                  role="tab"
+                  aria-controls="pills-panel-0"
+                  aria-selected="true"
+                >
+                  Overview
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="nav-link"
+                  id="pills-1"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-panel-1"
+                  role="tab"
+                  aria-controls="pills-panel-1"
+                  aria-selected="false"
+                >
+                  Tasks
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  type="button"
+                  class="nav-link"
+                  id="pills-2"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-panel-2"
+                  role="tab"
+                  aria-controls="pills-panel-2"
+                  aria-selected="false"
+                >
+                  Notes
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content border p-3">
+              <div
+                class="tab-pane fade show active"
+                id="pills-panel-0"
+                role="tabpanel"
+                aria-labelledby="pills-0"
+                tabindex="0"
+              >
+                Pills / Overview panel. This content updates without navigation.
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-panel-1"
+                role="tabpanel"
+                aria-labelledby="pills-1"
+                tabindex="0"
+              >
+                Pills / Tasks panel. This content updates without navigation.
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-panel-2"
+                role="tabpanel"
+                aria-labelledby="pills-2"
+                tabindex="0"
+              >
+                Pills / Notes panel. This content updates without navigation.
+              </div>
+            </div>
+          </div>
+          <p class="dependency-note">
+            <strong>Setup & accessibility:</strong> Bootstrap Tab initializes from data-bs-toggle.
+            Each tab has role=tab, aria-controls, and aria-selected. Arrow keys, Home, and End move
+            selection; Tab reaches the active panel. Keep each tab/panel ID unique.
+          </p>
+          <div class="code-block">
+            <div class="code-toolbar">
+              <span>HTML / TABS & PILLS</span
+              ><button type="button" class="btn btn-sm icon-btn" data-copy="snippet-tabs-pills">
+                <i class="bi bi-clipboard" aria-hidden="true"></i
+                ><span data-button-label>Copy snippet</span>
+              </button>
+            </div>
+            <pre><code id="snippet-tabs-pills">&lt;h3 class=&quot;mt-3&quot;&gt;Tabs&lt;/h3&gt;
+&lt;ul class=&quot;nav nav-tabs&quot; role=&quot;tablist&quot; aria-label=&quot;Tabs demo&quot;&gt;
+  &lt;li class=&quot;nav-item&quot; role=&quot;presentation&quot;&gt;
+    &lt;button
+      type=&quot;button&quot;
+      class=&quot;nav-link active&quot;
+      id=&quot;tabs-0&quot;
+      data-bs-toggle=&quot;pill&quot;
+      data-bs-target=&quot;#tabs-panel-0&quot;
+      role=&quot;tab&quot;
+      aria-controls=&quot;tabs-panel-0&quot;
+      aria-selected=&quot;true&quot;
+    &gt;
+      Overview
+    &lt;/button&gt;
+  &lt;/li&gt;
+  &lt;li class=&quot;nav-item&quot; role=&quot;presentation&quot;&gt;
+    &lt;button
+      type=&quot;button&quot;
+      class=&quot;nav-link&quot;
+      id=&quot;tabs-1&quot;
+      data-bs-toggle=&quot;pill&quot;
+      data-bs-target=&quot;#tabs-panel-1&quot;
+      role=&quot;tab&quot;
+      aria-controls=&quot;tabs-panel-1&quot;
+      aria-selected=&quot;false&quot;
+    &gt;
+      Tasks
+    &lt;/button&gt;
+  &lt;/li&gt;
+  &lt;li class=&quot;nav-item&quot; role=&quot;presentation&quot;&gt;
+    &lt;button
+      type=&quot;button&quot;
+      class=&quot;nav-link&quot;
+      id=&quot;tabs-2&quot;
+      data-bs-toggle=&quot;pill&quot;
+      data-bs-target=&quot;#tabs-panel-2&quot;
+      role=&quot;tab&quot;
+      aria-controls=&quot;tabs-panel-2&quot;
+      aria-selected=&quot;false&quot;
+    &gt;
+      Notes
+    &lt;/button&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&quot;tab-content border p-3&quot;&gt;
+  &lt;div
+    class=&quot;tab-pane fade show active&quot;
+    id=&quot;tabs-panel-0&quot;
+    role=&quot;tabpanel&quot;
+    aria-labelledby=&quot;tabs-0&quot;
+    tabindex=&quot;0&quot;
+  &gt;
+    Tabs / Overview panel. This content updates without navigation.
+  &lt;/div&gt;
+  &lt;div
+    class=&quot;tab-pane fade&quot;
+    id=&quot;tabs-panel-1&quot;
+    role=&quot;tabpanel&quot;
+    aria-labelledby=&quot;tabs-1&quot;
+    tabindex=&quot;0&quot;
+  &gt;
+    Tabs / Tasks panel. This content updates without navigation.
+  &lt;/div&gt;
+  &lt;div
+    class=&quot;tab-pane fade&quot;
+    id=&quot;tabs-panel-2&quot;
+    role=&quot;tabpanel&quot;
+    aria-labelledby=&quot;tabs-2&quot;
+    tabindex=&quot;0&quot;
+  &gt;
+    Tabs / Notes panel. This content updates without navigation.
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;h3 class=&quot;mt-3&quot;&gt;Pills&lt;/h3&gt;
+&lt;ul class=&quot;nav nav-pills&quot; role=&quot;tablist&quot; aria-label=&quot;Pills demo&quot;&gt;
+  &lt;li class=&quot;nav-item&quot; role=&quot;presentation&quot;&gt;
+    &lt;button
+      type=&quot;button&quot;
+      class=&quot;nav-link active&quot;
+      id=&quot;pills-0&quot;
+      data-bs-toggle=&quot;pill&quot;
+      data-bs-target=&quot;#pills-panel-0&quot;
+      role=&quot;tab&quot;
+      aria-controls=&quot;pills-panel-0&quot;
+      aria-selected=&quot;true&quot;
+    &gt;
+      Overview
+    &lt;/button&gt;
+  &lt;/li&gt;
+  &lt;li class=&quot;nav-item&quot; role=&quot;presentation&quot;&gt;
+    &lt;button
+      type=&quot;button&quot;
+      class=&quot;nav-link&quot;
+      id=&quot;pills-1&quot;
+      data-bs-toggle=&quot;pill&quot;
+      data-bs-target=&quot;#pills-panel-1&quot;
+      role=&quot;tab&quot;
+      aria-controls=&quot;pills-panel-1&quot;
+      aria-selected=&quot;false&quot;
+    &gt;
+      Tasks
+    &lt;/button&gt;
+  &lt;/li&gt;
+  &lt;li class=&quot;nav-item&quot; role=&quot;presentation&quot;&gt;
+    &lt;button
+      type=&quot;button&quot;
+      class=&quot;nav-link&quot;
+      id=&quot;pills-2&quot;
+      data-bs-toggle=&quot;pill&quot;
+      data-bs-target=&quot;#pills-panel-2&quot;
+      role=&quot;tab&quot;
+      aria-controls=&quot;pills-panel-2&quot;
+      aria-selected=&quot;false&quot;
+    &gt;
+      Notes
+    &lt;/button&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&quot;tab-content border p-3&quot;&gt;
+  &lt;div
+    class=&quot;tab-pane fade show active&quot;
+    id=&quot;pills-panel-0&quot;
+    role=&quot;tabpanel&quot;
+    aria-labelledby=&quot;pills-0&quot;
+    tabindex=&quot;0&quot;
+  &gt;
+    Pills / Overview panel. This content updates without navigation.
+  &lt;/div&gt;
+  &lt;div
+    class=&quot;tab-pane fade&quot;
+    id=&quot;pills-panel-1&quot;
+    role=&quot;tabpanel&quot;
+    aria-labelledby=&quot;pills-1&quot;
+    tabindex=&quot;0&quot;
+  &gt;
+    Pills / Tasks panel. This content updates without navigation.
+  &lt;/div&gt;
+  &lt;div
+    class=&quot;tab-pane fade&quot;
+    id=&quot;pills-panel-2&quot;
+    role=&quot;tabpanel&quot;
+    aria-labelledby=&quot;pills-2&quot;
+    tabindex=&quot;0&quot;
+  &gt;
+    Pills / Notes panel. This content updates without navigation.
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <span>© 2026 Manga Admin. Built for clear work.</span
+        ><span>BOOTSTRAP 5 / STATIC DEMO / V.1.0</span>
+      </footer>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">Manga Admin / Notification</strong
+          ><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close toast">
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="toast-body"></div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="demoModal"
+      tabindex="-1"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="modalTitle">Team workspace notes</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close modal"
+            >
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="modal-body">
+            This is a demo modal. All template data is illustrative, with no backend connection.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+              Cancel</button
+            ><button
+              type="button"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+              data-toast="The note was confirmed in this demo."
+            >
+              Confirm demo
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/js/vendor/jquery.min.js"></script>
+    <script src="../assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/vendor/dataTables.min.js"></script>
+
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/forms.js"></script>
+    <script src="../assets/js/tables.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+    <script src="../assets/js/catalog.js"></script>
+  </body>
+</html>
